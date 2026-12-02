@@ -3738,4 +3738,343 @@ export const resources: ResourceArticle[] = [
       secondaryHref: "/categories/tent-rentals",
     },
   },
+  {
+    title: "Event Fencing, Barricades and Emergency Lanes in Colorado",
+    slug: "colorado-event-fencing-barricade-guide",
+    excerpt: "When Colorado cities expect fencing, rope lines or barricades at an event, who supplies street-closure barricades, and how to keep the emergency lanes fire departments ask for.",
+    category: "Permits",
+    stateCode: "CO",
+    publishedAt: "2026-12-02",
+    heroImage: {
+      src: "/images/resources/colorado-event-fencing-barricade-guide.webp",
+      alt: "Temporary chain-link fence on weighted stands and steel crowd barricades around frame tents on a Colorado park lawn",
+    },
+    metaTitle: "Colorado Event Fencing and Barricade Guide | Event Rental Finder",
+    metaDescription: "How Colorado cities handle event fencing, rope lines, street-closure barricades and 20-foot emergency lanes, with local rules from Firestone, Timnath, Dacono, Frederick and Wellington.",
+    h1: "Event Fencing, Barricades and Emergency Lanes in Colorado",
+    topicCategorySlug: "party-rentals",
+    intro: [
+      "Fencing is easy to leave off a rental list until a permit application asks where it goes. Colorado cities use fences, rope lines and barricades to mark an event perimeter, control a licensed drinking area and close a street, and fire departments care just as much about the gaps: the lanes a fire engine or ambulance needs to get through.",
+      "This guide covers when fencing comes up, who supplies street-closure barricades in several Colorado towns, how emergency lanes shape the layout, and what to ask a rental company. Rules vary by city and fire district, so check the ones that cover your site.",
+    ],
+    sections: [
+      {
+        id: "when-fencing",
+        heading: "When an Application Asks About Fencing",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Fencing usually shows up in three places: the event perimeter, an alcohol service area and the site plan.",
+          },
+          {
+            type: "list",
+            items: [
+              "Perimeter: [Frederick](/locations/frederick-co)'s special event application asks how you'll set the event perimeter, such as fencing or rope",
+              "Alcohol: Colorado's Special Events Permit application (DR 8439) asks outdoor events for evidence of intended control, such as fencing, ropes or barriers, on a diagram no larger than 8.5 by 11 inches; see the [special event liquor permit guide](/resources/colorado-special-event-liquor-permit-guide)",
+              "Site plan: [Firestone](/locations/firestone-co) wants fencing, barriers and barricades on the site map, including any removable fencing for emergency access, and [Timnath](/locations/timnath-co) asks for fencing and barricade locations along with their anchoring methods",
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "Settle the fence line before the rest of the layout. It decides where entrances, restrooms, vendors and the beer garden can go, and the [event site plan guide](/resources/colorado-event-site-plan-guide) walks through drawing it.",
+          },
+        ],
+      },
+      {
+        id: "emergency-lanes",
+        heading: "Keep Emergency Lanes Open",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Several Colorado jurisdictions spell out emergency access in their event rules. These are the ones covered on this site:",
+          },
+          {
+            type: "table",
+            rows: [
+              {
+                label: "Town of Firestone",
+                value: "A minimum of 20-foot emergency access lanes throughout the event venue, with removable fence sections marked on the site map",
+              },
+              {
+                label: "Town of Timnath",
+                value: "Fencing, barricades and emergency access points on the site plan, with a 20-foot emergency access lane",
+              },
+              {
+                label: "City of Dacono (block parties)",
+                value: "An emergency access lane present at all times; no vehicles, inflatables, tents, canopies, banners, stages or fixed barriers obstructing access to the street",
+              },
+              {
+                label: "Wellington Fire Protection District",
+                value: "Fire and rescue access lanes kept free of obstruction, vehicles blocking them ticketed or towed, and no parking within 3 feet of a fire hydrant",
+              },
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "A 20-foot lane is wider than many people picture. Mark it on the site plan first, then fit tents, tables and vendor rows around it, and keep a gate or removable panel wherever the fence crosses it.",
+          },
+        ],
+      },
+      {
+        id: "street-closures",
+        heading: "Who Supplies Street-Closure Barricades",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Barricades for a closed street don't always come from a party rental company. Some towns lend their own, and others require a traffic control company:",
+          },
+          {
+            type: "table",
+            rows: [
+              {
+                label: "Dacono",
+                value: "Public Works provides block party barricades; the permit holder sets them up, takes them down and regulates traffic",
+              },
+              {
+                label: "Frederick",
+                value: "Public Works can provide block party barricades that meet MUTCD standards, or you can rent compliant barricades; at least one pair per block party, and the applicant pays for damage",
+              },
+              {
+                label: "Firestone",
+                value: "Road-closure barricades and barriers must come from a licensed traffic control or barricade company, and a temporary street closure needs at least 80 percent of affected residents in favor",
+              },
+              {
+                label: "Timnath",
+                value: "A ROW permit with a traffic control plan based on CDOT and MUTCD standards, professional or certified traffic control personnel for street and intersection closures, and written notice to affected property owners at least 10 days ahead",
+              },
+              {
+                label: "Wellington",
+                value: "Road closures need Wellington Fire Protection District approval before you ask the Town to close the road",
+              },
+              {
+                label: "Fort Collins",
+                value: "Events that interfere with street traffic need a Traffic Control Plan, with barricades, cones and signs from a traffic control company at the organizer's expense",
+              },
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "For a neighborhood party, the [block party permit guide](/resources/colorado-block-party-permit-guide) compares petitions, hours and barricade rules across more Colorado cities.",
+          },
+        ],
+      },
+      {
+        id: "panels",
+        heading: "Fence Panels, Rope Lines and Anchoring",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Rental fencing generally comes as freestanding panels on stands, steel crowd barricades or stanchions with rope. Whatever the type, the city may ask how it's held down, and park rules can limit the options.",
+          },
+          {
+            type: "list",
+            items: [
+              "[Glendale](/locations/glendale-co) prohibits staking tents and canopies in its parks, and [Johnstown](/locations/johnstown-co)'s park rules prohibit stakes and spikes, so plan on weighted bases there",
+              "[Timnath](/locations/timnath-co) asks for anchoring methods for fencing and barricades on the site plan",
+              "[Wellington](/locations/wellington-co) rents up to 1,300 feet of fencing to special events; anything beyond that comes from your own provider",
+              "The Wellington Fire Protection District prohibits roping or chaining exit doors open or closed, and exits and paths have to stay unobstructed",
+            ],
+          },
+        ],
+      },
+      {
+        id: "questions",
+        heading: "Questions for Your Rental Company",
+        blocks: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "What fencing do you offer: panels, crowd barricades, or stanchions and rope?",
+              "How are the panels anchored or weighted, and will that work on turf without stakes?",
+              "How many linear feet do I need for this perimeter, and how wide are the gates?",
+              "Can you build removable sections where the fence crosses an emergency lane?",
+              "Do your street barricades meet MUTCD standards, or should I use a traffic control company?",
+              "Who sets up and removes the fence, and when?",
+            ],
+          },
+          {
+            type: "callout",
+            text: "Rules here summarize city and fire district documents linked from each city page on this site. They change, and this guide isn't legal advice, so confirm fencing, barricade and access requirements with the city and fire district that cover your event.",
+          },
+        ],
+      },
+    ],
+    relatedHeading: "Related Planning Guides",
+    relatedResourceSlugs: [
+      "colorado-event-site-plan-guide",
+      "colorado-block-party-permit-guide",
+      "colorado-special-event-liquor-permit-guide",
+    ],
+    relatedCategorySlugs: ["party-rentals", "tent-rentals", "stage-rentals"],
+    cta: {
+      heading: "Ready to Plan the Layout?",
+      description: "Browse party rental options and ask providers about fencing, barricades and setup times.",
+      primaryLabel: "Find Party Rentals",
+      primaryHref: "/categories/party-rentals",
+      secondaryLabel: "Find Tent Rentals",
+      secondaryHref: "/categories/tent-rentals",
+    },
+  },
+  {
+    title: "Event Trash, Recycling and Cleanup Plans in Colorado",
+    slug: "colorado-event-trash-recycling-guide",
+    excerpt: "What Colorado cities expect in an event trash and sanitation plan, who empties the cans, where dumpsters go, and how to leave a park clean enough to get the deposit back.",
+    category: "Permits",
+    stateCode: "CO",
+    publishedAt: "2026-12-02",
+    heroImage: {
+      src: "/images/resources/colorado-event-trash-recycling-guide.webp",
+      alt: "Three lidded wheeled bins beside a handwashing station, with tents and portable restrooms behind on a Colorado lawn",
+    },
+    metaTitle: "Colorado Event Trash and Recycling Plan Guide | Event Rental Finder",
+    metaDescription: "How to plan trash, recycling and cleanup for a Colorado event: sanitation plans, receptacle counts, dumpsters, stormwater rules and park cleanup, with examples from Firestone, Frederick and Glendale.",
+    h1: "Event Trash, Recycling and Cleanup Plans in Colorado",
+    topicCategorySlug: "restroom-trailer-rentals",
+    intro: [
+      "Trash is part of the rental order more often than people expect. Several Colorado towns won't approve a park event without a written plan for receptacles, hauling and cleanup, and many make the organizer, not city staff, responsible for every can on site.",
+      "This guide covers what those plans ask for, who supplies bins and dumpsters, the stormwater rules that apply outdoors, and the cleanup steps that protect a deposit. It pairs with the [event restroom rental guide](/resources/event-restroom-rental-guide), since cities often review restrooms and trash together.",
+    ],
+    sections: [
+      {
+        id: "plans",
+        heading: "What a Trash or Sanitation Plan Covers",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The names differ, but the questions are similar: how many containers, who empties them, how often, and who hauls the waste away.",
+          },
+          {
+            type: "table",
+            rows: [
+              {
+                label: "Town of Firestone",
+                value: "A Sanitation & Waste Management Plan for every special event, naming the contractors for restrooms and trash and describing cleanup during and after the event",
+              },
+              {
+                label: "Town of Frederick",
+                value: "A Trash & Sanitation Plan for events on Town property: the number of receptacles, how often they're emptied, and whether staff or a contracted company hauls the trash; Public Works can set receptacle and restroom counts",
+              },
+              {
+                label: "City of Glendale",
+                value: "The park permit holder supplies trash receptacles, trash pickup, recycling and the cleanup crew",
+              },
+              {
+                label: "Town of Timnath",
+                value: "The site plan shows trash receptacles and dumpsters, and the organizer returns the site to its pre-event condition immediately afterward",
+              },
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "Details for each town are on the [Firestone](/locations/firestone-co), [Frederick](/locations/frederick-co), [Glendale](/locations/glendale-co) and [Timnath](/locations/timnath-co) pages.",
+          },
+        ],
+      },
+      {
+        id: "who-empties",
+        heading: "Who Supplies and Empties the Cans",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Don't assume park trash cans come with the reservation. Firestone's park usage fee includes the park's existing trash cans, but the event holder must supply staff to empty them and remove the trash to a dumpster the event rents, and extra cans come from a rental company at the event's cost. Frederick rents trash cans by the day. Glendale leaves all of it to the permit holder.",
+          },
+          {
+            type: "list",
+            items: [
+              "Put cans at vendor rows, food areas, entrances and seating, not only at the edge of the site",
+              "Assign people to empty cans during the event so nothing overflows",
+              "Mark every can and dumpster on the site plan",
+              "Ask the hauler when the dumpster arrives and leaves, and keep its spot clear of emergency lanes",
+              "Pair trash stations with handwashing near food and restrooms",
+            ],
+          },
+        ],
+      },
+      {
+        id: "stormwater",
+        heading: "Stormwater Rules for Outdoor Events",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Outdoor events can send trash, grease and septage into storm drains. Firestone's special event rules spell out practices that make sense at any park or street event:",
+          },
+          {
+            type: "list",
+            items: [
+              "Monitor waste containers for leaks and respond quickly",
+              "Store waste containers under cover or on grass where possible",
+              "Don't wash out trash receptacles unless the wash water goes to the sanitary sewer",
+              "Keep spill kits on hand and make sure staff and vendors know dumping anything into storm drains is prohibited",
+              "Walk the site during and after the event to pick up loose trash, and sweep roads and parking lots afterward",
+            ],
+          },
+          {
+            type: "callout",
+            text: "Firestone counts accidental releases from portable toilets among the illicit discharges it watches for at events, so ask your restroom provider where units will sit and how they're serviced.",
+          },
+        ],
+      },
+      {
+        id: "small-events",
+        heading: "Cleanup at Pavilions and Small Parties",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "A shelter rental usually doesn't need a written plan, but the cleanup rules still apply and often decide the deposit:",
+          },
+          {
+            type: "list",
+            items: [
+              "[Dacono](/locations/dacono-co): the renter cleans the pavilion and surrounding area, including trash removal, by the end of the reserved slot, and leftover trash can bring cleanup fees",
+              "Town of Milliken: catch and dispose of cooking grease, don't dump hot charcoal on the lawn or in trash cans, and remove table coverings, balloons and decorations",
+              "[Severance](/locations/severance-co): decoration removal, cleanup of trash around the area and proper disposal before you leave",
+              "[Evans](/locations/evans-co): no glass containers in any park, which also keeps broken glass out of the cleanup",
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "Build cleanup time into the reservation. Several cities count setup and cleanup inside the reserved block, so a crew that stays late can cost extra or lose the deposit.",
+          },
+        ],
+      },
+      {
+        id: "questions",
+        heading: "Questions for Rental and Hauling Companies",
+        blocks: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Do you supply trash and recycling containers, or only restrooms?",
+              "Who empties containers during the event, and who hauls the waste afterward?",
+              "What size dumpster fits the expected crowd, and where can it sit?",
+              "When will the dumpster or extra cans be delivered and picked up?",
+              "Can restrooms and handwashing be serviced during a multi-day event?",
+              "What's left for my crew to clean before the site is returned?",
+            ],
+          },
+          {
+            type: "callout",
+            text: "Rules here summarize city documents linked from each city page on this site. They change, and this guide isn't legal advice, so confirm trash, recycling and cleanup requirements with the city that covers your event.",
+          },
+        ],
+      },
+    ],
+    relatedHeading: "Related Planning Guides",
+    relatedResourceSlugs: [
+      "event-restroom-rental-guide",
+      "colorado-event-site-plan-guide",
+      "colorado-park-pavilion-reservation-guide",
+    ],
+    relatedCategorySlugs: ["restroom-trailer-rentals", "party-rentals", "tent-rentals"],
+    cta: {
+      heading: "Ready to Book Restrooms and Rentals?",
+      description: "Browse restroom and party rental options and ask providers what sanitation services they include.",
+      primaryLabel: "Find Restroom Rentals",
+      primaryHref: "/categories/restroom-trailer-rentals",
+      secondaryLabel: "Find Party Rentals",
+      secondaryHref: "/categories/party-rentals",
+    },
+  },
 ];

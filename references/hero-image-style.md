@@ -89,6 +89,11 @@ How it displays: the city page hero renders the image in an `aspect-[3/2]` frame
 | severance-co | public/images/locations/severance-co-event-rentals.webp | 1080x720, 146 KB | Weighted canopy over a round table beside a park picnic shelter and pond, new homes and plains beyond in Severance, CO | 2026-11-18 |
 | carbondale-co | public/images/locations/carbondale-co-event-rentals.webp | 1080x720, 100 KB | Tent edge with round tables, gold chiavari chairs and string lights on a meadow below a snowy peak near Carbondale, Colorado | 2026-11-18 |
 | frederick-co | public/images/locations/frederick-co-event-rentals.webp | 1080x720, 178 KB | Pole tent with round tables, white chiavari chairs and rope stanchions on a lawn above open plains near Frederick, Colorado | 2026-11-18 |
+| firestone-co | public/images/locations/firestone-co-event-rentals.webp | 1080x720, 112 KB | Weighted frame tent with banquet tables beside an open park pavilion on a lawn, mountains on the horizon, near Firestone, CO | 2026-12-02 (QA passed, unattended) |
+| dacono-co | public/images/locations/dacono-co-event-rentals.webp | 1080x720, 92 KB | Rented tables and folding chairs along the curb of a closed residential street, cones and a barricade beyond, in Dacono, CO | 2026-12-02 (QA passed, unattended) |
+| timnath-co | public/images/locations/timnath-co-event-rentals.webp | 1080x720, 110 KB | Round tables with ivory linens and white folding chairs beside a timber park pavilion at sunset in Timnath, Colorado | 2026-12-02 (QA passed, unattended) |
+| wellington-co | public/images/locations/wellington-co-event-rentals.webp | 1080x720, 143 KB | Two weighted pole tents with round tables on a grassy park lawn with cottonwoods and a fence line near Wellington, CO | 2026-12-02 (QA passed, unattended) |
+| evans-co | public/images/locations/evans-co-event-rentals.webp | 1080x720, 214 KB | Park pavilion with linen-covered tables and white folding chairs under big cottonwoods near the river plains in Evans, CO | 2026-12-02 (QA passed, unattended) |
 
 The older Denver, Colorado Springs, Fort Collins and Boulder images are 2 to 3 MB PNG skyline or landmark scenes, and
 two of them contain AI-generated signage text. They don't meet this standard and are on the Friday QA deferred list.
@@ -115,6 +120,8 @@ hero renders beside the H1 only when `heroImage` is set; the resources hub cards
 | accessible-event-rental-guide | public/images/resources/accessible-event-rental-guide.webp | 1080x720, 180 KB | Frame tent with a level floor and open table places, a smooth walkway across the lawn and a stage ramp with handrails | Shipped 2026-11-11 (QA passed, unattended) |
 | colorado-event-tent-heater-guide | public/images/resources/colorado-event-tent-heater-guide.webp | 1080x720, 158 KB | Clear-sided event tent at dusk on a frosty lawn, with a portable heater outside ducting warm air in through a flexible hose | Shipped 2026-11-18 (QA passed, unattended) |
 | colorado-event-rental-booking-timeline | public/images/resources/colorado-event-rental-booking-timeline.webp | 1080x720, 101 KB | Unmarked box truck with stacked chairs, a linen-covered cart and a frame tent with folding chairs on a Colorado park lawn | Shipped 2026-11-18 (QA passed, unattended) |
+| colorado-event-fencing-barricade-guide | public/images/resources/colorado-event-fencing-barricade-guide.webp | 1080x720, 142 KB | Temporary chain-link fence on weighted stands and steel crowd barricades around frame tents on a Colorado park lawn | Shipped 2026-12-02 (QA passed, unattended) |
+| colorado-event-trash-recycling-guide | public/images/resources/colorado-event-trash-recycling-guide.webp | 1080x720, 115 KB | Three lidded wheeled bins beside a handwashing station, with tents and portable restrooms behind on a Colorado lawn | Shipped 2026-12-02 (QA passed, unattended) |
 
 ## Reference Images
 

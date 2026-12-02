@@ -192,4 +192,24 @@ export const locationImages: Record<string, LocationImage> = {
     src: "/images/locations/frederick-co-event-rentals.webp",
     alt: "Pole tent with round tables, white chiavari chairs and rope stanchions on a lawn above open plains near Frederick, Colorado",
   },
+  "firestone-co": {
+    src: "/images/locations/firestone-co-event-rentals.webp",
+    alt: "Weighted frame tent with banquet tables beside an open park pavilion on a lawn, mountains on the horizon, near Firestone, CO",
+  },
+  "dacono-co": {
+    src: "/images/locations/dacono-co-event-rentals.webp",
+    alt: "Rented tables and folding chairs along the curb of a closed residential street, cones and a barricade beyond, in Dacono, CO",
+  },
+  "timnath-co": {
+    src: "/images/locations/timnath-co-event-rentals.webp",
+    alt: "Round tables with ivory linens and white folding chairs beside a timber park pavilion at sunset in Timnath, Colorado",
+  },
+  "wellington-co": {
+    src: "/images/locations/wellington-co-event-rentals.webp",
+    alt: "Two weighted pole tents with round tables on a grassy park lawn with cottonwoods and a fence line near Wellington, CO",
+  },
+  "evans-co": {
+    src: "/images/locations/evans-co-event-rentals.webp",
+    alt: "Park pavilion with linen-covered tables and white folding chairs under big cottonwoods near the river plains in Evans, CO",
+  },
 };

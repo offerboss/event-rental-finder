@@ -1,12 +1,33 @@
 # ERF Published Page Inventory
 
-Last audited: 2026-11-18 (Colorado Growth Towns: Glendale, Johnstown, Severance, Carbondale, Frederick; tent heater guide; event rental booking timeline)
+Last audited: 2026-12-02 (Northern Colorado II: Firestone, Dacono, Timnath, Wellington, Evans; fencing and barricade guide; trash and recycling guide)
 
 Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to www). Deploys: push to `main`, then Vercel auto-deploys.
 
 ---
 
 ## Run Log
+
+### 2026-12-02: ERF Northern Colorado II (Carbon Valley, Poudre Valley and Greeley Area)
+
+- **Cluster choice:** named candidates from the Northern Colorado row of Next Candidate Clusters: Firestone, Dacono,
+  Timnath and Wellington. Milliken was scoped and swapped out because the Town site has shelter rules but no special event,
+  block party, street closure or tent guidance to verify (only a development Special Use Permit). Evans was added as an
+  in-cluster expansion next to the shipped Greeley and Johnstown pages because its pavilion, party trailer, liquor and fire
+  district sources were verifiable.
+- **New rich city pages:** Firestone (`/locations/firestone-co`); Dacono (`/locations/dacono-co`); Timnath
+  (`/locations/timnath-co`); Wellington (`/locations/wellington-co`); Evans (`/locations/evans-co`). Written to search
+  intent and sourced facts, not padded. Similarity gate (03_guardrail.py, rendered main text vs the 51 existing ERF city pages from this build): all PASS, max cosine 0.455 (Firestone vs Frederick), max 5-gram Jaccard 0.038; Dacono 0.410 (Castle Pines), Timnath 0.424 (Windsor), Wellington 0.449 (Berthoud), Evans 0.414 (Montrose).
+- **New resource guides** (publishedAt 2026-12-02, heroes shipped): Event Fencing, Barricades and Emergency Lanes in Colorado (`/resources/colorado-event-fencing-barricade-guide`); Event Trash, Recycling and Cleanup Plans in Colorado
+  (`/resources/colorado-event-trash-recycling-guide`).
+- **Heroes:** five city heroes + two resource heroes, 1080x720 WebP, QA passed unattended (see hero-image-style.md).
+- **Links:** nearby lists updated reciprocally on Frederick, Longmont, Erie (Firestone); Frederick, Erie (Dacono); Fort
+  Collins, Windsor, Severance (Timnath, Wellington); Greeley, Johnstown, Windsor (Evans).
+- **Source conflicts (left out of copy or flagged on page disclaimers, not resolved):** Firestone shelter lead time (seven days on Parks & Trails vs seven business days on Parks & Facilities Reservations; flagged in the disclaimer) and the special event line (50 or more in the definition vs more than 50 for weddings on the reservations page; definition used). Timnath Special Use Application deadline (60 days vs 30 days inside the 2026 packet), earliest pavilion booking (90 vs 180 days), non-resident fee timing (at booking vs within 10 days) and parkland acreage (1,200+ vs 197 acres) on the same pages; all flagged in the disclaimer, acreage and timing left out of copy. Dacono's Fire Department page names both Frederick-Firestone Fire Protection District and Mountain View Fire Rescue; page tells readers to ask the City which district covers the address. Evans alcohol at Riverside Park ball fields (allowed with a special permit on the pavilion page vs strictly prohibited on the parks page); flagged in the disclaimer. Milliken's posted facility rental PDF fees differ from its online fees (not used).
+- **Not used:** most fees and rental rates; Milliken; Poudre Fire Authority tent thresholds on the Timnath page (PFA page
+  blocked to fetches; Timnath links to the Fort Collins page, whose thresholds come from the City of Fort Collins FAQ).
+- **Sources:** see used-keywords.md "Sources logged 2026-12-02".
+- **Sitemap URLs:** 183, now 190. **Location pages:** 51, now 56. **Resource pages:** 18, now 20.
 
 ### 2026-11-18: ERF Colorado Growth Towns (Glendale, NoCo, Carbon Valley, Roaring Fork)
 
@@ -341,7 +362,7 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 | Contact | https://www.eventrentalfinder.com/contact | Yes |
 | Providers | https://www.eventrentalfinder.com/providers | No (empty page) |
 
-## Location Pages (51)
+## Location Pages (56)
 
 | City | County | Format | URL | Added |
 |---|---|---|---|---|
@@ -397,6 +418,11 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 | Severance | Weld County | Rich | https://www.eventrentalfinder.com/locations/severance-co | 2026-11-18 |
 | Carbondale | Garfield County | Rich | https://www.eventrentalfinder.com/locations/carbondale-co | 2026-11-18 |
 | Frederick | Weld County | Rich | https://www.eventrentalfinder.com/locations/frederick-co | 2026-11-18 |
+| Firestone | Weld County | Rich | https://www.eventrentalfinder.com/locations/firestone-co | 2026-12-02 |
+| Dacono | Weld County | Rich | https://www.eventrentalfinder.com/locations/dacono-co | 2026-12-02 |
+| Timnath | Larimer County | Rich | https://www.eventrentalfinder.com/locations/timnath-co | 2026-12-02 |
+| Wellington | Larimer County | Rich | https://www.eventrentalfinder.com/locations/wellington-co | 2026-12-02 |
+| Evans | Weld County | Rich | https://www.eventrentalfinder.com/locations/evans-co | 2026-12-02 |
 
 ## Category Pages (10)
 
@@ -413,7 +439,7 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 | Stage Rentals | https://www.eventrentalfinder.com/categories/stage-rentals |
 | AV & Lighting Rentals | https://www.eventrentalfinder.com/categories/av-lighting-rentals |
 
-## Resource Pages (18)
+## Resource Pages (20)
 
 | Title | URL | Published |
 |---|---|---|
@@ -435,6 +461,8 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 | Accessible Event Rentals: Routes, Ramps, Flooring and Seating | https://www.eventrentalfinder.com/resources/accessible-event-rental-guide | 2026-11-11 |
 | Heating a Rented Event Tent in Colorado: Heaters, Propane and Fire Code Rules | https://www.eventrentalfinder.com/resources/colorado-event-tent-heater-guide | 2026-11-18 |
 | How Far Ahead to Book Event Rentals and Permits in Colorado | https://www.eventrentalfinder.com/resources/colorado-event-rental-booking-timeline | 2026-11-18 |
+| Event Fencing, Barricades and Emergency Lanes in Colorado | https://www.eventrentalfinder.com/resources/colorado-event-fencing-barricade-guide | 2026-12-02 |
+| Event Trash, Recycling and Cleanup Plans in Colorado | https://www.eventrentalfinder.com/resources/colorado-event-trash-recycling-guide | 2026-12-02 |
 
 ### 2026-10-23: ERF QA expansion of thin hub pages
 - **Expanded (official sources only):** Denver, Fort Collins, Boulder, Greeley (about 1,600 words each, up from about 290).
@@ -448,5 +476,5 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 
 | File | URL |
 |---|---|
-| Sitemap (183 URLs) | https://www.eventrentalfinder.com/sitemap.xml |
+| Sitemap (190 URLs) | https://www.eventrentalfinder.com/sitemap.xml |
 | Robots | https://www.eventrentalfinder.com/robots.txt |

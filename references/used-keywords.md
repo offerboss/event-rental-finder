@@ -1,6 +1,6 @@
 # ERF Used Keywords Tracker
 
-Last updated: 2026-11-18 (Colorado Growth Towns: Glendale, Johnstown, Severance, Carbondale, Frederick; tent heater and booking timeline guides)
+Last updated: 2026-12-02 (Northern Colorado II: Firestone, Dacono, Timnath, Wellington, Evans; fencing and barricade guide; trash and recycling guide)
 
 Track the primary keyword for each live page so new pages don't cannibalize existing ones. Before you target a new
 keyword, check this file. When a page goes live, log it here.
@@ -78,6 +78,11 @@ Rental Finder"). Secondary terms come from the six use-case categories emphasize
 | Severance | event rentals Severance CO | /locations/severance-co | inflatable, tent, restroom-trailer, table-chair, party, av-lighting | 2026-11-18 |
 | Carbondale | event rentals Carbondale CO | /locations/carbondale-co | wedding, tent, inflatable, table-chair, stage, party | 2026-11-18 |
 | Frederick | event rentals Frederick CO | /locations/frederick-co | tent, restroom-trailer, table-chair, inflatable, party, stage | 2026-11-18 |
+| Firestone | event rentals Firestone CO | /locations/firestone-co | party, inflatable, wedding, restroom-trailer, stage, tent | 2026-12-02 |
+| Dacono | event rentals Dacono CO | /locations/dacono-co | table-chair, party, tent, inflatable, av-lighting, stage | 2026-12-02 |
+| Timnath | event rentals Timnath CO | /locations/timnath-co | table-chair, party, restroom-trailer, tent, av-lighting, stage | 2026-12-02 |
+| Wellington | event rentals Wellington CO | /locations/wellington-co | tent, table-chair, wedding, av-lighting, stage, party | 2026-12-02 |
+| Evans | event rentals Evans CO | /locations/evans-co | table-chair, restroom-trailer, party, tent, av-lighting, wedding | 2026-12-02 |
 
 
 Secondary angles in use (don't build a second page around these without differentiating it):
@@ -111,6 +116,16 @@ Secondary angles in use (don't build a second page around these without differen
   Event Task Force.
 - Frederick: Frederick Special Event Permit site plan; Trash & Sanitation Plan; Frederick block party permit;
   Frederick-Firestone Fire tent permit (400 sq ft or more).
+- Firestone: Firestone shelter permit (49 or fewer, receipt is the permit); External Special Event Application (50+);
+  bounce house Temporary Structure Permit on any property; Peninsula Park restrooms locked; stormwater and sanitation plan.
+- Dacono: Clem Dufour Park pavilion (residents, 40 people, no inflatables or grills); Dacono Event Permit questionnaire
+  (25+); Dacono block party rules and emergency lane.
+- Timnath: Timnath pavilion rental (50 max, no bounce houses); Timnath Special Use Permit (100+); amplified music permit
+  and 10 p.m. cutoff; ROW permit and 10-day owner notice.
+- Wellington: Wellington Special Event Permit (90 days); Wellington Fire Protection District permit (50+); tent spacing
+  and 700 sq ft side-by-side limit; Town fencing and power panel rentals.
+- Evans: Evans pavilion capacities (City Park, Village, Prairie View, Renaissance, Ridge); seasonal park restrooms;
+  Neighborhood Party Trailer; Evans Fire Protection District tent permit.
 
 ## Category Pages
 
@@ -151,6 +166,8 @@ Secondary angles in use (don't build a second page around these without differen
 | accessible event rentals / ADA event planning (routes, ramps, seating) | /resources/accessible-event-rental-guide | 2026-11-11 |
 | Colorado event tent heater / heating a tent | /resources/colorado-event-tent-heater-guide | 2026-11-18 |
 | how far ahead to book event rentals Colorado / rental booking timeline | /resources/colorado-event-rental-booking-timeline | 2026-11-18 |
+| Colorado event fencing / barricade rental / emergency access lane | /resources/colorado-event-fencing-barricade-guide | 2026-12-02 |
+| Colorado event trash plan / event recycling and sanitation plan | /resources/colorado-event-trash-recycling-guide | 2026-12-02 |
 
 Secondary angles in use for resources (don't build a second page around these without differentiating it):
 
@@ -191,6 +208,35 @@ Secondary angles in use for resources (don't build a second page around these wi
 - Booking timeline guide: city permit lead times already published on ERF pages (plus Glendale, Johnstown, Severance,
   Carbondale, Frederick); order of booking (site and permit first, then tent, restrooms, tables); no invented
   provider lead times.
+- Fencing and barricade guide: when applications ask for fencing (Frederick perimeter, state DR 8439 alcohol control,
+  Firestone and Timnath site plans); 20-foot emergency lanes (Firestone, Timnath, Dacono, Wellington Fire); who supplies
+  street-closure barricades (Dacono, Frederick, Firestone, Timnath, Wellington, Fort Collins); anchoring where parks ban
+  stakes (Glendale, Johnstown); Wellington Town fencing rental.
+- Trash and recycling guide: sanitation and trash plans (Firestone, Frederick, Glendale, Timnath); who empties park cans;
+  Firestone stormwater practices; pavilion cleanup rules (Dacono, Milliken, Severance, Evans glass ban); no hauling
+  prices or dumpster sizing claims.
+
+### Sources logged 2026-12-02 (official only)
+
+- Firestone: firestoneco.gov Parks & Trails (568); Parks & Facilities Reservations (1852); External Special Event
+  Application (361); 2026 External Special Events Application (CivicPlus form 47290); Amilia facility bookings list.
+  Frederick-Firestone Fire Protection District plan review/permit application (logged 2026-11-18).
+- Dacono: daconoco.gov Pavilion Rules and Regulations (DocumentCenter 3271); Facilities (464); Event & Block Party
+  Permits (1132); 2026 Event Permit Questionnaire (8519); Block Party Permit Application Packet (4357); Fire Department
+  (196). Mountain View Fire Rescue Prevention page.
+- Timnath: timnath.org Town Facility Rentals; Parks, Trails, and Open Spaces; Special Use Application Packet (2026
+  update). Ordinance No. 11, Series 2025 (2024 IFC with Poudre Fire Authority amendments, timnath.civicweb.net 111783).
+  City of Fort Collins Special Event Permit FAQs (PFA tent thresholds, used via the Fort Collins page link).
+- Wellington: wellingtoncolorado.gov Special Events (372); Park and Facility Rentals (640); 2026 fee schedule
+  (DocumentCenter 5329). Wellington Fire Protection District Special Events page and Special Event Guidelines (rev.
+  2022-02-10).
+- Evans: evanscolorado.gov Park Pavilion Rentals; Parks; Neighborhood Party Trailer Reservation; 2026 fee schedule;
+  Special Event Permits page (state DR 8439 Special Events Permit application). Evans Fire Protection District Fire Code
+  Permit Process page and IFC Section 105 permit table.
+- Guides: reuse the sources above plus previously logged Frederick (block party form, special event application),
+  Glendale (park rental guidelines), Johnstown (park rules), Severance (special events page) and Fort Collins (special
+  event FAQs). Town of Milliken Parks & Lakes page (pavilion cleanup rules) for the trash guide.
+- Dropped: Milliken (no verifiable special event, block party or tent guidance on the Town site).
 
 ### Sources logged 2026-11-18 (official only)
 

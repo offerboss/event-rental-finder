@@ -1,6 +1,6 @@
 # ERF Content Strategy
 
-Last updated: 2026-11-11 (South Metro, Superior and Edgewater infill run shipped: 5 cities + 2 resources, with heroes)
+Last updated: 2026-12-02 (Northern Colorado II run shipped: Firestone, Dacono, Timnath, Wellington, Evans + 2 resources, with heroes)
 
 Event Rental Finder (https://www.eventrentalfinder.com) is a Colorado event rental directory. The site has location
 pages, category pages and planning resources. Providers are not listed yet, so content has to help planners on its own
@@ -462,11 +462,64 @@ Nearby links (all reciprocal):
 
 ---
 
+### Week of 2026-11-30 Progress
+
+| Item | Target | Shipped | Pages |
+|---|---|---|---|
+| New city pages (rich) | 5 | 5 | Firestone, Dacono, Timnath, Wellington, Evans |
+| New planning resources | 2 | 2 | Colorado event fencing and barricade guide; Colorado event trash and recycling guide |
+
+---
+
+## Current Cluster: Northern Colorado II (Carbon Valley, Poudre Valley and Greeley Area)
+
+Chosen from the Northern Colorado row of Next Candidate Clusters (Firestone, Dacono, Timnath, Wellington). Milliken was
+swapped out because the Town site has no special event, block party or tent guidance to verify; Evans was added next to
+the shipped Greeley and Johnstown pages because its pavilion, party trailer, liquor and fire district sources were
+verifiable. Shipped 2026-12-02 with heroes.
+
+Cluster local angles (keep future pages distinct from these):
+
+- **Firestone:** 49-or-fewer shelter permits booked online (receipt is the permit); External Special Event Application at
+  50+ with 60-day filing and rush fee; site map with 20-foot emergency lanes and parking for a third of attendees;
+  Sanitation & Waste Management Plan and stormwater practices; every bounce house needs a fire district Temporary
+  Structure Permit; Peninsula Park restrooms locked; 80 percent street-closure petition.
+- **Dacono:** one resident-only pavilion at Clem Dufour Park (40 people, four-hour slots, no alcohol, glass, inflatables
+  or grills); Event Permit questionnaire from 25 people; block party rules (majority petition, 10 a.m.–10 p.m., under 100,
+  emergency lane, City barricades). Fire district named two ways on the City page (flagged).
+- **Timnath:** pavilions at Community Park and WildWing (50 max private use, no bounce houses at any park, 30-minute
+  setup/takedown); business use needs licensing and a special event permit; Special Use Permit at 100+ or primary park
+  use; detailed site plan (cords and covers, restroom calculator, fence anchoring); amplified music permit and 10 p.m.
+  cutoff; ROW permit with MUTCD plan and 10-day owner notice; PFA fire code.
+- **Wellington:** Town Special Event Permit 90 days out; Wellington Fire Protection District permit at 50+ (60 days,
+  Public Safety Plan); tents over 200 sq ft, 12-foot spacing, 700 sq ft side-by-side cap, 36-inch aisles, generator and
+  propane distances; Town fencing and power panel rentals.
+- **Evans:** pavilion capacities from about 30 to 120; seasonal restrooms and parks without power or restrooms; payment
+  at booking, 14-day refund cutoff; no glass; free Neighborhood Party Trailer (April–October, community events only);
+  state Special Events Permit for nonprofit alcohol; Evans Fire Protection District tent permit.
+
+Nearby links (all reciprocal):
+
+| Page | nearbyCities |
+|---|---|
+| Firestone | frederick, longmont, erie, dacono |
+| Dacono | frederick, firestone, erie |
+| Timnath | fort-collins, windsor, severance, wellington |
+| Wellington | fort-collins, timnath, severance, windsor |
+| Evans | greeley, johnstown, windsor |
+| Frederick / Erie | + firestone, dacono |
+| Longmont | + firestone |
+| Fort Collins / Severance | + timnath, wellington |
+| Windsor | + timnath, wellington, evans |
+| Greeley / Johnstown | + evans |
+
+---
+
 ## Next Candidate Clusters
 
 | Cluster | Candidate cities | Notes |
 |---|---|---|
-| Northern Colorado / Estes Park | Windsor, Longmont, Estes Park, Berthoud, Erie | Shipped 2026-10-14 (see Current Cluster above). Johnstown and Severance shipped 2026-11-18; Frederick (Carbon Valley) shipped 2026-11-18. Further candidates to scope: Loveland/Fort Collins/Greeley upgrades, Firestone, Dacono, Milliken, Timnath, Wellington |
+| Northern Colorado / Estes Park | Windsor, Longmont, Estes Park, Berthoud, Erie | Shipped 2026-10-14 (see Current Cluster above). Johnstown and Severance shipped 2026-11-18; Frederick (Carbon Valley) shipped 2026-11-18. Firestone, Dacono, Timnath, Wellington and Evans shipped 2026-12-02. Further candidates to scope: Loveland/Fort Collins/Greeley upgrades, Milliken (Town site lacks event/permit guidance as of 2026-12-02; retry), Mead, LaSalle, Platteville |
 | Denver infill | Littleton, Centennial, Westminster, Thornton, Parker | Shipped 2026-10-08; Infill II (Englewood, Northglenn, Broomfield, Commerce City, Brighton) shipped 2026-10-28; West Metro / Lone Tree / East Boulder County (Wheat Ridge, Golden, Lone Tree, Louisville, Lafayette) shipped 2026-11-04. Infill III (Castle Pines, Superior, Edgewater, Greenwood Village, Cherry Hills Village) shipped 2026-11-11. Glendale shipped 2026-11-18. Further candidates: Sheridan and Federal Heights need verifiable official City sources (Sheridan parks are South Suburban) |
 | Western Slope | Fruita, Palisade, Montrose, Rifle, Glenwood Springs | Shipped 2026-10-21. Carbondale shipped 2026-11-18. Further candidates: Delta (needs verifiable official sources), New Castle (official site blocked to fetches 2026-11-18; retry), Grand Junction hub upgrade |
 

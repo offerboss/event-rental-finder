@@ -1,6 +1,6 @@
 # ERF Used Keywords Tracker
 
-Last updated: 2026-12-02 (Northern Colorado II: Firestone, Dacono, Timnath, Wellington, Evans; fencing and barricade guide; trash and recycling guide)
+Last updated: 2026-12-10 (Mead, Platteville, Kersey, Hudson, Federal Heights; special event permit guide; community center rental guide)
 
 Track the primary keyword for each live page so new pages don't cannibalize existing ones. Before you target a new
 keyword, check this file. When a page goes live, log it here.
@@ -83,6 +83,11 @@ Rental Finder"). Secondary terms come from the six use-case categories emphasize
 | Timnath | event rentals Timnath CO | /locations/timnath-co | table-chair, party, restroom-trailer, tent, av-lighting, stage | 2026-12-02 |
 | Wellington | event rentals Wellington CO | /locations/wellington-co | tent, table-chair, wedding, av-lighting, stage, party | 2026-12-02 |
 | Evans | event rentals Evans CO | /locations/evans-co | table-chair, restroom-trailer, party, tent, av-lighting, wedding | 2026-12-02 |
+| Mead | event rentals Mead CO | /locations/mead-co | table-chair, tent, wedding, restroom-trailer, inflatable, av-lighting | 2026-12-10 |
+| Platteville | event rentals Platteville CO | /locations/platteville-co | table-chair, tent, restroom-trailer, wedding, av-lighting, party | 2026-12-10 |
+| Kersey | event rentals Kersey CO | /locations/kersey-co | party, table-chair, inflatable, av-lighting, tent, restroom-trailer | 2026-12-10 |
+| Hudson | event rentals Hudson CO | /locations/hudson-co | tent, stage, restroom-trailer, party, table-chair, av-lighting | 2026-12-10 |
+| Federal Heights | event rentals Federal Heights CO | /locations/federal-heights-co | party, inflatable, table-chair, tent, av-lighting, restroom-trailer | 2026-12-10 |
 
 
 Secondary angles in use (don't build a second page around these without differentiating it):
@@ -126,6 +131,16 @@ Secondary angles in use (don't build a second page around these without differen
   and 700 sq ft side-by-side limit; Town fencing and power panel rentals.
 - Evans: Evans pavilion capacities (City Park, Village, Prairie View, Renaissance, Ridge); seasonal park restrooms;
   Neighborhood Party Trailer; Evans Fire Protection District tent permit.
+- Mead: Mead park shelter seat counts (4 to 16); power and water only at Town Park; Mead Community Event Application
+  seven-question test (100+, tents over 10x10); 10-inch stake limit; Mountain View Fire Rescue plan review.
+- Platteville: Lincoln, Riverview and Rogers Farm shelter sizes; half-day shelter blocks; Public Facility Alcohol Permit;
+  Platteville Community Center room; Platteville-Gilcrest Fire tent and canopy permit.
+- Kersey: Centennial and Kohler Park pavilions; no bounce houses or large equipment in Kersey parks; Kersey police
+  loudspeaker permit; assembly permit for 30+.
+- Hudson: Memorial Park and Cedar Park pavilions; 10 p.m. park curfew; Hudson special event permit on private property;
+  sketch map tent dimensions; Hudson Fire Protection District permits.
+- Federal Heights: Ruston and Messina parks; Hyland Hills Carstens Park pavilion (50); Hyland Hills bounce house written
+  permission and COI; Federal Heights Temporary Use Permit for street events; Fire Marshal tent permit.
 
 ## Category Pages
 
@@ -168,6 +183,8 @@ Secondary angles in use (don't build a second page around these without differen
 | how far ahead to book event rentals Colorado / rental booking timeline | /resources/colorado-event-rental-booking-timeline | 2026-11-18 |
 | Colorado event fencing / barricade rental / emergency access lane | /resources/colorado-event-fencing-barricade-guide | 2026-12-02 |
 | Colorado event trash plan / event recycling and sanitation plan | /resources/colorado-event-trash-recycling-guide | 2026-12-02 |
+| Colorado special event permit / when do I need an event permit | /resources/colorado-special-event-permit-guide | 2026-12-10 |
+| Colorado community center rental / town hall room rental for a party | /resources/colorado-community-center-rental-guide | 2026-12-10 |
 
 Secondary angles in use for resources (don't build a second page around these without differentiating it):
 
@@ -215,6 +232,37 @@ Secondary angles in use for resources (don't build a second page around these wi
 - Trash and recycling guide: sanitation and trash plans (Firestone, Frederick, Glendale, Timnath); who empties park cans;
   Firestone stormwater practices; pavilion cleanup rules (Dacono, Milliken, Severance, Evans glass ban); no hauling
   prices or dumpster sizing claims.
+- Special event permit guide: when a gathering becomes a special event (headcount thresholds from Dacono 25, Westminster
+  25, Kersey 30, Firestone 50, Mead 100, Timnath 100, Johnstown over 100); non-headcount triggers (public invitation,
+  alcohol, amplified sound, streets, tents over 10x10, vendors); Hudson private-property reach; lead times (Hudson,
+  Federal Heights, Northglenn, Mead, Firestone, Wellington); fire district permits as a separate step. Doesn't repeat
+  the block party, site plan or liquor guides; links to them.
+- Community center rental guide: what town rooms include (Mead The Peak, Platteville, Delta Recreation Center, Milliken,
+  Timnath Town Center, Pueblo George L. Williams Hall); seated vs standing capacity; non-commercial kitchens; wall,
+  setup-time, walk-through and alcohol rules. No room fees.
+
+### Sources logged 2026-12-10 (official only)
+
+- Mead: meadco.gov Facilities & Reservations (parksandrec); Parks and Shelter Reservation Fees and general rules (media
+  27126); Community Events Information and Guidelines packet (media 44371, current; media 25906 older edition used only
+  to identify superseded figures); Mountain View Fire Rescue page (meadco.gov/fire). Mountain View Fire Rescue
+  Application for Plan Review (special event box, 10 business days) and Communities We Serve page (mvfpd.org).
+- Platteville: plattevillegov.org Facility Rentals; Community Center and Ball Field Complex; Park Shelter Rental Form;
+  Community Center Rental Agreement/Application; Licenses and Permits; Community Events and Harvest Daze pages.
+  Platteville-Gilcrest Fire Protection District Permits page, Plan Review Worksheet and fee schedule.
+- Kersey: kerseygov.com Town Park Information; Park Pavilion/Shelter Reservation Information; Reserve page; Park Shelter
+  Reservation online form general rules (kerseyco.rja.revize.com/forms/7577).
+- Hudson: hudsonco.gov Parks; Permits and Licenses; Pavilion Reservation Request (Municipal Code 10-92); Special Event
+  Submittal Checklist (April 2026); draft 2024 IFC amendments posted by the Town. Hudson Fire Protection District Fire
+  Prevention page and contractor fact sheet.
+- Federal Heights: fedheights.org Resident Resources; Temporary Uses; 2026 fee schedule; Fire Department page and
+  Operational Fire Safety Permit Application (rev. March 2026). Hyland Hills Park and Recreation District Carstens Park
+  Pavilion WebTrac listing, Parks/Pavilions Policies, General Rules and Regulations (Board adopted 2025-01-14) and
+  Parks & Facilities page.
+- Guides: reuse the city sources above and previously logged Dacono, Westminster, Firestone, Timnath, Johnstown,
+  Severance, Northglenn, Wellington, Pueblo and Front Range Fire Rescue (Special Event Permits page) sources; City of
+  Delta Recreation Center Facility Rentals page; Town of Milliken facility listing (Community Room, 119 max occupants).
+- Dropped or deferred: Milliken, New Castle, Delta (city page), Sheridan, LaSalle (see published-pages.md run log).
 
 ### Sources logged 2026-12-02 (official only)
 

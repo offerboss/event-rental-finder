@@ -1,6 +1,6 @@
 # ERF Hero Image Style
 
-Last updated: 2026-11-11 (standard unchanged; Denver Infill III heroes shipped)
+Last updated: 2026-12-10 (standard unchanged; Weld County Towns and Federal Heights heroes shipped)
 
 **Approval status:** Heroes that pass this standard and the QA checklist may publish unattended. Regenerate failures rather than asking for per-image approval. (Unattended publishing authorized 2026-10-05.)
 
@@ -94,6 +94,11 @@ How it displays: the city page hero renders the image in an `aspect-[3/2]` frame
 | timnath-co | public/images/locations/timnath-co-event-rentals.webp | 1080x720, 110 KB | Round tables with ivory linens and white folding chairs beside a timber park pavilion at sunset in Timnath, Colorado | 2026-12-02 (QA passed, unattended) |
 | wellington-co | public/images/locations/wellington-co-event-rentals.webp | 1080x720, 143 KB | Two weighted pole tents with round tables on a grassy park lawn with cottonwoods and a fence line near Wellington, CO | 2026-12-02 (QA passed, unattended) |
 | evans-co | public/images/locations/evans-co-event-rentals.webp | 1080x720, 214 KB | Park pavilion with linen-covered tables and white folding chairs under big cottonwoods near the river plains in Evans, CO | 2026-12-02 (QA passed, unattended) |
+| mead-co | public/images/locations/mead-co-event-rentals.webp | 1080x720, 90 KB | White park gazebo, a small frame tent and round tables with ivory linens on a lawn beside a lake near Mead, Colorado | 2026-12-10 (QA passed, unattended) |
+| platteville-co | public/images/locations/platteville-co-event-rentals.webp | 1080x720, 220 KB | Steel-roof park shelter with picnic tables beside a canopy and round tables in ivory linens in Platteville, Colorado | 2026-12-10 (QA passed, unattended) |
+| kersey-co | public/images/locations/kersey-co-event-rentals.webp | 1080x720, 260 KB | Open park pavilion with linen-covered tables and cornhole boards on the lawn under large shade trees in Kersey, Colorado | 2026-12-10 (QA passed, unattended) |
+| hudson-co | public/images/locations/hudson-co-event-rentals.webp | 1080x720, 146 KB | White frame tent over round tables with ivory linens and teal napkins on a park lawn by a pond on the plains in Hudson, CO | 2026-12-10 (QA passed, unattended) |
+| federal-heights-co | public/images/locations/federal-heights-co-event-rentals.webp | 1080x720, 170 KB | White canopy and round tables with ivory linens on a park lawn with homes and foothills beyond in Federal Heights, CO | 2026-12-10 (QA passed, unattended) |
 
 The older Denver, Colorado Springs, Fort Collins and Boulder images are 2 to 3 MB PNG skyline or landmark scenes, and
 two of them contain AI-generated signage text. They don't meet this standard and are on the Friday QA deferred list.
@@ -122,6 +127,8 @@ hero renders beside the H1 only when `heroImage` is set; the resources hub cards
 | colorado-event-rental-booking-timeline | public/images/resources/colorado-event-rental-booking-timeline.webp | 1080x720, 101 KB | Unmarked box truck with stacked chairs, a linen-covered cart and a frame tent with folding chairs on a Colorado park lawn | Shipped 2026-11-18 (QA passed, unattended) |
 | colorado-event-fencing-barricade-guide | public/images/resources/colorado-event-fencing-barricade-guide.webp | 1080x720, 142 KB | Temporary chain-link fence on weighted stands and steel crowd barricades around frame tents on a Colorado park lawn | Shipped 2026-12-02 (QA passed, unattended) |
 | colorado-event-trash-recycling-guide | public/images/resources/colorado-event-trash-recycling-guide.webp | 1080x720, 115 KB | Three lidded wheeled bins beside a handwashing station, with tents and portable restrooms behind on a Colorado lawn | Shipped 2026-12-02 (QA passed, unattended) |
+| colorado-special-event-permit-guide | public/images/resources/colorado-special-event-permit-guide.webp | 1080x720, 141 KB | Frame tent over a small stage with speakers, two portable restrooms behind temporary fencing and round tables on a park lawn | Shipped 2026-12-10 (QA passed, unattended) |
+| colorado-community-center-rental-guide | public/images/resources/colorado-community-center-rental-guide.webp | 1080x720, 70 KB | Community center hall set with round tables in ivory linens and white folding chairs in soft window light | Shipped 2026-12-10 (QA passed, unattended) |
 
 ## Reference Images
 

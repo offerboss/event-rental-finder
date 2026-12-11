@@ -1,6 +1,6 @@
 # ERF Content Strategy
 
-Last updated: 2026-12-02 (Northern Colorado II run shipped: Firestone, Dacono, Timnath, Wellington, Evans + 2 resources, with heroes)
+Last updated: 2026-12-10 (Weld County Towns and Federal Heights run shipped: Mead, Platteville, Kersey, Hudson, Federal Heights + 2 resources, with heroes; make-up for the 2026-12-09 run)
 
 Event Rental Finder (https://www.eventrentalfinder.com) is a Colorado event rental directory. The site has location
 pages, category pages and planning resources. Providers are not listed yet, so content has to help planners on its own
@@ -513,15 +513,62 @@ Nearby links (all reciprocal):
 | Windsor | + timnath, wellington, evans |
 | Greeley / Johnstown | + evans |
 
+### Week of 2026-12-07 Progress
+
+| Item | Target | Shipped | Pages |
+|---|---|---|---|
+| New city pages (rich) | 5 | 5 | Mead, Platteville, Kersey, Hudson, Federal Heights (shipped Thursday 2026-12-10 as the make-up for Wednesday) |
+| New planning resources | 2 | 2 | Colorado special event permit guide; Colorado community center rental guide |
+
+---
+
+## Current Cluster: Weld County Towns and Federal Heights
+
+Mead and Platteville come from the Northern Colorado row and Federal Heights from the Denver infill row of Next Candidate
+Clusters. Kersey and Hudson were added as Weld County expansions beside the shipped Greeley, Evans, Brighton and
+Commerce City pages because their sources were verifiable. Milliken, New Castle, Delta and Sheridan were re-checked and
+deferred again (see published-pages.md). Shipped 2026-12-10 with heroes.
+
+Cluster local angles (keep future pages distinct from these):
+
+- **Mead:** tiny shelters (4 to 16 seats), power and water only at Town Park, four-hour blocks booked 10 days out; the
+  seven-question Community Event test (100+, alcohol, vendors, amplified sound, streets, park impact, tents over 10x10);
+  60-day application with $1M insurance; 10-inch stake limit; trash and restroom plans; Mountain View Fire Rescue review.
+- **Platteville:** three shelters from 30x60 to 12x12; half-day blocks; deposit over 25 people; Public Facility Alcohol
+  Permit (21+); Community Center room with limited tables and a capacity conflict; Platteville-Gilcrest Fire tent permit.
+- **Kersey:** Centennial and Kohler Park pavilions; no bounce houses or large equipment; police loudspeaker permit;
+  assembly permit at 30+; seven business days; 9 a.m.–10 p.m. hours; private-yard alternatives.
+- **Hudson:** Memorial and Cedar Park pavilions; 10 p.m.–6 a.m. curfew; special event code that reaches private property;
+  sketch map with tent and trailer dimensions; 21/30-day lead times; Hudson Fire (draft 700 sq ft tent, 400 sq ft stage).
+- **Federal Heights:** City parks (Ruston, Messina) vs Hyland Hills district parks; Carstens pavilion (50, alcohol by
+  phone 30 days out); Hyland Hills bounce house approval and COIs; Temporary Use Permit for street events; no fireworks;
+  Fire Marshal operational permits.
+
+Nearby links (all reciprocal):
+
+| Page | nearbyCities |
+|---|---|
+| Mead | longmont, firestone, frederick, berthoud, johnstown |
+| Platteville | evans, greeley, kersey, firestone |
+| Kersey | greeley, evans, platteville |
+| Hudson | brighton, commerce-city, thornton |
+| Federal Heights | westminster, thornton, northglenn, broomfield |
+| Longmont / Frederick / Berthoud / Johnstown | + mead |
+| Firestone | + mead, platteville |
+| Evans / Greeley | + platteville, kersey |
+| Brighton / Commerce City | + hudson |
+| Thornton | + hudson, federal-heights |
+| Westminster / Northglenn / Broomfield | + federal-heights |
+
 ---
 
 ## Next Candidate Clusters
 
 | Cluster | Candidate cities | Notes |
 |---|---|---|
-| Northern Colorado / Estes Park | Windsor, Longmont, Estes Park, Berthoud, Erie | Shipped 2026-10-14 (see Current Cluster above). Johnstown and Severance shipped 2026-11-18; Frederick (Carbon Valley) shipped 2026-11-18. Firestone, Dacono, Timnath, Wellington and Evans shipped 2026-12-02. Further candidates to scope: Loveland/Fort Collins/Greeley upgrades, Milliken (Town site lacks event/permit guidance as of 2026-12-02; retry), Mead, LaSalle, Platteville |
-| Denver infill | Littleton, Centennial, Westminster, Thornton, Parker | Shipped 2026-10-08; Infill II (Englewood, Northglenn, Broomfield, Commerce City, Brighton) shipped 2026-10-28; West Metro / Lone Tree / East Boulder County (Wheat Ridge, Golden, Lone Tree, Louisville, Lafayette) shipped 2026-11-04. Infill III (Castle Pines, Superior, Edgewater, Greenwood Village, Cherry Hills Village) shipped 2026-11-11. Glendale shipped 2026-11-18. Further candidates: Sheridan and Federal Heights need verifiable official City sources (Sheridan parks are South Suburban) |
-| Western Slope | Fruita, Palisade, Montrose, Rifle, Glenwood Springs | Shipped 2026-10-21. Carbondale shipped 2026-11-18. Further candidates: Delta (needs verifiable official sources), New Castle (official site blocked to fetches 2026-11-18; retry), Grand Junction hub upgrade |
+| Northern Colorado / Estes Park | Windsor, Longmont, Estes Park, Berthoud, Erie | Shipped 2026-10-14 (see Current Cluster above). Johnstown and Severance shipped 2026-11-18; Frederick (Carbon Valley) shipped 2026-11-18. Firestone, Dacono, Timnath, Wellington and Evans shipped 2026-12-02. Mead, Platteville, Kersey and Hudson shipped 2026-12-10. Further candidates to scope: Loveland/Fort Collins/Greeley upgrades, Milliken (Town site still lacks event/permit guidance as of 2026-12-10; retry), LaSalle, Gilcrest, Lochbuie |
+| Denver infill | Littleton, Centennial, Westminster, Thornton, Parker | Shipped 2026-10-08; Infill II (Englewood, Northglenn, Broomfield, Commerce City, Brighton) shipped 2026-10-28; West Metro / Lone Tree / East Boulder County (Wheat Ridge, Golden, Lone Tree, Louisville, Lafayette) shipped 2026-11-04. Infill III (Castle Pines, Superior, Edgewater, Greenwood Village, Cherry Hills Village) shipped 2026-11-11. Glendale shipped 2026-11-18. Federal Heights shipped 2026-12-10. Further candidates: Sheridan needs verifiable official City event sources (its parks are South Suburban) |
+| Western Slope | Fruita, Palisade, Montrose, Rifle, Glenwood Springs | Shipped 2026-10-21. Carbondale shipped 2026-11-18. Further candidates: Delta (only recreation center rentals verified as of 2026-12-10; needs park/event rules), New Castle (official site still returns a bot check to fetches 2026-12-10; retry), Grand Junction hub upgrade |
 
 ---
 

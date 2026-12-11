@@ -4077,4 +4077,330 @@ export const resources: ResourceArticle[] = [
       secondaryHref: "/categories/party-rentals",
     },
   },
+  {
+    title: "When Does a Colorado Event Need a Special Event Permit?",
+    slug: "colorado-special-event-permit-guide",
+    excerpt: "How Colorado towns decide when a party, reunion or festival needs a special event permit instead of a simple park reservation: headcounts, public invitations, alcohol, sound, street closures and tents.",
+    category: "Permits",
+    stateCode: "CO",
+    publishedAt: "2026-12-10",
+    heroImage: {
+      src: "/images/resources/colorado-special-event-permit-guide.webp",
+      alt: "Frame tent over a small stage with speakers, two portable restrooms behind temporary fencing and round tables on a park lawn",
+    },
+    metaTitle: "Colorado Special Event Permit Guide | Event Rental Finder",
+    metaDescription: "When a Colorado gathering needs a city special event permit: attendance thresholds, public invitations, alcohol, amplified sound, street closures and tents, with lead times from Mead, Hudson, Firestone and more.",
+    h1: "When a Colorado Event Needs a Special Event Permit",
+    topicCategorySlug: "tent-rentals",
+    intro: [
+      "A park reservation holds a shelter for a few hours. A special event permit is a separate review, and Colorado towns decide when you need one in different ways: some count heads, some look at whether the public is invited, and many add triggers for alcohol, amplified sound, street closures and tents. The rental order is often what tips an event over the line.",
+      "This guide compares those triggers and lead times across the Colorado towns covered on this site, explains how fire district permits fit in, and lists what to ask before you book. Rules change and vary by city, so confirm with the city or town that covers your site.",
+    ],
+    sections: [
+      {
+        id: "headcount",
+        heading: "Attendance Thresholds Differ by Town",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Guest count is the most common trigger, but the number isn't the same from town to town, and it often comes with conditions such as exclusive use of a park or a public invitation.",
+          },
+          {
+            type: "table",
+            rows: [
+              { label: "City of Dacono", value: "An Event Permit may be needed for an organized gathering of 25 or more that needs exclusive use of a right-of-way, affects traffic or creates a public safety hazard" },
+              { label: "City of Westminster", value: "A Special Event – Temporary Use Permit for an event open to the public that expects 25 or more people and uses City property" },
+              { label: "Town of Kersey", value: "A Park Use Application and Permit to Conduct Assembly in Public Parks for groups of 30 or more" },
+              { label: "Town of Firestone", value: "An External Special Event for a gathering of 50 or more that needs exclusive use of Town space or closes a road" },
+              { label: "Town of Mead", value: "A Community Event Application for an anticipated attendance of 100 or more" },
+              { label: "Town of Timnath", value: "A Special Use Permit for a gathering of 100 or more people or primary use of a Town park or facility" },
+              { label: "Town of Johnstown", value: "Groups over 100, or any event that closes a road or sidewalk, may need a Special Event Permit" },
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "Each town's details are on the [Dacono](/locations/dacono-co), [Westminster](/locations/westminster-co), [Kersey](/locations/kersey-co), [Firestone](/locations/firestone-co), [Mead](/locations/mead-co), [Timnath](/locations/timnath-co) and [Johnstown](/locations/johnstown-co) pages.",
+          },
+        ],
+      },
+      {
+        id: "other-triggers",
+        heading: "Triggers That Have Nothing to Do With Headcount",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "A small party can still need a permit. These are the triggers that show up most often in the town rules covered here:",
+          },
+          {
+            type: "list",
+            items: [
+              "Public invitation or admission: [Severance](/locations/severance-co) requires a Special Event Permit when the public is invited or admission is charged, and [Mead](/locations/mead-co) lists both among the triggers for its Community Event Application",
+              "Alcohol: Mead and Severance both send events with alcohol to the event process; see the [special event liquor permit guide](/resources/colorado-special-event-liquor-permit-guide) for the state side",
+              "Amplified sound: Mead flags sound beyond a small personal speaker, [Timnath](/locations/timnath-co) prohibits amplified systems in parks without a special event permit, and [Kersey](/locations/kersey-co) requires a police permit for loudspeakers",
+              "Streets and sidewalks: [Federal Heights](/locations/federal-heights-co) handles special events that affect public streets with a Temporary Use Permit, and [Wellington](/locations/wellington-co) applies its permit to events that close a Town road",
+              "Tents, stages and inflatables: Mead counts tents larger than 10 by 10, bleachers, inflatables and stages as temporary structures that trigger its application",
+              "Vendors: Mead includes vendors selling goods or services, and [Hudson](/locations/hudson-co) names vendors and food trucks as parts of a special event",
+            ],
+          },
+          {
+            type: "callout",
+            text: "Hudson's code is worth knowing about because it reaches private property: a gathering that will generate or invite considerable public participation or spectators can be a special event even when it isn't on a public street or in a park.",
+          },
+        ],
+      },
+      {
+        id: "lead-times",
+        heading: "How Far Ahead to Apply",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Lead times run from three weeks to three months, and the earliest deadline usually belongs to the permit, not the rental company.",
+          },
+          {
+            type: "table",
+            rows: [
+              { label: "Town of Hudson", value: "At least 21 days, typically 30 or more for a large event; the first referral review usually takes about 14 days" },
+              { label: "City of Federal Heights", value: "Temporary Use Permit applications at least 21 days ahead" },
+              { label: "City of Northglenn", value: "Applications at least 30 days ahead through the Special Event Planner" },
+              { label: "Town of Mead", value: "Community Event Application 60 days before the event, with insurance and deposits" },
+              { label: "Town of Firestone", value: "External Special Event Application 60 days ahead, with a rush fee for later filings" },
+              { label: "Town of Wellington", value: "Town Special Event Permit 90 days ahead, plus a separate fire district application 60 days ahead" },
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "Put the permit deadline first on the calendar and book rentals around it. The [event rental booking timeline](/resources/colorado-event-rental-booking-timeline) shows how the pieces fit, and the [Northglenn](/locations/northglenn-co) and [Wellington](/locations/wellington-co) pages explain those processes.",
+          },
+        ],
+      },
+      {
+        id: "application",
+        heading: "What the Application Asks You to Show",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Event applications ask questions that only your rental companies can answer, so get the specs before you file:",
+          },
+          {
+            type: "list",
+            items: [
+              "A site or sketch map: Hudson wants food service, emergency access and parking, plus the dimensions of every tent, trailer and food truck area; see the [event site plan guide](/resources/colorado-event-site-plan-guide)",
+              "Insurance: Mead requires at least $1 million per occurrence with the Town named as additional insured; the [event insurance guide](/resources/colorado-event-insurance-guide) explains certificates",
+              "Restrooms and trash: Mead asks for a portable restroom plan by provider, count, location and timing, and a trash management plan for 100 or more; see the [trash and recycling guide](/resources/colorado-event-trash-recycling-guide)",
+              "Traffic and closures: Hudson can require a traffic management plan for street or sidewalk closures, and the [fencing and barricade guide](/resources/colorado-event-fencing-barricade-guide) covers barricades and emergency lanes",
+              "Building permits: Hudson requires building permits for tents meant for occupancy",
+            ],
+          },
+        ],
+      },
+      {
+        id: "fire",
+        heading: "Fire District Permits Are a Separate Step",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "A town permit doesn't cover the fire code. Fire districts issue their own permits, and some apply them to events, not only tents:",
+          },
+          {
+            type: "list",
+            items: [
+              "Front Range Fire Rescue requires its own special event permit for public events such as festivals, parades, runs and walks on public property or rights-of-way, in addition to any municipal permit, and a permit for tents larger than 700 square feet",
+              "The Wellington Fire Protection District requires a permit for events of 50 or more that depart from a site's normal use, filed 60 days ahead with a Public Safety Plan",
+              "The Federal Heights Fire Department lists operational permits for tents and canopies, places of assembly, LP-gas and open flames",
+              "The Hudson Fire Protection District, the fire code official for Hudson and Lochbuie, issues operational and special use permits and inspects special events",
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "Tent thresholds vary too. The [outdoor event tent planning guide](/resources/colorado-outdoor-event-tent-planning) compares them across Colorado, and the rental company should have the tent's size, anchoring plan and any documents the fire district asks for ready before you apply.",
+          },
+        ],
+      },
+      {
+        id: "questions",
+        heading: "Questions to Settle Before You Book",
+        blocks: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "How many people will attend at the busiest point, including vendors and staff?",
+              "Is the event open to the public, advertised, or charging admission?",
+              "Will alcohol be served or sold, and by whom?",
+              "Will amplified sound go beyond a small speaker?",
+              "Does anything use a street, sidewalk or alley?",
+              "Which tents, stages, bleachers or inflatables are on the order, and what size are they?",
+              "Does the fire district need its own permit or inspection?",
+            ],
+          },
+          {
+            type: "callout",
+            text: "Rules here summarize city, town and fire district documents linked from each city page on this site. They change, and this guide isn't legal advice, so confirm permit requirements with the city or town and the fire district that cover your site.",
+          },
+        ],
+      },
+    ],
+    relatedHeading: "Related Planning Guides",
+    relatedResourceSlugs: [
+      "colorado-event-site-plan-guide",
+      "colorado-event-rental-booking-timeline",
+      "colorado-park-pavilion-reservation-guide",
+    ],
+    relatedCategorySlugs: ["tent-rentals", "stage-rentals", "restroom-trailer-rentals"],
+    cta: {
+      heading: "Ready to Price Your Event Rentals?",
+      description: "Browse tent, stage and restroom rental options and ask providers for the specs your permit application needs.",
+      primaryLabel: "Find Tent Rentals",
+      primaryHref: "/categories/tent-rentals",
+      secondaryLabel: "Find Stage Rentals",
+      secondaryHref: "/categories/stage-rentals",
+    },
+  },
+  {
+    title: "Renting a Colorado Community Center Room for an Event",
+    slug: "colorado-community-center-rental-guide",
+    excerpt: "What Colorado town community rooms and recreation centers include, from tables and kitchens to seated versus standing capacity, and what you still need to rent for a reception or party indoors.",
+    category: "Tables & Seating",
+    stateCode: "CO",
+    publishedAt: "2026-12-10",
+    heroImage: {
+      src: "/images/resources/colorado-community-center-rental-guide.webp",
+      alt: "Community center hall set with round tables in ivory linens and white folding chairs in soft window light",
+    },
+    metaTitle: "Colorado Community Center Event Rental Guide | Event Rental Finder",
+    metaDescription: "Renting a Colorado community center or town hall room: what's included, seated vs standing capacity, kitchens, decorating rules and what to rent, with examples from Mead, Platteville, Delta and Pueblo.",
+    h1: "Renting a Community Center Room for a Colorado Event",
+    topicCategorySlug: "table-chair-rentals",
+    intro: [
+      "A town community room or recreation center is often the indoor answer for a Colorado party: a winter birthday, a reception that can't risk an afternoon storm, or a reunion too big for a living room. What comes with these rooms varies widely, from rooms with tables, chairs and a kitchen to halls that start empty.",
+      "This guide compares what several Colorado towns include, how to read their capacity numbers, what kitchens and house rules mean for your caterer and decorations, and what to ask before you rent the rest. Policies vary by town and change, so confirm them with the facility.",
+    ],
+    sections: [
+      {
+        id: "whats-included",
+        heading: "What Comes With the Room",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Start with the inventory. Some towns include furniture in the rate, some lend a limited supply, and some provide none:",
+          },
+          {
+            type: "table",
+            rows: [
+              { label: "Town of Mead, The Peak", value: "The hourly rate includes tables and chairs; 40 seated at tables or 118 standing; rentals capped at four hours" },
+              { label: "Town of Platteville, Community Center", value: "A full kitchen and a limited supply of tables and chairs; the Town says to check with Town Hall about bringing more" },
+              { label: "City of Delta, Recreation Center", value: "Tables and chairs are included in basic room rentals and set up to fit the event; kitchen access comes with larger rooms" },
+              { label: "Town of Milliken, Community Room", value: "Listed with chairs and a kitchen, and a maximum of 119 occupants" },
+              { label: "Town of Timnath, Town Center", value: "A community room with a galley kitchen for up to 50 people" },
+              { label: "City of Pueblo, George L. Williams Hall", value: "Electricity and restrooms, but no tables, chairs or kitchen" },
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "When furniture is limited or missing, the rental order grows quickly. Use the [tables and chairs guide](/resources/how-many-tables-and-chairs-do-i-need) to count, and see the [Mead](/locations/mead-co), [Platteville](/locations/platteville-co), [Timnath](/locations/timnath-co) and [Pueblo](/locations/pueblo-co) pages for local details.",
+          },
+        ],
+      },
+      {
+        id: "capacity",
+        heading: "Seated Capacity Isn't Standing Capacity",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Room capacity numbers often describe a standing crowd. Mead lists The Peak at 40 with tables and chairs but 118 standing. Platteville's rental application lists its community room at 250 people and adds that this doesn't mean 250 chairs, while the Town's Community Center page describes dining seating for about 150.",
+          },
+          {
+            type: "list",
+            items: [
+              "Ask for the seated capacity in the layout you want: rounds, banquet rows or theater seating",
+              "Subtract space for a buffet, bar, gift table, dance floor or DJ before you count chairs",
+              "Delta's Recreation Center gives separate party and meeting figures for each room, such as about 25 for a party or 30 theater style in its smaller rooms",
+              "Plan aisles and an accessible route; the [accessible event rental guide](/resources/accessible-event-rental-guide) covers widths and seating",
+            ],
+          },
+        ],
+      },
+      {
+        id: "kitchens",
+        heading: "Check the Kitchen Before You Hire a Caterer",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "A kitchen in the listing doesn't always mean a commercial kitchen. Delta says its Recreation Center kitchen isn't commercial but is spacious enough for you or your caterer to work in. Platteville's community room has a full kitchen, with a separate charge to use the stove and refrigerator, and its sinks have no garbage disposals. Timnath's Town Center has a galley kitchen.",
+          },
+          {
+            type: "list",
+            items: [
+              "Ask the caterer whether it needs a commercial kitchen or brings its own equipment",
+              "Confirm which appliances you can use and whether they cost extra",
+              "Plan where hot holding, chafing dishes and coffee service will plug in",
+              "Read the [event food vendor guide](/resources/colorado-event-food-vendor-guide) for licensing questions when food is sold",
+            ],
+          },
+        ],
+      },
+      {
+        id: "house-rules",
+        heading: "House Rules That Shape Decor and Setup",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Indoor rooms come with rules that change what you rent and how long you need the room:",
+          },
+          {
+            type: "list",
+            items: [
+              "Nothing on the walls: Mead doesn't allow anything attached to the walls or ceiling at The Peak, including tape, tacks and hooks, so freestanding backdrops, pipe and drape or easels do the work",
+              "Setup inside the booking: Platteville requires setup and cleanup to fit inside the rented time, and Mead counts both inside the reservation",
+              "Walk-throughs and deposits: Platteville holds a pre- and post-event walk-through and can keep the deposit for scuffs, tape on walls or leftover decorations",
+              "Furniture reset: renters wipe down tables and chairs and return them to storage in Platteville and Mead",
+              "Alcohol: Platteville considers alcohol in the Community Center case by case and wants those requests at least 20 days ahead",
+              "Hours: The Peak can be reserved weekday evenings and set weekend hours, with a staff fee outside regular hours",
+            ],
+          },
+          {
+            type: "callout",
+            text: "Book enough time on both ends. When setup and cleanup count inside the rental, a rental company's delivery window and your decorating time both have to fit inside the hours you pay for.",
+          },
+        ],
+      },
+      {
+        id: "questions",
+        heading: "Questions for the Town and Your Rental Company",
+        blocks: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "How many tables and chairs come with the room, and what size and style are they?",
+              "What's the seated capacity for my layout?",
+              "Can the rental company deliver and pick up inside my booked hours, and where does it unload?",
+              "Which kitchen appliances can my caterer use?",
+              "What can hang or stand in the room, and are candles or open flames allowed?",
+              "What has to be cleaned or reset before I leave?",
+            ],
+          },
+          {
+            type: "callout",
+            text: "Facility details here summarize town and city rental pages and applications linked from the city pages on this site, plus the City of Delta's Facility Rentals page. They change, so confirm current policies with the facility before you book.",
+          },
+        ],
+      },
+    ],
+    relatedHeading: "Related Planning Guides",
+    relatedResourceSlugs: [
+      "how-many-tables-and-chairs-do-i-need",
+      "colorado-park-pavilion-reservation-guide",
+      "colorado-event-food-vendor-guide",
+    ],
+    relatedCategorySlugs: ["table-chair-rentals", "wedding-rentals", "party-rentals"],
+    cta: {
+      heading: "Ready to Furnish the Room?",
+      description: "Browse table, chair and wedding rental options and ask providers about delivery inside your booked hours.",
+      primaryLabel: "Find Table and Chair Rentals",
+      primaryHref: "/categories/table-chair-rentals",
+      secondaryLabel: "Find Wedding Rentals",
+      secondaryHref: "/categories/wedding-rentals",
+    },
+  },
 ];

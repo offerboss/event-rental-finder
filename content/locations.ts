@@ -570,7 +570,7 @@ export const locations: Location[] = [
     slug: "greeley-co",
     county: "Weld County",
     featured: true,
-    nearbyCities: ["fort-collins-co", "loveland-co", "windsor-co", "johnstown-co", "severance-co", "evans-co"],
+    nearbyCities: ["fort-collins-co", "loveland-co", "windsor-co", "johnstown-co", "severance-co", "evans-co", "platteville-co", "kersey-co"],
     metaDescription:
       "Plan Greeley, CO event rentals: tents, tables and chairs, staging and restrooms, plus Island Grove, park, public space and alcohol permit rules.",
     heroSupportingCopy:
@@ -2450,7 +2450,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "westminster-co",
     county: "Adams and Jefferson Counties",
-    nearbyCities: ["thornton-co", "arvada-co", "boulder-co", "denver-co", "erie-co", "northglenn-co", "broomfield-co"],
+    nearbyCities: ["thornton-co", "arvada-co", "boulder-co", "denver-co", "erie-co", "northglenn-co", "broomfield-co", "federal-heights-co"],
     metaDescription:
       "Plan event rentals in Westminster, CO: tables and chairs, tents, wedding rentals, restrooms and staging, plus the City's strict pavilion rules, Standley Lake permits and the 45-day special event permit.",
     heroSupportingCopy:
@@ -2582,7 +2582,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "thornton-co",
     county: "Adams County",
-    nearbyCities: ["westminster-co", "denver-co", "erie-co", "northglenn-co", "commerce-city-co", "brighton-co"],
+    nearbyCities: ["westminster-co", "denver-co", "erie-co", "northglenn-co", "commerce-city-co", "brighton-co", "hudson-co", "federal-heights-co"],
     metaDescription:
       "Plan event rentals in Thornton, CO: tables and chairs, tents, inflatables, stages and party rentals, plus Carpenter Park pavilion rules, the 10-by-10 canopy limit, temporary use permits and noise permits.",
     heroSupportingCopy:
@@ -2980,7 +2980,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "longmont-co",
     county: "Boulder and Weld Counties",
-    nearbyCities: ["berthoud-co", "erie-co", "boulder-co", "loveland-co", "estes-park-co", "frederick-co", "firestone-co"],
+    nearbyCities: ["berthoud-co", "erie-co", "boulder-co", "loveland-co", "estes-park-co", "frederick-co", "firestone-co", "mead-co"],
     metaDescription:
       "Plan event rentals in Longmont, CO: tents, tables and chairs, party and wedding rentals, bounce houses, staging and sound, plus the 12-by-12 tent trigger, park shelter rules and the City's 45-day event permit.",
     heroSupportingCopy:
@@ -3248,7 +3248,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "berthoud-co",
     county: "Larimer and Weld Counties",
-    nearbyCities: ["loveland-co", "longmont-co", "johnstown-co"],
+    nearbyCities: ["loveland-co", "longmont-co", "johnstown-co", "mead-co"],
     metaDescription:
       "Plan event rentals in Berthoud, CO: tents, tables and chairs, party rentals, bounce houses and restrooms, plus Town pavilion rules, special event permits and Berthoud Fire tent requirements.",
     heroSupportingCopy:
@@ -4294,7 +4294,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "northglenn-co",
     county: "Adams County",
-    nearbyCities: ["thornton-co", "westminster-co", "broomfield-co", "commerce-city-co"],
+    nearbyCities: ["thornton-co", "westminster-co", "broomfield-co", "commerce-city-co", "federal-heights-co"],
     metaDescription:
       "Plan event rentals in Northglenn, CO: the Special Event Planner, pavilion reservations at E.B. Rains Jr. and Danahy parks, amplified sound permits by wattage, no inflatables in parks, and North Metro Fire tent permits.",
     heroSupportingCopy:
@@ -4424,7 +4424,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "broomfield-co",
     county: "City and County of Broomfield",
-    nearbyCities: ["westminster-co", "northglenn-co", "erie-co", "boulder-co", "louisville-co", "lafayette-co", "superior-co", "frederick-co"],
+    nearbyCities: ["westminster-co", "northglenn-co", "erie-co", "boulder-co", "louisville-co", "lafayette-co", "superior-co", "frederick-co", "federal-heights-co"],
     metaDescription:
       "Plan event rentals in Broomfield, CO: B-REx park shelter reservations, permits for bands, inflatables and alcohol, no-stake tent rules, generator needs for inflatables, and North Metro Fire tent permits.",
     heroSupportingCopy:
@@ -4554,7 +4554,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "commerce-city-co",
     county: "Adams County",
-    nearbyCities: ["denver-co", "thornton-co", "brighton-co", "northglenn-co"],
+    nearbyCities: ["denver-co", "thornton-co", "brighton-co", "northglenn-co", "hudson-co"],
     metaDescription:
       "Plan event rentals in Commerce City, CO: Park Usage Permits for 25+ guests, shelter rules, no bounce houses in parks, when a Temporary Event and Use Permit applies, and South Adams County Fire tent and food truck permits.",
     heroSupportingCopy:
@@ -4684,7 +4684,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "brighton-co",
     county: "Adams County",
-    nearbyCities: ["commerce-city-co", "thornton-co"],
+    nearbyCities: ["commerce-city-co", "thornton-co", "hudson-co"],
     metaDescription:
       "Plan event rentals in Brighton, CO: park shelter reservations by phone, the free group permit for 25+ guests, bounce house and music limits, special event liquor permits, and Brighton Fire tent, generator and anchoring rules.",
     heroSupportingCopy:
@@ -6055,7 +6055,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "johnstown-co",
     county: "Weld and Larimer Counties",
-    nearbyCities: ["loveland-co", "windsor-co", "berthoud-co", "greeley-co", "evans-co"],
+    nearbyCities: ["loveland-co", "windsor-co", "berthoud-co", "greeley-co", "evans-co", "mead-co"],
     metaDescription: "Plan event rentals in Johnstown, CO: park shelter reservations in eight parks, beer only at Hays Park, sandbags instead of stakes, dance floor rules on grass, block party petitions and Front Range Fire Rescue tent permits.",
     heroSupportingCopy: "Compare event rental options for Johnstown, from tents, tables and chairs to bounce houses, dance floors and restrooms for shelter parties, reunions, block parties and receptions.",
     heroTagline: "Johnstown has picnic shelters in eight parks, but only Hays Park allows beer, nothing can be staked into the turf, and a dance floor laid on the grass has to come up before it kills the lawn.",
@@ -6385,7 +6385,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "frederick-co",
     county: "Weld County",
-    nearbyCities: ["erie-co", "longmont-co", "broomfield-co", "firestone-co", "dacono-co"],
+    nearbyCities: ["erie-co", "longmont-co", "broomfield-co", "firestone-co", "dacono-co", "mead-co"],
     metaDescription: "Plan event rentals in Frederick, CO: Special Event Permits with scaled site plans, trash and sanitation plans on Town property, fire district permits for tents of 400 sq ft or more, and block parties that end by dusk.",
     heroSupportingCopy: "Compare event rental options for Frederick, from tents, tables and chairs to portable restrooms, bounce houses and staging for park events, fundraisers, festivals and block parties.",
     heroTagline: "Frederick's special event application reads like a site plan checklist: structures drawn to scale with heights and distances, a perimeter, a trash and sanitation plan on Town property, and a fire district permit for any tent of 400 square feet or more.",
@@ -6498,7 +6498,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "firestone-co",
     county: "Weld County",
-    nearbyCities: ["frederick-co", "longmont-co", "erie-co", "dacono-co"],
+    nearbyCities: ["frederick-co", "longmont-co", "erie-co", "dacono-co", "mead-co", "platteville-co"],
     metaDescription: "Plan event rentals in Firestone, CO: online shelter permits for groups of 49 or fewer, External Special Event Applications from 50 people, fire district permits for every bounce house, and site maps with 20-foot emergency lanes.",
     heroSupportingCopy: "Compare event rental options for Firestone, from tents, tables and chairs to bounce houses, portable restrooms and staging for shelter parties, weddings, festivals and fundraisers.",
     heroTagline: "Firestone draws its line at 50 people. Smaller groups book a park shelter online and the receipt is the permit; larger gatherings file an External Special Event Application with a site map, a sanitation plan and an emergency services plan.",
@@ -6953,7 +6953,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "evans-co",
     county: "Weld County",
-    nearbyCities: ["greeley-co", "johnstown-co", "windsor-co"],
+    nearbyCities: ["greeley-co", "johnstown-co", "windsor-co", "platteville-co", "kersey-co"],
     metaDescription: "Plan event rentals in Evans, CO: park pavilions sized from about 30 to 120 guests, seasonal restrooms, a free Neighborhood Party Trailer for block parties, no glass in parks, and Evans Fire District permits for tents.",
     heroSupportingCopy: "Compare event rental options for Evans, from tables and chairs to tents, portable restrooms and party supplies for pavilion reunions, birthdays, block parties and community events.",
     heroTagline: "Evans publishes a rough guest count for each rentable pavilion, from about 30 at Village Park to about 120 at City Park, which makes it easier to size the tables, chairs and restrooms you bring.",
@@ -7057,6 +7057,576 @@ export const locations: Location[] = [
         {
           question: "Does a tent need a permit in Evans?",
           answer: "The Evans Fire Protection District lists temporary membrane structures among operations that need a separate operational permit. Contact the Fire Marshal's office with the tent details before setup.",
+        },
+      ],
+    },
+  },
+  {
+    city: "Mead",
+    state: "Colorado",
+    stateCode: "CO",
+    slug: "mead-co",
+    county: "Weld County",
+    nearbyCities: ["longmont-co", "firestone-co", "frederick-co", "berthoud-co", "johnstown-co"],
+    metaDescription: "Plan event rentals in Mead, CO: small park shelters booked in four-hour blocks, power and water only at Town Park, a Community Event Application for 100+ guests or tents over 10x10, and 10-inch stake limits.",
+    heroSupportingCopy: "Compare event rental options for Mead, from tents and tables to portable restrooms, sound and inflatables for park weddings, graduation parties, reunions and community events.",
+    heroTagline: "Mead's park shelters are small, most have no power or water, and a tent bigger than 10 by 10 can turn a simple reservation into a Community Event Application, so the rental list and the permit question go together here.",
+    categoriesIntro: "Explore the rental categories Mead hosts use most for park weddings, graduation parties, reunions and community events.",
+    localIntro: [
+      "Mead is a Weld County town along I-25 between Longmont and Johnstown. The Town rents a long list of park spots through its Recreation Department, but most are built for small groups. Town Park's gazebo seats 12, and the park is split into separately reserved areas. Founders Park's shelter seats 12 to 16, the North Creek gazebo seats 12 and the Margil Farms gazebo 10, the Mead Ponds shelter seats 4 to 8, and each of the three Ames Park shelters seats 4. Lorin Mead Park at Highland Lake has a shelter as well.",
+      "Those seat counts mean the rental order often supplies most of the seating. A graduation party for 60 at Founders Park still needs tables and chairs on the lawn, and the site needs planning for power. Electricity and water are available only at Town Park, for an added fee, so a sound system, lights or a slow cooker anywhere else needs another plan. Park restrooms open between April 15 and November 1, and the Margil Farms and North Creek gazebos have none at all. Town Park's outdoor restrooms are at the Town Hall building.",
+      "Reservations are booked online in four-hour blocks, at least 10 days ahead, with payment at booking and only one reservation per location per day. Setup and cleanup count inside the block. Holiday dates cost 50 percent more. The Town lends a limited supply of tables and chairs, but only for Town Park events and The Peak, the multipurpose room at the community center, which seats 40 at tables and holds 118 standing.",
+      "The bigger decision is if the gathering needs a Community Event Application instead of a plain reservation. Mead asks seven questions: 100 or more people, alcohol consumed or sold, vendors selling goods or services, amplified sound beyond a small personal speaker, a street or alley closure or traffic change, an impact on public use of a park, or temporary structures such as tents larger than 10 by 10, bleachers, inflatables or stages. A yes to any of them sends you to the Recreation team. The application is due 60 days before the event with proof of insurance, at least $1 million per occurrence with the Town named as additional insured, and the deposit.",
+      "The application also covers what you rent. An event of 100 or more needs a trash management plan, because the Town doesn't offer dumpster service, and organizers describe their portable restroom plan by provider, count, location and delivery timing, sometimes with handwashing and an ADA unit. Weddings are welcome in Town parks, and tents, tables, chairs, arches and altars are allowed as long as the grass isn't damaged, but stakes can't be longer than 10 inches because of irrigation lines and vehicles stay off the grass. Alcohol on Town property needs a special permit through the Town Clerk, filed at least 30 days ahead. Fire code questions go to Mountain View Fire Rescue, which serves Mead and reviews special events through its plan review application; allow at least 10 business days.",
+    ],
+    useCases: {
+      heading: "Popular Rental Setups for Mead Events",
+      intro: "Rental needs that come up most often at Mead parks and community events.",
+      items: [
+        {
+          title: "Seating Beyond the Shelter",
+          description: "Most Mead shelters seat 4 to 16. Add [tables and chairs](/categories/table-chair-rentals) on the lawn for a bigger guest list, since Town tables only go to Town Park and The Peak.",
+          categorySlug: "table-chair-rentals",
+        },
+        {
+          title: "Tents Larger Than 10 by 10",
+          description: "A tent over 10 by 10 is one of the Community Event triggers. Ask the [tent rental](/categories/tent-rentals) company for stakes of 10 inches or less, or weights, because of irrigation lines.",
+          categorySlug: "tent-rentals",
+        },
+        {
+          title: "Small Park Weddings",
+          description: "Arches, altars, tables and chairs are allowed in Town parks if the grass isn't damaged. [Wedding rentals](/categories/wedding-rentals) have to be carried in, because vehicles can't drive on the turf.",
+          categorySlug: "wedding-rentals",
+        },
+        {
+          title: "Restrooms for Spring, Fall and Bigger Crowds",
+          description: "Park restrooms close from November into mid-April, and events of 100 or more file a sanitation plan. [Portable restrooms](/categories/restroom-trailer-rentals) cover both cases.",
+          categorySlug: "restroom-trailer-rentals",
+        },
+        {
+          title: "Bounce Houses",
+          description: "The Town's reservation form asks about inflatables and the status of any permit for them. Ask [inflatable rental](/categories/inflatable-rentals) providers how they anchor without long stakes.",
+          categorySlug: "inflatable-rentals",
+        },
+        {
+          title: "Sound and Lighting",
+          description: "Amplified sound beyond a small speaker needs a Community Event Application, and only Town Park has power. Plan [AV and lighting](/categories/av-lighting-rentals) around both.",
+          categorySlug: "av-lighting-rentals",
+        },
+      ],
+    },
+    considerations: {
+      heading: "Mead Requirements to Settle Early",
+      intro: "Rules from the Town of Mead and Mountain View Fire Rescue that change the rental order.",
+      items: [
+        "Shelter and gazebo seating, from 4 at each Ames Park shelter to 16 at Founders Park",
+        "Electricity and water only at Town Park, for an added fee",
+        "Reservations at least 10 days ahead, in four-hour blocks with setup and cleanup included",
+        "Park restrooms open April 15 to November 1, with none at Margil Farms or North Creek",
+        "A Community Event Application 60 days out for 100+ people, alcohol, vendors, amplified sound, street changes or tents over 10 by 10",
+        "$1 million liability insurance naming the Town for a community event",
+        "A trash management plan and a portable restroom plan for larger events",
+        "Stakes no longer than 10 inches and no vehicles on the grass",
+        "Mountain View Fire Rescue plan review for special events, which takes at least 10 business days",
+        "Each provider's delivery area, pricing, setup windows and weather policy, which vary from company to company",
+      ],
+      disclaimer: "Details here summarize the Town of Mead's Facilities & Reservations page, its Facility, Park and Shelter Reservation Fees and rules, the Community Events Information and Guidelines packet, the Town's Mountain View Fire Rescue page and Mountain View Fire Rescue's Application for Plan Review. The Town's shelter rules and its community event packet give different refund cutoffs (five business days versus 10 days), so ask about cancellation when you book. Confirm current requirements with the Town and the fire district before you book.",
+      closing: "Not sure your party counts as a community event? The [special event permit guide](/resources/colorado-special-event-permit-guide) compares triggers across Colorado towns, and the [event insurance guide](/resources/colorado-event-insurance-guide) explains additional-insured certificates.",
+    },
+    checklist: {
+      heading: "Mead Event Rental Checklist",
+      intro: "Have these ready before you contact Mead rental companies:",
+      items: [
+        "Park and shelter, with its seat count",
+        "Reserved four-hour block, including setup and cleanup",
+        "Power or water needs outside Town Park",
+        "Answers to the Town's seven Community Event questions",
+        "Tent size and stake length",
+        "Restroom count for dates outside April 15 to November 1",
+        "Trash plan for 100 or more guests",
+        "Certificate of insurance naming the Town",
+        "Liquor permit, filed 30 days ahead",
+        "Fire district plan review timing",
+      ],
+    },
+    faqs: {
+      heading: "Mead Event Rental FAQ",
+      items: [
+        {
+          question: "How many people fit at a Mead park shelter?",
+          answer: "Not many. The Town lists Town Park's gazebo at 12, Founders Park at 12 to 16, North Creek at 12, Margil Farms at 10, Mead Ponds at 4 to 8 and each Ames Park shelter at 4. Larger parties usually add rented tables and chairs.",
+        },
+        {
+          question: "Does a tent need a permit in Mead?",
+          answer: "A tent larger than 10 by 10 is one of the things that can require a Community Event Application, filed 60 days ahead. Mountain View Fire Rescue, the town's fire district, reviews special events through its plan review application, which takes at least 10 business days, so ask it about your tent's size.",
+        },
+        {
+          question: "Can I stake a tent in a Mead park?",
+          answer: "Stakes can't be longer than 10 inches because of irrigation lines, according to the Town's wedding guidelines, and no damage to the grass is allowed. Ask the rental company whether it can use shorter stakes or weights.",
+        },
+        {
+          question: "Which Mead parks have electricity?",
+          answer: "Only Town Park, for an added fee. Other shelters, including Founders Park, Ames Park and Mead Ponds, have no electrical or water service, so plan battery or generator power with your provider and the Town.",
+        },
+        {
+          question: "Can I have alcohol at a Mead park party?",
+          answer: "Not without a permit. Alcohol on Town property is allowed only by special permit through the Town Clerk, filed at least 30 days before the event, and the shelter rules require the alcohol request 14 business days before a reservation.",
+        },
+      ],
+    },
+  },
+  {
+    city: "Platteville",
+    state: "Colorado",
+    stateCode: "CO",
+    slug: "platteville-co",
+    county: "Weld County",
+    nearbyCities: ["evans-co", "greeley-co", "kersey-co", "firestone-co"],
+    metaDescription: "Plan event rentals in Platteville, CO: three park shelters from 12x12 to 30x60, half-day blocks, a Public Facility Alcohol Permit, a community room with limited tables, and fire district tent permits.",
+    heroSupportingCopy: "Compare event rental options for Platteville, from tables and chairs to tents, portable restrooms and lighting for shelter parties, reunions, community center receptions and town events.",
+    heroTagline: "Platteville's three rentable park shelters range from a 30-by-60-foot structure with eight picnic tables to a 12-by-12 shelter with one, so the shelter you book largely decides what you rent.",
+    categoriesIntro: "Explore the rental categories Platteville hosts use most for shelter parties, reunions, receptions and town events.",
+    localIntro: [
+      "Platteville is a small Weld County town on US 85, and the Town owns and maintains five parks. Three of them have shelters you can reserve, and they differ a lot in size. Lincoln Park's shelter measures 30 by 60 feet, with eight picnic tables, four grills and electricity. Riverview Park's is 20 by 30 feet with four picnic tables and one grill, and it has electricity, but not close to the shelter. Rogers Farm Park has a 12-by-12 shelter with one picnic table and one grill. A family reunion that fits easily at Lincoln Park will need rented tables, chairs and probably a canopy at Rogers Farm.",
+      "Shelters are rented from 6 a.m. to 2 p.m. or from 2 p.m. to 10 p.m., or for the whole day, and full payment is due when you reserve. Groups of more than 25 pay a refundable damage deposit, and the Town notes that larger events may need additional portable restrooms. The playground isn't part of the rental and stays open to everyone. You handle setup and teardown of any equipment you bring, and trash has to be bagged and left in or by the cans or taken home. Calling Public Works out during the event adds an hourly charge, so plan cords, lights and extra tables before the day.",
+      "Alcohol is prohibited in any public park unless you've obtained a Public Facility Alcohol Permit from the Town, and the person booking has to be 21 when the rental is filed with that permit, rather than 18. An unpermitted drink can end the event and cost you the deposit. Refunds follow a short schedule: full refund five working days out, half the fee at 48 hours, and nothing after that.",
+      "For an indoor option, the Community Center at 508 Reynolds Avenue has a community room the Town describes as seating about 150 for a dining setup, plus a full kitchen. The rental application lists capacity as 250 people, noting that this isn't 250 chairs, and the Town says its supply of tables and chairs is limited, so check with Town Hall before you count on them. Rentals run between 8 a.m. and 10 p.m., setup and cleanup must fit inside your booked time, and staff walk the room with you before and after. Alcohol there is considered case by case, and those requests need to be in at least 20 days ahead. The same complex has two regulation ball fields, one lit for night games, which the Town says are fully booked during the season.",
+      "Tents and canopies are permitted through the Platteville-Gilcrest Fire Protection District, whose fee schedule lists a permit for tents, canopies and temporary air-supported structures and adds standby event coverage when the district requires it. Its plan review applications are presented in person at the station on Main Street. Town events such as Harvest Daze, with its vendor booths, food vendors and parade, use their own registration forms, and the Town Clerk's office handles event permits and the Special Event Liquor Permits that nonprofits can apply for.",
+    ],
+    useCases: {
+      heading: "Common Rentals for Platteville Events",
+      intro: "Setups that match Platteville's shelters, community room and town events.",
+      items: [
+        {
+          title: "Extra Tables at the Smaller Shelters",
+          description: "Riverview has four picnic tables and Rogers Farm has one. Bring [tables and chairs](/categories/table-chair-rentals) for anything beyond a small group, and set them up inside your time block.",
+          categorySlug: "table-chair-rentals",
+        },
+        {
+          title: "Shade at Rogers Farm Park",
+          description: "A 12-by-12 shelter covers very little. A canopy or small tent adds shade, and the [tent rental](/categories/tent-rentals) provider should know the fire district permits tents and canopies.",
+          categorySlug: "tent-rentals",
+        },
+        {
+          title: "Restrooms for Larger Groups",
+          description: "The Town notes larger shelter events may need more portable restrooms. Ask [restroom rental](/categories/restroom-trailer-rentals) companies about delivery inside the 6 a.m. to 10 p.m. window.",
+          categorySlug: "restroom-trailer-rentals",
+        },
+        {
+          title: "Community Room Receptions",
+          description: "The community room seats about 150 for dining with a full kitchen, but its tables and chairs are limited. Fill the gap with [wedding rentals](/categories/wedding-rentals) such as linens and chairs.",
+          categorySlug: "wedding-rentals",
+        },
+        {
+          title: "Power at Riverview Park",
+          description: "Riverview has electricity, but not near the shelter. Ask [AV and lighting](/categories/av-lighting-rentals) providers about cord length and covers, or quiet battery options.",
+          categorySlug: "av-lighting-rentals",
+        },
+        {
+          title: "Reunions at Lincoln Park",
+          description: "Lincoln Park's 30-by-60 shelter has eight picnic tables, four grills and electricity. [Party rentals](/categories/party-rentals) such as games and serving tables round out a big family day.",
+          categorySlug: "party-rentals",
+        },
+      ],
+    },
+    considerations: {
+      heading: "Platteville Details to Confirm",
+      intro: "Town and fire district rules that shape a Platteville rental order.",
+      items: [
+        "Shelter size: Lincoln Park 30 by 60 feet, Riverview 20 by 30 feet, Rogers Farm 12 by 12 feet",
+        "Electricity at Lincoln Park, and at Riverview but not close to the shelter",
+        "Half-day blocks from 6 a.m. to 2 p.m. or 2 p.m. to 10 p.m.",
+        "A refundable damage deposit for more than 25 participants",
+        "Extra portable restrooms that larger events may need",
+        "A Public Facility Alcohol Permit for any alcohol in a park, with a responsible party 21 or older",
+        "Community room tables and chairs, which are limited",
+        "Alcohol requests at the Community Center at least 20 days ahead",
+        "A Platteville-Gilcrest Fire Protection District permit for tents and canopies",
+        "Each provider's delivery area, pricing, setup windows and weather policy, which vary from company to company",
+      ],
+      disclaimer: "Details here summarize the Town of Platteville's Facility Rentals and Community Center pages, its Park Shelter Rental Form, Community Center Rental Application, Outdoor Facility Guidelines and Licenses and Permits page, plus the Platteville-Gilcrest Fire Protection District's Permits page and plan review fee schedule. The Town's Community Center page and rental application describe the room's capacity differently (about 150 seated for dining versus 250 people), so confirm your layout with Town Hall.",
+      closing: "Counting seats for a shelter or the community room? See [how many tables and chairs you need](/resources/how-many-tables-and-chairs-do-i-need), and the [community center rental guide](/resources/colorado-community-center-rental-guide) covers what indoor town rooms include.",
+    },
+    checklist: {
+      heading: "Platteville Event Rental Checklist",
+      intro: "Gather these before you request quotes in Platteville:",
+      items: [
+        "Shelter and its size",
+        "Morning, afternoon or full-day block",
+        "Guest count, and whether it's over 25",
+        "Cord length if you need power at Riverview",
+        "Tables and chairs beyond the shelter's picnic tables",
+        "Portable restroom count",
+        "Public Facility Alcohol Permit, if serving drinks",
+        "Community room layout and kitchen use",
+        "Tent or canopy size for the fire district",
+        "Trash bags and a cleanup plan",
+      ],
+    },
+    faqs: {
+      heading: "Platteville Event Rental FAQ",
+      items: [
+        {
+          question: "Which Platteville park shelter is the largest?",
+          answer: "Lincoln Park's, at 30 by 60 feet with eight picnic tables, four grills and electricity. Riverview Park's shelter is 20 by 30 feet with four tables, and Rogers Farm Park's is 12 by 12 feet with one.",
+        },
+        {
+          question: "Can I drink alcohol at a Platteville park?",
+          answer: "Only with a Public Facility Alcohol Permit from the Town. Without one, alcohol is prohibited in any public park, and the rental can be ended with the deposit forfeited. The responsible party must be 21 when the permit is part of the booking.",
+        },
+        {
+          question: "Does the Platteville Community Center have tables and chairs?",
+          answer: "Some, but the Town says the supply is limited, so ask Town Hall early how many to bring yourself. The room also has a full kitchen, and rentals run between 8 a.m. and 10 p.m.",
+        },
+        {
+          question: "Do I need a permit for a tent in Platteville?",
+          answer: "The Platteville-Gilcrest Fire Protection District's fee schedule lists a permit for tents, canopies and temporary air-supported structures. Contact the district before setup; its plan review applications are submitted in person.",
+        },
+        {
+          question: "What's the cancellation policy for a Platteville shelter?",
+          answer: "Rental fees are refunded in full if you cancel five working days ahead, half if you cancel at least 48 hours ahead, and not at all inside 48 hours.",
+        },
+      ],
+    },
+  },
+  {
+    city: "Kersey",
+    state: "Colorado",
+    stateCode: "CO",
+    slug: "kersey-co",
+    county: "Weld County",
+    nearbyCities: ["greeley-co", "evans-co", "platteville-co"],
+    metaDescription: "Plan event rentals in Kersey, CO: Centennial and Kohler Park pavilions, no bounce houses or large equipment in parks, a police permit for loudspeakers, assembly permits for 30+ and seven-day booking rules.",
+    heroSupportingCopy: "Compare event rental options for Kersey, from tables, chairs and canopies to restrooms and party supplies for pavilion birthdays, reunions, backyard parties and community gatherings.",
+    heroTagline: "Kersey's parks keep things simple on purpose: pavilions with picnic tables, small lawn games, and no bounce houses or large equipment, which pushes bigger setups to private property or a larger-event permit.",
+    categoriesIntro: "Explore the rental categories Kersey hosts use most for pavilion parties, reunions, backyard events and community gatherings.",
+    localIntro: [
+      "Kersey is a small Weld County town on US 34 east of Greeley, and its park reservations center on two parks. Centennial Park is the big one, with a large open field, a playground, horseshoe pits, an outdoor basketball court and space the Town uses for its own annual events. It has two rentable structures: a pavilion on the east side of the field with restrooms attached to the same building, and a picnic shelter on the south side next to the playground, basketball court and horseshoe pits. Kohler Park, between 3rd and 4th streets, has one pavilion in the middle of a well-shaded lawn, restrooms close by, a playground and a covered pergola with seating. Memorial Park, along Highway 34, is a walking path among memorial trees and flagpoles rather than a party space.",
+      "The rules shape the rental order more than the park size does. Bounce houses, inflatables and any other large equipment or games aren't allowed on park property, and the reservation form repeats that inflatables won't be allowed during private party rentals. Small games such as cornhole and horseshoes are fine. Vehicles can't drive or park on turf or sidewalks, so rented tables, coolers and canopies get carried in from the street or the Centennial Park lot off Campbell and 1st streets. Town water outlets are off limits, though the electric outlets at the pavilions are open for use.",
+      "Sound and crowd size each have their own permit. Loudspeakers or any sound-amplifying equipment in a public park need a permit from the Kersey Police Department. Groups of 30 or more using a park, or part of one, must have a Park Use Application and a Permit to Conduct Assembly in Public Parks in hand. Alcohol is a no unless an exception applies: the Town's park pages point to an Alcohol Permit for nonprofit or business groups, or a Special Use Permit for large group events, while the reservation form limits it to nonprofits with a Special Event Liquor License.",
+      "Booking is first-come, first-served through the Town's online form, at least seven business days before the date, with fees paid when you reserve. Rental hours run from 9 a.m. to 10 p.m., and setup has to happen inside your reserved time, never before it. Parks close from 11 p.m. to 6 a.m. Restrooms, playgrounds and open lawn aren't part of a reservation and stay open to the public, so the pavilion is yours but the field next to it isn't. The Town marks reserved pavilions at least a day ahead.",
+      "The reservation form says no damage deposit is collected at booking and that the renter is invoiced for any damage, though its general rules still mention keeping a deposit for cleaning, so ask Town Hall which applies. The Town also provides a cleaning checklist to follow before you leave. Fees are refunded only when you ask at least seven days before the reservation, and weather or emergency closures are handled case by case. For a party that needs a bounce house, a tent, amplified music or a bigger crowd than a pavilion suits, a private yard or property may be the simpler choice, as long as the setup clears any Town and fire code rules for that site.",
+    ],
+    useCases: {
+      heading: "Rental Ideas That Fit Kersey Parks",
+      intro: "Setups that work inside Kersey's park rules, and where to take the ones that don't.",
+      items: [
+        {
+          title: "Pavilion Birthday Parties",
+          description: "Pavilions come with picnic tables, and the outlets are open for use. [Party rentals](/categories/party-rentals) such as serving tables and lawn games fit, as long as nothing counts as large equipment.",
+          categorySlug: "party-rentals",
+        },
+        {
+          title: "Carry-In Seating at Kohler Park",
+          description: "Kohler Park parks on the surrounding streets, and vehicles can't drive on the grass. Plan to carry [tables and chairs](/categories/table-chair-rentals) in, and keep them at the pavilion, since the lawn stays public.",
+          categorySlug: "table-chair-rentals",
+        },
+        {
+          title: "Bounce Houses at Home",
+          description: "Inflatables aren't allowed in Kersey parks. Book [inflatable rentals](/categories/inflatable-rentals) for a private yard instead, and ask how the provider anchors on your surface.",
+          categorySlug: "inflatable-rentals",
+        },
+        {
+          title: "Music With a Police Permit",
+          description: "Loudspeakers in a park need a permit from the Kersey Police Department. Get it before you book [AV and lighting](/categories/av-lighting-rentals).",
+          categorySlug: "av-lighting-rentals",
+        },
+        {
+          title: "Backyard Tents",
+          description: "Large equipment is barred from park property, so a big tent usually belongs at a private site. Ask the [tent rental](/categories/tent-rentals) company about size, anchoring and any permit for that property.",
+          categorySlug: "tent-rentals",
+        },
+        {
+          title: "Restrooms for Private Property",
+          description: "Park restrooms stay public during a rental, and a backyard has none. [Portable restrooms](/categories/restroom-trailer-rentals) cover a long party or a big guest list at home.",
+          categorySlug: "restroom-trailer-rentals",
+        },
+      ],
+    },
+    considerations: {
+      heading: "Kersey Park Rules That Affect Rentals",
+      intro: "Check these Town of Kersey rules before you book equipment.",
+      items: [
+        "Two rentable structures at Centennial Park and one at Kohler Park",
+        "No bounce houses, inflatables or other large equipment or games on park property",
+        "No vehicles on turf or sidewalks, so rentals are carried in",
+        "Electric outlets open at pavilions, but no use of Town water outlets",
+        "A Kersey Police Department permit for loudspeakers or amplified sound",
+        "A Park Use Application and assembly permit for groups of 30 or more",
+        "Reservations at least seven business days ahead, with rental hours from 9 a.m. to 10 p.m.",
+        "Setup only inside the reserved time",
+        "Alcohol only under a permitted exception",
+        "Each provider's delivery area, pricing, setup windows and weather policy, which vary from company to company",
+      ],
+      disclaimer: "Details here summarize the Town of Kersey's Town Park Information, Park Pavilion/Shelter Reservation Information and Reserve pages and its Park Shelter Reservation general rules. The Town's pages describe the alcohol exception three ways (an Alcohol Permit for nonprofit or business groups, a Special Use Permit for large group events, or a Special Event Liquor License for nonprofits), so ask Town Hall before planning drinks. The form also describes the damage deposit two ways (none collected at booking versus a deposit kept for cleaning). Confirm current rules with the Town before you book.",
+      closing: "Moving the party to a yard? The [bounce house and party rental guide](/resources/colorado-inflatable-and-party-rental-guide) covers inflatable safety, and the [event restroom rental guide](/resources/event-restroom-rental-guide) helps with unit counts.",
+    },
+    checklist: {
+      heading: "Kersey Event Rental Checklist",
+      intro: "Settle these before you call Kersey rental companies:",
+      items: [
+        "Pavilion or shelter, and the reserved hours",
+        "Guest count, and whether it reaches 30",
+        "Park Use Application and assembly permit",
+        "Police permit for any loudspeaker",
+        "Carry distance from parking to the pavilion",
+        "Power needs at the pavilion outlet",
+        "Water brought in, since Town outlets are off limits",
+        "Private site for any inflatable or large tent",
+        "Alcohol exception confirmed with Town Hall",
+        "Cleaning checklist printed",
+      ],
+    },
+    faqs: {
+      heading: "Kersey Event Rental FAQ",
+      items: [
+        {
+          question: "Can I bring a bounce house to a Kersey park?",
+          answer: "No. The Town doesn't allow bounce houses, inflatables or other large equipment or games on park property, and the reservation rules say inflatables won't be allowed during private rentals. Small games such as cornhole and horseshoes are fine.",
+        },
+        {
+          question: "Do I need a permit for music at a Kersey park?",
+          answer: "Yes, for loudspeakers or any sound-amplifying equipment. The permit comes from the Kersey Police Department.",
+        },
+        {
+          question: "When does a Kersey park gathering need an assembly permit?",
+          answer: "Groups of 30 or more using a public park, or part of one, need a Park Use Application and a Permit to Conduct Assembly in Public Parks in their possession.",
+        },
+        {
+          question: "How far ahead do I book a Kersey pavilion?",
+          answer: "At least seven business days before the date, through the Town's online reservation form, with fees paid at booking. Rental hours run from 9 a.m. to 10 p.m.",
+        },
+        {
+          question: "Is there electricity at Kersey pavilions?",
+          answer: "Yes. The reservation rules say electric outlets at park pavilions are open for use, but Town water outlets can't be used, so bring water for drinks and cleanup.",
+        },
+      ],
+    },
+  },
+  {
+    city: "Hudson",
+    state: "Colorado",
+    stateCode: "CO",
+    slug: "hudson-co",
+    county: "Weld County",
+    nearbyCities: ["brighton-co", "commerce-city-co", "thornton-co"],
+    metaDescription: "Plan event rentals in Hudson, CO: Memorial Park and Cedar Park pavilions, a 10 p.m. park curfew, a special event review that can cover private property, tent dimensions on the sketch map, and Hudson Fire permits.",
+    heroSupportingCopy: "Compare event rental options for Hudson, from tents and staging to portable restrooms, tables and chairs for pavilion parties, festivals, vendor events and community gatherings.",
+    heroTagline: "Hudson's special event rules aren't limited to streets and parks: an event that draws considerable public participation can need a permit on private property too, and the sketch map asks for the size of every tent and trailer.",
+    categoriesIntro: "Explore the rental categories Hudson hosts use most for pavilion parties, festivals, vendor events and community gatherings.",
+    localIntro: [
+      "Hudson is a Weld County town along I-76 northeast of Denver, and its parks are a short list. Hudson Memorial Park, on the south side of Highway 52 between Cherry and Date streets, has a picnic pavilion, a playground, a ball field, horseshoe pits, a fishing pond and the town's Veterans Memorial. The newer Cedar Park at 4th Avenue and Cedar Street is the other pavilion site. Both are booked with the Town's Pavilion Reservation Request, which asks for group size and start and end times that include your setup and cleanup, and the Town lists a fee and a refundable deposit for it.",
+      "The application also has you confirm you've read the park rules, including a curfew: entering or using park land between 10 p.m. and 6 a.m. is unlawful unless the Town authorizes it in writing. That puts a hard stop on an evening party, so plan teardown, lighting and the rental company's pickup to finish before 10, or ask about written authorization early.",
+      "Larger gatherings may fall under Hudson's special event rules. The Municipal Code defines a special event as a gathering that will generate or invite considerable public participation or spectators for a limited purpose and time, such as fun runs, parades, carnivals, shows, exhibitions and fairs, and it can include water and restroom stations, vendors and food trucks. Those events aren't limited to public streets and may take place on private property. School and church dances, garage sales and events that don't directly affect or use Town services are exempt. Applications go through the Town's online Community Core portal as a Type I review, at least 21 days ahead and typically 30 days or more for a large event, with a signed Chargeback Agreement. The first referral review usually takes about 14 days, and every comment has to be answered before the permit is issued.",
+      "The submittal reads like a rental list. The sketch map shows food service, emergency access and parking, plus the dimensions of every structure, including tents meant for people, trailers and food truck areas, and tents meant for occupancy need building permits. Street or sidewalk closures can call for a traffic management plan with signage and closure times. Food providers show a mobile retail food license or commissary agreement from Weld, Boulder, Adams or Larimer County, and staff need access to handwashing stations. Any sidewalk you partly block has to keep three feet clear, an event can run no more than 15 consecutive days, and fences, borders and tie-down materials have to be gone within five days of the end. The organizer also pays for extra Town services such as police traffic control or standby fire protection.",
+      "Most events on Town streets or property also need liability insurance naming the Town, with an exception for resident-sponsored events in residential areas on the host's own block. The Hudson Fire Protection District, which serves Hudson and Lochbuie, is the fire code official for the area. It enforces the 2024 International Fire Code, issues operational and special use permits and inspects special events, and its inspections are requested by email at least 72 hours ahead. Draft fire code amendments the Town has posted would require an operational permit for tents over 700 square feet and a construction permit for stages of 400 square feet or more, so ask the Fire Marshal which version applies on your date.",
+    ],
+    useCases: {
+      heading: "Rental Needs for Hudson Events",
+      intro: "Common setups for Hudson parks, festivals and vendor events.",
+      items: [
+        {
+          title: "Tents for Festivals and Vendor Rows",
+          description: "Tent dimensions go on the special event sketch map, and tents for occupancy need building permits. Ask the [tent rental](/categories/tent-rentals) company for drawings early.",
+          categorySlug: "tent-rentals",
+        },
+        {
+          title: "Stages for Community Shows",
+          description: "Shows and exhibitions are named in Hudson's special event definition. Get the stage size from [stage rental](/categories/stage-rentals) providers before you draw the site plan.",
+          categorySlug: "stage-rentals",
+        },
+        {
+          title: "Restrooms and Handwashing",
+          description: "Restroom and water stations are part of many events, and food staff need handwashing. Book [restroom rentals](/categories/restroom-trailer-rentals) with handwashing units for vendor events.",
+          categorySlug: "restroom-trailer-rentals",
+        },
+        {
+          title: "Pavilion Parties at Memorial Park",
+          description: "Memorial Park pairs its pavilion with a playground, horseshoe pits and a fishing pond. [Party rentals](/categories/party-rentals) fill out a family day, finished before the 10 p.m. curfew.",
+          categorySlug: "party-rentals",
+        },
+        {
+          title: "Seating for Pavilion Groups",
+          description: "The reservation asks for group size and hours that include setup. Bring [tables and chairs](/categories/table-chair-rentals) sized to that count.",
+          categorySlug: "table-chair-rentals",
+        },
+        {
+          title: "Lighting for Evening Teardown",
+          description: "With parks closed from 10 p.m. to 6 a.m., [AV and lighting](/categories/av-lighting-rentals) for the last hour helps the crew pack up on time.",
+          categorySlug: "av-lighting-rentals",
+        },
+      ],
+    },
+    considerations: {
+      heading: "Hudson Requirements to Plan Around",
+      intro: "Town and fire district rules that shape a Hudson rental order.",
+      items: [
+        "A Pavilion Reservation Request for Memorial Park or Cedar Park, with setup and cleanup in the booked hours",
+        "A park curfew from 10 p.m. to 6 a.m. unless the Town authorizes it in writing",
+        "A special event review for gatherings with considerable public participation, including on private property",
+        "Applications at least 21 days ahead, or 30 days or more for a large event",
+        "A sketch map with emergency access, parking and the dimensions of every tent, trailer and food truck area",
+        "Building permits for tents meant for occupancy",
+        "Three feet of clear sidewalk, and fences and tie-downs removed within five days",
+        "Insurance naming the Town for most events on Town streets or property",
+        "Hudson Fire Protection District permits and inspections, requested 72 hours ahead",
+        "Each provider's delivery area, pricing, setup windows and weather policy, which vary from company to company",
+      ],
+      disclaimer: "Details here summarize the Town of Hudson's Parks and Permits and Licenses pages, its Pavilion Reservation Request and Special Event Submittal Checklist (updated April 2026), and the Hudson Fire Protection District's Fire Prevention page and contractor fact sheet. The tent and stage thresholds come from draft 2024 IFC amendments posted by the Town and may change. Confirm current requirements with the Town and Hudson Fire before you book.",
+      closing: "Drawing the sketch map? The [event site plan guide](/resources/colorado-event-site-plan-guide) shows what to include, and the [special event permit guide](/resources/colorado-special-event-permit-guide) compares when Colorado towns require a permit.",
+    },
+    checklist: {
+      heading: "Hudson Event Rental Checklist",
+      intro: "Collect these before you contact Hudson rental companies:",
+      items: [
+        "Park and pavilion, with group size",
+        "Start and end times that include setup and cleanup",
+        "Teardown finished before 10 p.m.",
+        "How much public participation the event draws",
+        "Sketch map with tent, trailer and food truck dimensions",
+        "Building permit for any occupied tent",
+        "Food vendor licenses and handwashing",
+        "Traffic plan for any street closure",
+        "Certificate of insurance naming the Town",
+        "Fire district inspection request",
+      ],
+    },
+    faqs: {
+      heading: "Hudson Event Rental FAQ",
+      items: [
+        {
+          question: "Can a Hudson event on private property need a special event permit?",
+          answer: "Yes. Hudson's code says special events aren't limited to public streets and may occur on private property. A gathering that invites considerable public participation or spectators can need a permit, while school and church dances, garage sales and events that don't affect Town services are exempt.",
+        },
+        {
+          question: "How far ahead should I apply for a Hudson special event?",
+          answer: "At least 21 days before the event, and typically 30 days or more for large events. The first referral review usually takes about 14 days, and you have to respond to every comment before the permit is issued.",
+        },
+        {
+          question: "Do tents need a permit in Hudson?",
+          answer: "Tents meant for occupancy need building permits, and their dimensions go on the special event sketch map. The Hudson Fire Protection District issues fire code permits; its draft amendments would set the tent permit threshold at 700 square feet, so confirm with the Fire Marshal.",
+        },
+        {
+          question: "How late can a Hudson park party run?",
+          answer: "Park land is closed from 10 p.m. to 6 a.m. unless the Town authorizes use in writing, so schedule teardown and rental pickup before 10.",
+        },
+        {
+          question: "Which Hudson parks have a pavilion to reserve?",
+          answer: "Hudson Memorial Park, on Highway 52, and the newer Cedar Park at 4th Avenue and Cedar Street. Both are booked with the Town's Pavilion Reservation Request.",
+        },
+      ],
+    },
+  },
+  {
+    city: "Federal Heights",
+    state: "Colorado",
+    stateCode: "CO",
+    slug: "federal-heights-co",
+    county: "Adams County",
+    nearbyCities: ["westminster-co", "thornton-co", "northglenn-co", "broomfield-co"],
+    metaDescription: "Plan event rentals in Federal Heights, CO: City parks plus Hyland Hills pavilions, written permission for bounce houses, alcohol permits 30 days out, Temporary Use Permits for street events and fire permits for tents.",
+    heroSupportingCopy: "Compare event rental options for Federal Heights, from tables, chairs and canopies to inflatables, restrooms and sound for park birthdays, reunions, block events and community gatherings.",
+    heroTagline: "Federal Heights runs two parks of its own, while its residents also use Hyland Hills district parks, so the rules for a bounce house, a cooler of beer or a speaker depend on whose park you book.",
+    categoriesIntro: "Explore the rental categories Federal Heights hosts use most for park birthdays, reunions, street events and community gatherings.",
+    localIntro: [
+      "Federal Heights is a compact Adams County city between Westminster, Thornton and Northglenn, and park planning starts with a question of ownership. The City maintains two parks: Ruston Park, a 13-acre neighborhood park southwest of 100th Avenue and Zuni Street, and the small Messina Park northwest of 90th Avenue and Tejon Street. The City's fee schedule lists Ruston Park reservations with a refundable deposit and an added charge for nonresidents, along with a refundable Community Room booking. Federal Heights residents also belong to the Hyland Hills Park and Recreation District, which maintains 27 parks across the area, and some of the closest pavilions are district facilities.",
+      "Carstens Park, at 2518 W. 90th Avenue in Federal Heights, is one of them. Its pavilion is booked through Hyland Hills for a half or full day and hosts up to 50 people. Rentals without alcohol can be reserved online, but a rental with alcohol needs a permit and 30 days' notice and has to be booked by phone. That 50-person cap is the number to plan rentals around: a larger reunion needs a different site.",
+      "Hyland Hills park rules change the rental order in several ways. Bounce houses aren't allowed without written permission from the district's Executive Director, plus $1 million per occurrence of primary general liability insurance and a certificate naming Hyland Hills as additional insured, so line up the inflatable company's paperwork before you ask. The district's 2025 park rules add that installed items such as inflatables, tents and movie screens need a certificate of insurance from the rental company and a rental agreement, and a certificate naming the district can be required for groups of 25 or more. Driving on grass or paths needs the Executive Director's written approval too, and picnic supplies are carried from the parking lot to the site. Alcohol is limited to guests 21 and older with a purchased permit, stays under the pavilion and can't be sold. Glass containers aren't allowed, loud music that disturbs neighbors isn't allowed either, and the renter hauls away its own trash. You also need to carry the Facility Use Permit during the event, and cancellations for a refund are due at least a week ahead.",
+      "Events that reach City streets use a different tool. The City regulates special events that affect public streets through a Temporary Use Permit, filed at least 21 days before the event, and selling anything at an event requires sales tax documentation, usually a Peddler's License from the Finance Department. Food sales need an Adams County Health Department permit first. Fireworks can't be possessed or sold anywhere in the City, so leave them out of any celebration plan, including the Fourth of July.",
+      "Fire permits come from the Federal Heights Fire Department's Office of the Fire Marshal. The City fee schedule lists an operational permit for temporary membrane structures, tents and canopies, and the department's operational permit application, based on the 2021 International Fire Code, also covers places of assembly, LP-gas, open flames and candles, and carnivals and fairs. The fee is due when you apply. Before a caterer brings propane or a tent goes up for a community event, call the Fire Marshal's office to confirm which permits apply.",
+    ],
+    useCases: {
+      heading: "Rental Setups for Federal Heights Events",
+      intro: "Rentals that fit City and Hyland Hills parks and street events in Federal Heights.",
+      items: [
+        {
+          title: "Pavilion Birthdays for 50 or Fewer",
+          description: "Carstens Park's pavilion hosts up to 50. [Party rentals](/categories/party-rentals) round out a pavilion birthday, but supplies are carried from the parking lot.",
+          categorySlug: "party-rentals",
+        },
+        {
+          title: "Bounce Houses With Paperwork",
+          description: "Hyland Hills parks require written permission and a $1 million certificate naming the district for a bounce house. Ask [inflatable rental](/categories/inflatable-rentals) companies for their insurance first.",
+          categorySlug: "inflatable-rentals",
+        },
+        {
+          title: "Seating at Ruston Park",
+          description: "Ruston Park is the City's 13-acre neighborhood park. Ask the City about the reservation, then size [tables and chairs](/categories/table-chair-rentals) to your guest count.",
+          categorySlug: "table-chair-rentals",
+        },
+        {
+          title: "Tents and Canopies",
+          description: "The Fire Department lists an operational permit for tents and canopies. Give the [tent rental](/categories/tent-rentals) company's specs to the Fire Marshal's office before setup.",
+          categorySlug: "tent-rentals",
+        },
+        {
+          title: "Quiet Sound at District Parks",
+          description: "Hyland Hills rules prohibit loud music that disturbs neighbors. Choose modest [AV and lighting](/categories/av-lighting-rentals) setups and keep volume down.",
+          categorySlug: "av-lighting-rentals",
+        },
+        {
+          title: "Restrooms for Street Events",
+          description: "A street event under a Temporary Use Permit may be far from park restrooms. [Portable restrooms](/categories/restroom-trailer-rentals) cover a block event or festival.",
+          categorySlug: "restroom-trailer-rentals",
+        },
+      ],
+    },
+    considerations: {
+      heading: "Federal Heights Rules to Check",
+      intro: "City, Hyland Hills and fire department requirements to settle before you book.",
+      items: [
+        "Who manages the park: the City (Ruston, Messina) or Hyland Hills",
+        "Carstens Park pavilion capacity of 50, with alcohol rentals booked by phone 30 days ahead",
+        "Written permission, $1 million insurance and a certificate for a bounce house in a Hyland Hills park",
+        "No driving on grass, so rentals are carried from the parking lot",
+        "No glass, no alcohol sales, and alcohol kept under the pavilion",
+        "A Temporary Use Permit, filed 21 days ahead, for events affecting public streets",
+        "A Peddler's License for sales and an Adams County permit for food",
+        "No fireworks anywhere in the City",
+        "Fire Department operational permits for tents, canopies, LP-gas and open flames",
+        "Each provider's delivery area, pricing, setup windows and weather policy, which vary from company to company",
+      ],
+      disclaimer: "Details here summarize the City of Federal Heights Residents and Temporary Uses pages, its 2026 fee schedule and Fire Department operational permit application, and Hyland Hills Park and Recreation District's Parks/Pavilions Policies, 2025 General Rules and Regulations and Carstens Park Pavilion listing. The pavilion listing says up to 50 people while the booking system's eligibility line says fewer than 50, so confirm your count with the district. Confirm current rules with the City, Hyland Hills and the Fire Marshal before you book.",
+      closing: "Bringing a bounce house? The [event insurance guide](/resources/colorado-event-insurance-guide) explains certificates naming a park district, and the [park pavilion reservation guide](/resources/colorado-park-pavilion-reservation-guide) compares shelter rules across metro cities.",
+    },
+    checklist: {
+      heading: "Federal Heights Event Rental Checklist",
+      intro: "Gather these before you request quotes in Federal Heights:",
+      items: [
+        "Park name and who manages it",
+        "Guest count against a 50-person pavilion cap",
+        "Alcohol permit and 30 days' notice, if serving",
+        "Executive Director approval for a bounce house",
+        "Insurance certificate naming Hyland Hills",
+        "Carry route from parking to the pavilion",
+        "Temporary Use Permit for a street event",
+        "Sales and food permits for vendors",
+        "Fire Department permit for tents or propane",
+        "Facility Use Permit on hand during the event",
+      ],
+    },
+    faqs: {
+      heading: "Federal Heights Event Rental FAQ",
+      items: [
+        {
+          question: "Which parks does the City of Federal Heights manage?",
+          answer: "Two: Ruston Park, a 13-acre park southwest of 100th Avenue and Zuni Street, and Messina Park near 90th Avenue and Tejon Street. Other nearby parks, including Carstens Park, belong to the Hyland Hills Park and Recreation District.",
+        },
+        {
+          question: "Can I have a bounce house at a Hyland Hills park in Federal Heights?",
+          answer: "Only with written permission from the district's Executive Director, $1 million per occurrence in primary general liability insurance and a certificate naming Hyland Hills as additional insured.",
+        },
+        {
+          question: "How many people fit at the Carstens Park pavilion?",
+          answer: "Up to 50. It's booked for a half or full day, online for most rentals and by phone, with 30 days' notice and a permit, when alcohol is involved.",
+        },
+        {
+          question: "Does a Federal Heights street event need a permit?",
+          answer: "Special events that affect public streets need a Temporary Use Permit, and the City asks for the application at least 21 days before the event.",
+        },
+        {
+          question: "Do tents need a fire permit in Federal Heights?",
+          answer: "The City's fee schedule lists a Fire Department operational permit for temporary membrane structures, tents and canopies, paid when you apply. Contact the Office of the Fire Marshal with the tent details.",
         },
       ],
     },

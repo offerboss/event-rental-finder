@@ -212,4 +212,24 @@ export const locationImages: Record<string, LocationImage> = {
     src: "/images/locations/evans-co-event-rentals.webp",
     alt: "Park pavilion with linen-covered tables and white folding chairs under big cottonwoods near the river plains in Evans, CO",
   },
+  "mead-co": {
+    src: "/images/locations/mead-co-event-rentals.webp",
+    alt: "White park gazebo, a small frame tent and round tables with ivory linens on a lawn beside a lake near Mead, Colorado",
+  },
+  "platteville-co": {
+    src: "/images/locations/platteville-co-event-rentals.webp",
+    alt: "Steel-roof park shelter with picnic tables beside a canopy and round tables in ivory linens in Platteville, Colorado",
+  },
+  "kersey-co": {
+    src: "/images/locations/kersey-co-event-rentals.webp",
+    alt: "Open park pavilion with linen-covered tables and cornhole boards on the lawn under large shade trees in Kersey, Colorado",
+  },
+  "hudson-co": {
+    src: "/images/locations/hudson-co-event-rentals.webp",
+    alt: "White frame tent over round tables with ivory linens and teal napkins on a park lawn by a pond on the plains in Hudson, CO",
+  },
+  "federal-heights-co": {
+    src: "/images/locations/federal-heights-co-event-rentals.webp",
+    alt: "White canopy and round tables with ivory linens on a park lawn with homes and foothills beyond in Federal Heights, CO",
+  },
 };

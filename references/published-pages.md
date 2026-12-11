@@ -1,12 +1,48 @@
 # ERF Published Page Inventory
 
-Last audited: 2026-12-02 (Northern Colorado II: Firestone, Dacono, Timnath, Wellington, Evans; fencing and barricade guide; trash and recycling guide)
+Last audited: 2026-12-10 (Weld County Towns and Federal Heights: Mead, Platteville, Kersey, Hudson, Federal Heights; special event permit guide; community center rental guide)
 
 Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to www). Deploys: push to `main`, then Vercel auto-deploys.
 
 ---
 
 ## Run Log
+
+### 2026-12-10: ERF Weld County Towns and Federal Heights (make-up for the Wednesday 2026-12-09 run)
+
+- **Cluster choice:** re-audited the Next Candidate Clusters rows. Mead and Platteville are named Northern Colorado
+  candidates; Federal Heights is a named Denver infill candidate (Hyland Hills district pages now verifiable through the
+  district's own WebTrac listing and park policies). Kersey and Hudson were added as in-cluster Weld County expansions
+  next to the shipped Greeley, Evans, Brighton and Commerce City pages because their Town park rules, reservation forms,
+  special event code and fire district pages were verifiable. Swapped or deferred: Milliken (still no special event,
+  block party, street closure or tent guidance on the Town site; only a fee line), New Castle (official site still
+  returns a bot check to fetches on 2026-12-10), Delta (only recreation center room rentals verified; no park or event
+  permit rules), Sheridan (parks are South Suburban; City pages only give an in-person block party form, a business special
+  event license and fees), LaSalle (parks page lists only basic rules such as no glass or dogs). Loveland, Fort Collins and Greeley upgrades stay on the list.
+- **New rich city pages:** Mead (`/locations/mead-co`); Platteville (`/locations/platteville-co`); Kersey
+  (`/locations/kersey-co`); Hudson (`/locations/hudson-co`); Federal Heights (`/locations/federal-heights-co`).
+  Similarity gate: all five PASS against 56 existing pages (max cosine / closest / 5-gram Jaccard): Mead 0.439 windsor 0.028; Platteville 0.381 windsor 0.017; Kersey 0.418 timnath 0.018; Hudson 0.430 timnath 0.021; Federal Heights 0.370 wheat-ridge 0.020. Repeated text vs closest/all: 3.4-5.5% / 9.0-13.2%, mostly the shared category intro, hero supporting line and the standard provider delivery-area bullet. Max sibling cosine 0.39 (Mead vs Platteville).
+- **New resource guides** (publishedAt 2026-12-10, heroes shipped): When Does a Colorado Event Need a Special Event Permit?
+  (`/resources/colorado-special-event-permit-guide`); Renting a Colorado Community Center Room for an Event
+  (`/resources/colorado-community-center-rental-guide`).
+- **Heroes:** five city heroes + two resource heroes, 1080x720 WebP, QA passed unattended (see hero-image-style.md).
+- **Links:** nearby lists updated reciprocally on Longmont, Firestone, Frederick, Berthoud, Johnstown (Mead); Firestone,
+  Evans, Greeley (Platteville); Evans, Greeley (Kersey); Brighton, Commerce City, Thornton (Hudson); Westminster,
+  Thornton, Northglenn, Broomfield (Federal Heights).
+- **Source conflicts (left out of copy or flagged on page disclaimers, not resolved):** Mead refund cutoff (five business
+  days in the shelter rules vs 10 days / 10 business days in the community event packet; left out of copy, flagged), Mead
+  park-reservation ceiling (0-99 on the shelter rules vs "100 or more" on the Facilities page; 100 or more used, which
+  both support) and alcohol lead times (14 business days for the shelter alcohol request vs 30 days for the special
+  event liquor application; both stated as separate steps). Platteville community room capacity (about 150 dining on
+  the Community Center page vs 250 people on the application; flagged). Kersey alcohol exception (Alcohol Permit vs
+  Special Use Permit vs Special Event Liquor License across three Town pages) and damage deposit (none collected at
+  booking vs a deposit kept for cleaning on the same form); both flagged. Federal Heights / Hyland Hills Carstens
+  pavilion capacity (up to 50 vs fewer than 50 on the booking eligibility line; flagged). Hudson tent and stage
+  thresholds come from draft 2024 IFC amendments posted by the Town (flagged as draft).
+- **Not used:** shelter and room fees and rental rates; a Platteville ball field date claim from the earlier draft that
+  no fetched source supported; Mead's older packet figures (Town Hall Community Room, superseded fee table).
+- **Sources:** see used-keywords.md "Sources logged 2026-12-10".
+- **Sitemap URLs:** 190, now 197. **Location pages:** 56, now 61. **Resource pages:** 20, now 22.
 
 ### 2026-12-02: ERF Northern Colorado II (Carbon Valley, Poudre Valley and Greeley Area)
 
@@ -362,7 +398,7 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 | Contact | https://www.eventrentalfinder.com/contact | Yes |
 | Providers | https://www.eventrentalfinder.com/providers | No (empty page) |
 
-## Location Pages (56)
+## Location Pages (61)
 
 | City | County | Format | URL | Added |
 |---|---|---|---|---|
@@ -423,6 +459,11 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 | Timnath | Larimer County | Rich | https://www.eventrentalfinder.com/locations/timnath-co | 2026-12-02 |
 | Wellington | Larimer County | Rich | https://www.eventrentalfinder.com/locations/wellington-co | 2026-12-02 |
 | Evans | Weld County | Rich | https://www.eventrentalfinder.com/locations/evans-co | 2026-12-02 |
+| Mead | Weld County | Rich | https://www.eventrentalfinder.com/locations/mead-co | 2026-12-10 |
+| Platteville | Weld County | Rich | https://www.eventrentalfinder.com/locations/platteville-co | 2026-12-10 |
+| Kersey | Weld County | Rich | https://www.eventrentalfinder.com/locations/kersey-co | 2026-12-10 |
+| Hudson | Weld County | Rich | https://www.eventrentalfinder.com/locations/hudson-co | 2026-12-10 |
+| Federal Heights | Adams County | Rich | https://www.eventrentalfinder.com/locations/federal-heights-co | 2026-12-10 |
 
 ## Category Pages (10)
 
@@ -439,7 +480,7 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 | Stage Rentals | https://www.eventrentalfinder.com/categories/stage-rentals |
 | AV & Lighting Rentals | https://www.eventrentalfinder.com/categories/av-lighting-rentals |
 
-## Resource Pages (20)
+## Resource Pages (22)
 
 | Title | URL | Published |
 |---|---|---|
@@ -463,6 +504,8 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 | How Far Ahead to Book Event Rentals and Permits in Colorado | https://www.eventrentalfinder.com/resources/colorado-event-rental-booking-timeline | 2026-11-18 |
 | Event Fencing, Barricades and Emergency Lanes in Colorado | https://www.eventrentalfinder.com/resources/colorado-event-fencing-barricade-guide | 2026-12-02 |
 | Event Trash, Recycling and Cleanup Plans in Colorado | https://www.eventrentalfinder.com/resources/colorado-event-trash-recycling-guide | 2026-12-02 |
+| When Does a Colorado Event Need a Special Event Permit? | https://www.eventrentalfinder.com/resources/colorado-special-event-permit-guide | 2026-12-10 |
+| Renting a Colorado Community Center Room for an Event | https://www.eventrentalfinder.com/resources/colorado-community-center-rental-guide | 2026-12-10 |
 
 ### 2026-10-23: ERF QA expansion of thin hub pages
 - **Expanded (official sources only):** Denver, Fort Collins, Boulder, Greeley (about 1,600 words each, up from about 290).
@@ -476,5 +519,5 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 
 | File | URL |
 |---|---|
-| Sitemap (190 URLs) | https://www.eventrentalfinder.com/sitemap.xml |
+| Sitemap (197 URLs) | https://www.eventrentalfinder.com/sitemap.xml |
 | Robots | https://www.eventrentalfinder.com/robots.txt |

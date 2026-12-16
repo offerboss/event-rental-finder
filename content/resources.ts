@@ -4410,6 +4410,10 @@ export const resources: ResourceArticle[] = [
     category: "Party Rentals",
     stateCode: "CO",
     publishedAt: "2026-12-16",
+    heroImage: {
+      src: "/images/resources/colorado-event-rental-setup-teardown-rules.webp",
+      alt: "Rental crew carrying folding tables from an unmarked box truck toward a white frame tent on a park lawn in the Colorado foothills",
+    },
     metaTitle: "Event Rental Delivery and Setup Rules in Colorado | Event Rental Finder",
     metaDescription: "Colorado park and hall rules for rental delivery and setup: no vehicles on grass, loading from parking stalls, setup inside the booking, portable toilet delivery windows and next-day removal, with examples from Lyons, Fort Lupton and Nederland.",
     h1: "Delivery, Setup and Pickup Rules for Colorado Event Rentals",
@@ -4572,6 +4576,10 @@ export const resources: ResourceArticle[] = [
     category: "Permits",
     stateCode: "CO",
     publishedAt: "2026-12-16",
+    heroImage: {
+      src: "/images/resources/colorado-event-fire-restrictions-guide.webp",
+      alt: "White frame tent with ivory-linen tables and a propane grill with a fire extinguisher on a separate gravel pad in the Colorado foothills",
+    },
     metaTitle: "Colorado Event Fire Restrictions and Open Flames | Event Rental Finder",
     metaDescription: "Colorado event fire rules: county Stage 1 and Stage 2 restrictions, town bans on grills and fires in parks, no open flames within 20 feet of a tent, candle rules indoors, and fire district review of torches and open burning.",
     h1: "Fire Restrictions and Open Flames at Colorado Events",

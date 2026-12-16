@@ -26,7 +26,7 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
   1,382, 0.388 (Westminster), 0.019; Nederland 1,262, 0.401 (Firestone), 0.021; Basalt 1,345, 0.396 (Firestone), 0.018.
   Highest 5-grams repeated against all older pages: 16.3% (Fort Lupton), mostly the shared hero copy, category intro and
   provider delivery-area bullet. Max sibling cosine 0.135 (city-normalized TF-IDF).
-- **New resource guides** (publishedAt 2026-12-16, no heroes yet): Delivery, Setup and Pickup Rules for Event Rentals at
+- **New resource guides** (publishedAt 2026-12-16, heroes shipped same day): Delivery, Setup and Pickup Rules for Event Rentals at
   Colorado Parks and Halls (`/resources/colorado-event-rental-setup-teardown-rules`); Fire Restrictions and Open Flames at
   Colorado Events (`/resources/colorado-event-fire-restrictions-guide`).
 - **Heroes:** not generated this run (no image generation tool was available to the unattended run). Pages render

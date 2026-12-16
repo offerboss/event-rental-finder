@@ -232,4 +232,24 @@ export const locationImages: Record<string, LocationImage> = {
     src: "/images/locations/federal-heights-co-event-rentals.webp",
     alt: "White canopy and round tables with ivory linens on a park lawn with homes and foothills beyond in Federal Heights, CO",
   },
+  "fort-lupton-co": {
+    src: "/images/locations/fort-lupton-co-event-rentals.webp",
+    alt: "Wooden park shelter and white tent over round tables with ivory linens and gold chairs on a flat plains park lawn in Fort Lupton, CO",
+  },
+  "eaton-co": {
+    src: "/images/locations/eaton-co-event-rentals.webp",
+    alt: "White frame tent over round tables with ivory linens and white chairs on a tree-shaded town square lawn at golden hour in Eaton, CO",
+  },
+  "lyons-co": {
+    src: "/images/locations/lyons-co-event-rentals.webp",
+    alt: "White frame tent over long tables with teal runners beside a creek below red sandstone foothills in Lyons, CO",
+  },
+  "nederland-co": {
+    src: "/images/locations/nederland-co-event-rentals.webp",
+    alt: "White frame tent with long ivory-linen tables and gold chairs beside a mountain reservoir with pine slopes in Nederland, CO",
+  },
+  "basalt-co": {
+    src: "/images/locations/basalt-co-event-rentals.webp",
+    alt: "White frame tent, pop-up canopies and a small stage on a riverside park lawn in a mountain valley at golden hour in Basalt, CO",
+  },
 };

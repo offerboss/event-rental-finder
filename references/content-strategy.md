@@ -1,6 +1,6 @@
 # ERF Content Strategy
 
-Last updated: 2026-12-16 (Weld Towns and Mountain Gateways run shipped: Fort Lupton, Eaton, Lyons, Nederland, Basalt + 2 resources; heroes pending)
+Last updated: 2026-12-16 (Weld Towns and Mountain Gateways run shipped: Fort Lupton, Eaton, Lyons, Nederland, Basalt + 2 resources; heroes shipped same day)
 
 Event Rental Finder (https://www.eventrentalfinder.com) is a Colorado event rental directory. The site has location
 pages, category pages and planning resources. Providers are not listed yet, so content has to help planners on its own
@@ -566,8 +566,8 @@ Nearby links (all reciprocal):
 
 | Item | Target | Shipped | Pages |
 |---|---|---|---|
-| New city pages (rich) | 5 | 5 | Fort Lupton, Eaton, Lyons, Nederland, Basalt (heroes pending) |
-| New planning resources | 2 | 2 | Event rental delivery and setup rules guide; Colorado event fire restrictions guide (heroes pending) |
+| New city pages (rich) | 5 | 5 | Fort Lupton, Eaton, Lyons, Nederland, Basalt (heroes shipped) |
+| New planning resources | 2 | 2 | Event rental delivery and setup rules guide; Colorado event fire restrictions guide (heroes shipped) |
 
 ---
 
@@ -576,7 +576,7 @@ Nearby links (all reciprocal):
 Fort Lupton and Eaton extend the Weld County towns; Lyons and Nederland extend the Northern Colorado / Estes Park row as
 Boulder County mountain gateways; Basalt extends the Western Slope row beside Carbondale and Glenwood Springs. Lochbuie,
 Gilcrest, Milliken, New Castle, Keenesburg, Ault, Bennett and Morrison were checked and deferred (see
-published-pages.md). Shipped 2026-12-16 without heroes (no image tool in the unattended run).
+published-pages.md). Shipped 2026-12-16; heroes added in a same-day follow-up commit.
 
 Cluster local angles (keep future pages distinct from these):
 
@@ -672,8 +672,8 @@ These are known issues, deliberately left out of Batch 1. Fix them in separate, 
 
 **Images and brand**
 
-- Heroes pending from the 2026-12-16 run (no image tool was available): fort-lupton-co, eaton-co, lyons-co, nederland-co,
-  basalt-co, colorado-event-rental-setup-teardown-rules, colorado-event-fire-restrictions-guide (see hero-image-style.md).
+- Done 2026-12-16: heroes for fort-lupton-co, eaton-co, lyons-co, nederland-co, basalt-co and both 2026-12-16 guides
+  shipped in a same-day follow-up commit.
 
 - Location and category images are 2 to 3 MB PNGs, some with spaces in their filenames.
 - The Fort Collins and Boulder images contain AI-generated signage text.

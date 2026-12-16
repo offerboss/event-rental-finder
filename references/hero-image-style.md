@@ -130,11 +130,11 @@ hero renders beside the H1 only when `heroImage` is set; the resources hub cards
 | colorado-special-event-permit-guide | public/images/resources/colorado-special-event-permit-guide.webp | 1080x720, 141 KB | Frame tent over a small stage with speakers, two portable restrooms behind temporary fencing and round tables on a park lawn | Shipped 2026-12-10 (QA passed, unattended) |
 | colorado-community-center-rental-guide | public/images/resources/colorado-community-center-rental-guide.webp | 1080x720, 70 KB | Community center hall set with round tables in ivory linens and white folding chairs in soft window light | Shipped 2026-12-10 (QA passed, unattended) |
 
-## Pending Heroes (2026-12-16 run)
+## 2026-12-16 Heroes (shipped same day)
 
-No image generation tool was available to the unattended 2026-12-16 run, so these pages shipped without heroes. Generate
-each at 16:9 1280x720, crop to 3:2 1080x720, save as WebP under 300 KB, QA against the checklist, then register city
-heroes in `content/locationImages.ts` and set `heroImage` on the two guides.
+The main 2026-12-16 commit shipped without heroes; all seven were generated, cropped to 1080x720 WebP, QA-checked
+(Fort Lupton and the fire restrictions guide were regenerated once: wrong-scale mountains on the plains, and a grill too
+close to the tent with no extinguisher) and registered in a follow-up commit the same morning.
 
 | Slug | File | Suggested scene |
 |---|---|---|

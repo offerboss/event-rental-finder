@@ -1,12 +1,51 @@
 # ERF Published Page Inventory
 
-Last audited: 2026-12-10 (Weld County Towns and Federal Heights: Mead, Platteville, Kersey, Hudson, Federal Heights; special event permit guide; community center rental guide)
+Last audited: 2026-12-16 (Weld Towns and Mountain Gateways: Fort Lupton, Eaton, Lyons, Nederland, Basalt; delivery and setup rules guide; fire restrictions guide)
 
 Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to www). Deploys: push to `main`, then Vercel auto-deploys.
 
 ---
 
 ## Run Log
+
+### 2026-12-16: ERF Weld Towns and Mountain Gateways (Wednesday run)
+
+- **Cluster choice:** continued the Next Candidate Clusters rows. Fort Lupton and Eaton extend the Weld County towns
+  beside the shipped Platteville, Hudson, Brighton, Dacono, Greeley, Severance, Windsor and Kersey pages. Lyons and
+  Nederland extend the Northern Colorado / Estes Park row as Boulder County mountain gateways beside Longmont, Boulder and
+  Estes Park. Basalt extends the Western Slope row beside Carbondale and Glenwood Springs. All five had current official
+  park, shelter and special event rules. Swapped or deferred: Lochbuie (only an event/block party application, no park
+  rules), Gilcrest (2022 form only; site returned 403 to fetches), Milliken (still no event guidance), New Castle (bot
+  check again), Keenesburg (no parks page), Ault (thin; permit application not fetchable), Bennett (outdoor and
+  pavilion rules not fetchable), Morrison (only the special event application and Town Hall form). Delta and Sheridan
+  weren't re-checked.
+- **New rich city pages:** Fort Lupton (`/locations/fort-lupton-co`); Eaton (`/locations/eaton-co`); Lyons
+  (`/locations/lyons-co`); Nederland (`/locations/nederland-co`); Basalt (`/locations/basalt-co`).
+  Similarity gate (rendered `<main>` editorial, 03_guardrail.py, block at cosine 0.85 / 5-gram Jaccard 0.50): all PASS.
+  Fort Lupton 1,519 words, nearest cosine 0.439 (Boulder), Jaccard 0.015; Eaton 1,355, 0.364 (Timnath), 0.016; Lyons
+  1,382, 0.388 (Westminster), 0.019; Nederland 1,262, 0.401 (Firestone), 0.021; Basalt 1,345, 0.396 (Firestone), 0.018.
+  Highest 5-grams repeated against all older pages: 16.3% (Fort Lupton), mostly the shared hero copy, category intro and
+  provider delivery-area bullet. Max sibling cosine 0.135 (city-normalized TF-IDF).
+- **New resource guides** (publishedAt 2026-12-16, no heroes yet): Delivery, Setup and Pickup Rules for Event Rentals at
+  Colorado Parks and Halls (`/resources/colorado-event-rental-setup-teardown-rules`); Fire Restrictions and Open Flames at
+  Colorado Events (`/resources/colorado-event-fire-restrictions-guide`).
+- **Heroes:** not generated this run (no image generation tool was available to the unattended run). Pages render
+  without a photo; the seven heroes are on the Friday QA list (see hero-image-style.md).
+- **Links:** nearby lists updated reciprocally on Platteville, Hudson, Brighton, Dacono (Fort Lupton); Greeley,
+  Severance, Windsor, Kersey (Eaton); Longmont (Lyons); Boulder and Estes Park (Lyons, Nederland); Carbondale and Glenwood
+  Springs (Basalt). The Lyons page links the fire restrictions guide and the Nederland page links the delivery and setup
+  guide.
+- **Source conflicts (flagged on page disclaimers, not resolved):** Fort Lupton shelter hours (9 a.m.-8 p.m. in the
+  February 2025 agreement vs 10 a.m. to dusk in the 2023 packet) and alcohol (none in the 2025 agreement vs allowed with a
+  special event liquor permit in 2023; 2025 used). Eaton's separate Park Use Rules form for shelters couldn't be reviewed
+  (fetch blocked); Town Square rules used. Lyons partial cancellation refunds (7 to 30 days) differ between the
+  reservations page and the FAQ; left out of copy. Nederland alcohol (posted park rules say none at any time; the
+  application allows it with prior Town Clerk approval). Basalt registration form (first come, first served; a different
+  staking deposit) vs the 2026 ordinance and fee schedule; attendee trigger stated as both "over 50" and "50 or larger"
+  (50 or more used).
+- **Not used:** shelter and room fees and deposits beyond rule mechanics; Basalt's garbled staking deposit figure.
+- **Sources:** see used-keywords.md "Sources logged 2026-12-16".
+- **Sitemap URLs:** 197, now 204. **Location pages:** 61, now 66. **Resource pages:** 22, now 24.
 
 ### 2026-12-10: ERF Weld County Towns and Federal Heights (make-up for the Wednesday 2026-12-09 run)
 
@@ -398,7 +437,7 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 | Contact | https://www.eventrentalfinder.com/contact | Yes |
 | Providers | https://www.eventrentalfinder.com/providers | No (empty page) |
 
-## Location Pages (61)
+## Location Pages (66)
 
 | City | County | Format | URL | Added |
 |---|---|---|---|---|
@@ -464,6 +503,11 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 | Kersey | Weld County | Rich | https://www.eventrentalfinder.com/locations/kersey-co | 2026-12-10 |
 | Hudson | Weld County | Rich | https://www.eventrentalfinder.com/locations/hudson-co | 2026-12-10 |
 | Federal Heights | Adams County | Rich | https://www.eventrentalfinder.com/locations/federal-heights-co | 2026-12-10 |
+| Fort Lupton | Weld County | Rich | https://www.eventrentalfinder.com/locations/fort-lupton-co | 2026-12-16 |
+| Eaton | Weld County | Rich | https://www.eventrentalfinder.com/locations/eaton-co | 2026-12-16 |
+| Lyons | Boulder County | Rich | https://www.eventrentalfinder.com/locations/lyons-co | 2026-12-16 |
+| Nederland | Boulder County | Rich | https://www.eventrentalfinder.com/locations/nederland-co | 2026-12-16 |
+| Basalt | Eagle and Pitkin Counties | Rich | https://www.eventrentalfinder.com/locations/basalt-co | 2026-12-16 |
 
 ## Category Pages (10)
 
@@ -480,7 +524,7 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 | Stage Rentals | https://www.eventrentalfinder.com/categories/stage-rentals |
 | AV & Lighting Rentals | https://www.eventrentalfinder.com/categories/av-lighting-rentals |
 
-## Resource Pages (22)
+## Resource Pages (24)
 
 | Title | URL | Published |
 |---|---|---|
@@ -506,6 +550,8 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 | Event Trash, Recycling and Cleanup Plans in Colorado | https://www.eventrentalfinder.com/resources/colorado-event-trash-recycling-guide | 2026-12-02 |
 | When Does a Colorado Event Need a Special Event Permit? | https://www.eventrentalfinder.com/resources/colorado-special-event-permit-guide | 2026-12-10 |
 | Renting a Colorado Community Center Room for an Event | https://www.eventrentalfinder.com/resources/colorado-community-center-rental-guide | 2026-12-10 |
+| Delivery, Setup and Pickup Rules for Event Rentals at Colorado Parks and Halls | https://www.eventrentalfinder.com/resources/colorado-event-rental-setup-teardown-rules | 2026-12-16 |
+| Fire Restrictions and Open Flames at Colorado Events: Grills, Candles, Fire Pits and Tents | https://www.eventrentalfinder.com/resources/colorado-event-fire-restrictions-guide | 2026-12-16 |
 
 ### 2026-10-23: ERF QA expansion of thin hub pages
 - **Expanded (official sources only):** Denver, Fort Collins, Boulder, Greeley (about 1,600 words each, up from about 290).
@@ -519,5 +565,5 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 
 | File | URL |
 |---|---|
-| Sitemap (197 URLs) | https://www.eventrentalfinder.com/sitemap.xml |
+| Sitemap (204 URLs) | https://www.eventrentalfinder.com/sitemap.xml |
 | Robots | https://www.eventrentalfinder.com/robots.txt |

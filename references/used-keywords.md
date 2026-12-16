@@ -1,6 +1,6 @@
 # ERF Used Keywords Tracker
 
-Last updated: 2026-12-10 (Mead, Platteville, Kersey, Hudson, Federal Heights; special event permit guide; community center rental guide)
+Last updated: 2026-12-16 (Fort Lupton, Eaton, Lyons, Nederland, Basalt; delivery and setup rules guide; fire restrictions guide)
 
 Track the primary keyword for each live page so new pages don't cannibalize existing ones. Before you target a new
 keyword, check this file. When a page goes live, log it here.
@@ -88,6 +88,11 @@ Rental Finder"). Secondary terms come from the six use-case categories emphasize
 | Kersey | event rentals Kersey CO | /locations/kersey-co | party, table-chair, inflatable, av-lighting, tent, restroom-trailer | 2026-12-10 |
 | Hudson | event rentals Hudson CO | /locations/hudson-co | tent, stage, restroom-trailer, party, table-chair, av-lighting | 2026-12-10 |
 | Federal Heights | event rentals Federal Heights CO | /locations/federal-heights-co | party, inflatable, table-chair, tent, av-lighting, restroom-trailer | 2026-12-10 |
+| Fort Lupton | event rentals Fort Lupton CO | /locations/fort-lupton-co | tent, table-chair, restroom-trailer, stage, party, wedding | 2026-12-16 |
+| Eaton | event rentals Eaton CO | /locations/eaton-co | table-chair, party, inflatable, wedding, stage, restroom-trailer | 2026-12-16 |
+| Lyons | event rentals Lyons CO | /locations/lyons-co | party, tent, table-chair, restroom-trailer, av-lighting, wedding | 2026-12-16 |
+| Nederland | event rentals Nederland CO | /locations/nederland-co | party, tent, table-chair, av-lighting, restroom-trailer, stage | 2026-12-16 |
+| Basalt | event rentals Basalt CO | /locations/basalt-co | table-chair, tent, wedding, av-lighting, restroom-trailer | 2026-12-16 |
 
 
 Secondary angles in use (don't build a second page around these without differentiating it):
@@ -141,6 +146,20 @@ Secondary angles in use (don't build a second page around these without differen
   sketch map tent dimensions; Hudson Fire Protection District permits.
 - Federal Heights: Ruston and Messina parks; Hyland Hills Carstens Park pavilion (50); Hyland Hills bounce house written
   permission and COI; Federal Heights Temporary Use Permit for street events; Fire Marshal tent permit.
+- Fort Lupton: Community Center Park shelters (April-October, five days ahead); no stakes or vehicles on grass; Fort
+  Lupton event permit (street closures, 250+ in a park, community events); 45/120-day lead times; 20-foot emergency
+  lanes; fire district follow-up for tents over 400 sq ft and open flames.
+- Eaton: City Park shelters and Town Square fire pit booked from January 1 (not during Eaton Community Days); $10
+  electricity fee; Town Square tent and air castle limits; Highway 85 street closures with CDOT; Eaton Area Park and
+  Recreation District community center rooms.
+- Lyons: Quarry, St. Vrain, WPA, Bohn and Riverside shelter capacities; 9-2 / 3-8 blocks; no amplified sound, alcohol,
+  inflatables or outside grills at shelters; paid parking and loading from stalls; 90-day special event/temporary use
+  permit; one portable toilet per 100; weights only.
+- Nederland: special event permit at 40+; 60-day lead time and zero-waste checklist; large event packet above 250;
+  Chipeta Park pavilion (no drilling, weights only); Noise Variance Permit; dawn-to-dusk park hours.
+- Basalt: Special Event Activity permit at 50+ (Ordinance 02-2026, Sec. 11-179); 14-day park reservations; 45-day
+  application with a pre-application meeting; four 10x10 pop-ups without review; Roaring Fork Fire Rescue for tents over
+  400 sq ft; staking deposit; Council approval for Basalt River Park.
 
 ## Category Pages
 
@@ -185,6 +204,8 @@ Secondary angles in use (don't build a second page around these without differen
 | Colorado event trash plan / event recycling and sanitation plan | /resources/colorado-event-trash-recycling-guide | 2026-12-02 |
 | Colorado special event permit / when do I need an event permit | /resources/colorado-special-event-permit-guide | 2026-12-10 |
 | Colorado community center rental / town hall room rental for a party | /resources/colorado-community-center-rental-guide | 2026-12-10 |
+| event rental delivery and setup rules / park vehicle access and teardown times Colorado | /resources/colorado-event-rental-setup-teardown-rules | 2026-12-16 |
+| Colorado event fire restrictions / grills, candles and fire pits at events | /resources/colorado-event-fire-restrictions-guide | 2026-12-16 |
 
 Secondary angles in use for resources (don't build a second page around these without differentiating it):
 
@@ -240,6 +261,35 @@ Secondary angles in use for resources (don't build a second page around these wi
 - Community center rental guide: what town rooms include (Mead The Peak, Platteville, Delta Recreation Center, Milliken,
   Timnath Town Center, Pueblo George L. Williams Hall); seated vs standing capacity; non-commercial kitchens; wall,
   setup-time, walk-through and alcohol rules. No room fees.
+- Delivery and setup rules guide: vehicles on park grass and loading from stalls; setup and cleanup inside the booked
+  block; permitted-event delivery and removal windows (Lyons noon windows, Fort Lupton, Nederland, Basalt); stakes vs
+  weights and staking deposits; bookings that don't close restrooms, fields or bins. No delivery fees or provider
+  coverage claims.
+- Fire restrictions guide: three layers (county stage, town park rules, fire code for tents); Boulder County 2026 Stage
+  1 / Stage 2 examples; park grill rules (Castle Rock gas yes, charcoal no; Lyons no outside grills; Nederland no fires);
+  IFC 3107 open flame, cooking and fireworks distances from tents; candles in rented rooms. Doesn't repeat the tent
+  heater or food vendor guides; links to them.
+
+### Sources logged 2026-12-16 (official only)
+
+- Fort Lupton: fortluptonco.gov What Types of Events Require a Permit? / Event Permit Application (page 1126); 2023
+  event application packet (DocumentCenter 13981); Park Shelter Rental Agreement edited February 2025 (DocumentCenter
+  18904); Recreation online facility listing (apm.activecommunities.com/fortluptonrecreation, Shelter #4, max 75).
+- Eaton: eatonco.org Town Parks and Reservations; Eaton Town Square Rules and Regulations (media 961); Street Closure
+  Permit page; Eaton Area Park and Recreation District 2026 Facility Reservation Request Form (eaprd.com).
+- Lyons: townoflyons.com Shelter and Pavilion Reservations (630); Shelter/Pavilion Rental FAQs (DocumentCenter 1873);
+  Special Event/Temporary Use Permit Application (619); Bohn Park (350).
+- Nederland: nederlandco.org Public Space Rental Permit Application, updated 3.20.25 (DocumentCenter 537); Ordinance 801
+  (special event code amendments, municipal code library PDF).
+- Basalt: basalt.net Ordinance No. 02, Series of 2026 (Sec. 11-179 and fee schedule, DocumentCenter 6969); Resolution
+  No. 30, Series of 2024 (DocumentCenter 5984); 2026 Public Property Registration and Acknowledgement form
+  (DocumentCenter 7110).
+- Guides: Boulder County fire restrictions news release (June 30, 2026, Stage 2 mountain / Stage 1 plains); Colorado
+  Division of Fire Prevention and Control adopted IFC 2021 Chapter 31 (UpCodes); Town of Castle Rock Park Pavilion
+  Rentals page (crgov.com/2161; gas grills allowed, charcoal not, all grills may be barred under fire restrictions);
+  Town of Bennett indoor facility rental policy (bennettco.gov media 7086); plus the city sources above.
+- Dropped or deferred: Lochbuie, Gilcrest, Milliken, New Castle, Keenesburg, Ault, Bennett (city page), Morrison (see
+  published-pages.md run log).
 
 ### Sources logged 2026-12-10 (official only)
 

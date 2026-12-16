@@ -1,6 +1,6 @@
 # ERF Content Strategy
 
-Last updated: 2026-12-10 (Weld County Towns and Federal Heights run shipped: Mead, Platteville, Kersey, Hudson, Federal Heights + 2 resources, with heroes; make-up for the 2026-12-09 run)
+Last updated: 2026-12-16 (Weld Towns and Mountain Gateways run shipped: Fort Lupton, Eaton, Lyons, Nederland, Basalt + 2 resources; heroes pending)
 
 Event Rental Finder (https://www.eventrentalfinder.com) is a Colorado event rental directory. The site has location
 pages, category pages and planning resources. Providers are not listed yet, so content has to help planners on its own
@@ -562,13 +562,63 @@ Nearby links (all reciprocal):
 
 ---
 
+### Week of 2026-12-14 Progress
+
+| Item | Target | Shipped | Pages |
+|---|---|---|---|
+| New city pages (rich) | 5 | 5 | Fort Lupton, Eaton, Lyons, Nederland, Basalt (heroes pending) |
+| New planning resources | 2 | 2 | Event rental delivery and setup rules guide; Colorado event fire restrictions guide (heroes pending) |
+
+---
+
+## Current Cluster: Weld Towns and Mountain Gateways
+
+Fort Lupton and Eaton extend the Weld County towns; Lyons and Nederland extend the Northern Colorado / Estes Park row as
+Boulder County mountain gateways; Basalt extends the Western Slope row beside Carbondale and Glenwood Springs. Lochbuie,
+Gilcrest, Milliken, New Castle, Keenesburg, Ault, Bennett and Morrison were checked and deferred (see
+published-pages.md). Shipped 2026-12-16 without heroes (no image tool in the unattended run).
+
+Cluster local angles (keep future pages distinct from these):
+
+- **Fort Lupton:** Community Center Park shelters (April-October, five days ahead, 9 a.m.-8 p.m.); no stakes or vehicles
+  on grass without approval; no park alcohol under the 2025 agreement; event permit for street closures, 250+ in a park
+  or community events; 45/120-day lead times; site plan with 20-foot lanes; fire district for tents over 400 sq ft.
+- **Eaton:** City Park shelters and the Town Square fire pit booked from January 1 except Eaton Community Days; free
+  reservations with a $10 electricity fee; no power at the west shelter; Town Square limits on tents and air castles;
+  street closures 30 days ahead with CDOT for Highway 85; district community center rooms.
+- **Lyons:** five shelters (30 to 80 people); 9-2 / 3-8 blocks; no amplified sound, alcohol, glass, inflatables or
+  outside grills at shelters; paid parking and loading from stalls; 90-day special event/temporary use permit; one
+  portable toilet per 100 with noon windows; weights only; COIs 14 days ahead.
+- **Nederland:** special event permit at 40+; 60 days with a zero-waste checklist; large event packet over 250;
+  Chipeta Park pavilion rules; weights only; Noise Variance Permit; dawn-to-dusk hours; alcohol conflict flagged.
+- **Basalt:** Special Event Activity permit at 50+; 14-day park reservations that don't close public amenities; 45-day
+  application with a pre-application meeting; four 10x10 pop-ups without review; tents over 400 sq ft to the Building
+  Official and Roaring Fork Fire Rescue; staking deposit; Council approval for Basalt River Park and street closures.
+
+Nearby links (all reciprocal):
+
+| Page | nearbyCities |
+|---|---|
+| Fort Lupton | platteville, hudson, brighton, dacono |
+| Eaton | greeley, severance, windsor, kersey |
+| Lyons | longmont, estes-park, boulder |
+| Nederland | boulder, lyons, estes-park |
+| Basalt | carbondale, glenwood-springs |
+| Platteville / Hudson / Brighton / Dacono | + fort-lupton |
+| Greeley / Severance / Windsor / Kersey | + eaton |
+| Longmont | + lyons |
+| Boulder / Estes Park | + lyons, nederland |
+| Carbondale / Glenwood Springs | + basalt |
+
+---
+
 ## Next Candidate Clusters
 
 | Cluster | Candidate cities | Notes |
 |---|---|---|
-| Northern Colorado / Estes Park | Windsor, Longmont, Estes Park, Berthoud, Erie | Shipped 2026-10-14 (see Current Cluster above). Johnstown and Severance shipped 2026-11-18; Frederick (Carbon Valley) shipped 2026-11-18. Firestone, Dacono, Timnath, Wellington and Evans shipped 2026-12-02. Mead, Platteville, Kersey and Hudson shipped 2026-12-10. Further candidates to scope: Loveland/Fort Collins/Greeley upgrades, Milliken (Town site still lacks event/permit guidance as of 2026-12-10; retry), LaSalle, Gilcrest, Lochbuie |
+| Northern Colorado / Estes Park | Windsor, Longmont, Estes Park, Berthoud, Erie | Shipped 2026-10-14 (see Current Cluster above). Johnstown and Severance shipped 2026-11-18; Frederick (Carbon Valley) shipped 2026-11-18. Firestone, Dacono, Timnath, Wellington and Evans shipped 2026-12-02. Mead, Platteville, Kersey and Hudson shipped 2026-12-10. Fort Lupton, Eaton, Lyons and Nederland shipped 2026-12-16. Further candidates to scope: Loveland/Fort Collins/Greeley upgrades, Milliken (still no event/permit guidance as of 2026-12-16; retry), LaSalle, Gilcrest (2022 form only; site returned 403 2026-12-16), Lochbuie (no park rules found 2026-12-16), Ault, Keenesburg |
 | Denver infill | Littleton, Centennial, Westminster, Thornton, Parker | Shipped 2026-10-08; Infill II (Englewood, Northglenn, Broomfield, Commerce City, Brighton) shipped 2026-10-28; West Metro / Lone Tree / East Boulder County (Wheat Ridge, Golden, Lone Tree, Louisville, Lafayette) shipped 2026-11-04. Infill III (Castle Pines, Superior, Edgewater, Greenwood Village, Cherry Hills Village) shipped 2026-11-11. Glendale shipped 2026-11-18. Federal Heights shipped 2026-12-10. Further candidates: Sheridan needs verifiable official City event sources (its parks are South Suburban) |
-| Western Slope | Fruita, Palisade, Montrose, Rifle, Glenwood Springs | Shipped 2026-10-21. Carbondale shipped 2026-11-18. Further candidates: Delta (only recreation center rentals verified as of 2026-12-10; needs park/event rules), New Castle (official site still returns a bot check to fetches 2026-12-10; retry), Grand Junction hub upgrade |
+| Western Slope | Fruita, Palisade, Montrose, Rifle, Glenwood Springs | Shipped 2026-10-21. Carbondale shipped 2026-11-18. Basalt shipped 2026-12-16. Further candidates: Delta (only recreation center rentals verified as of 2026-12-10; needs park/event rules), New Castle (official site still returned a bot check to fetches 2026-12-16; retry), Grand Junction hub upgrade |
 
 ---
 
@@ -621,6 +671,9 @@ These are known issues, deliberately left out of Batch 1. Fix them in separate, 
   checklists and FAQs.
 
 **Images and brand**
+
+- Heroes pending from the 2026-12-16 run (no image tool was available): fort-lupton-co, eaton-co, lyons-co, nederland-co,
+  basalt-co, colorado-event-rental-setup-teardown-rules, colorado-event-fire-restrictions-guide (see hero-image-style.md).
 
 - Location and category images are 2 to 3 MB PNGs, some with spaces in their filenames.
 - The Fort Collins and Boulder images contain AI-generated signage text.

@@ -1,6 +1,6 @@
 # ERF Hero Image Style
 
-Last updated: 2026-12-10 (standard unchanged; Weld County Towns and Federal Heights heroes shipped)
+Last updated: 2026-12-16 (standard unchanged; heroes for the 2026-12-16 run are pending)
 
 **Approval status:** Heroes that pass this standard and the QA checklist may publish unattended. Regenerate failures rather than asking for per-image approval. (Unattended publishing authorized 2026-10-05.)
 
@@ -129,6 +129,22 @@ hero renders beside the H1 only when `heroImage` is set; the resources hub cards
 | colorado-event-trash-recycling-guide | public/images/resources/colorado-event-trash-recycling-guide.webp | 1080x720, 115 KB | Three lidded wheeled bins beside a handwashing station, with tents and portable restrooms behind on a Colorado lawn | Shipped 2026-12-02 (QA passed, unattended) |
 | colorado-special-event-permit-guide | public/images/resources/colorado-special-event-permit-guide.webp | 1080x720, 141 KB | Frame tent over a small stage with speakers, two portable restrooms behind temporary fencing and round tables on a park lawn | Shipped 2026-12-10 (QA passed, unattended) |
 | colorado-community-center-rental-guide | public/images/resources/colorado-community-center-rental-guide.webp | 1080x720, 70 KB | Community center hall set with round tables in ivory linens and white folding chairs in soft window light | Shipped 2026-12-10 (QA passed, unattended) |
+
+## Pending Heroes (2026-12-16 run)
+
+No image generation tool was available to the unattended 2026-12-16 run, so these pages shipped without heroes. Generate
+each at 16:9 1280x720, crop to 3:2 1080x720, save as WebP under 300 KB, QA against the checklist, then register city
+heroes in `content/locationImages.ts` and set `heroImage` on the two guides.
+
+| Slug | File | Suggested scene |
+|---|---|---|
+| fort-lupton-co | public/images/locations/fort-lupton-co-event-rentals.webp | Park shelter with tables in ivory linens on a flat plains park lawn, frame tent beside it, open sky |
+| eaton-co | public/images/locations/eaton-co-event-rentals.webp | Small-town square lawn with a fire pit ring, round tables and white chairs, mature trees, no signage |
+| lyons-co | public/images/locations/lyons-co-event-rentals.webp | Riverside park shelter below red sandstone foothills, weighted canopy, picnic tables with teal accents |
+| nederland-co | public/images/locations/nederland-co-event-rentals.webp | Open pavilion by a mountain reservoir at 8,200 feet, pine slopes, weighted frame tent, long tables |
+| basalt-co | public/images/locations/basalt-co-event-rentals.webp | Riverside park lawn with a small stage and 10x10 pop-ups, Roaring Fork valley slopes, golden hour |
+| colorado-event-rental-setup-teardown-rules | public/images/resources/colorado-event-rental-setup-teardown-rules.webp | Rental crew carrying folding tables from a box truck parked on pavement toward a park lawn with a half-built tent |
+| colorado-event-fire-restrictions-guide | public/images/resources/colorado-event-fire-restrictions-guide.webp | Propane grill on a gravel pad well away from a white frame tent, fire extinguisher nearby, dry foothills |
 
 ## Reference Images
 

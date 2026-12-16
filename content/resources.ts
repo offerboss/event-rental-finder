@@ -4403,4 +4403,317 @@ export const resources: ResourceArticle[] = [
       secondaryHref: "/categories/wedding-rentals",
     },
   },
+  {
+    title: "Delivery, Setup and Pickup Rules for Event Rentals at Colorado Parks and Halls",
+    slug: "colorado-event-rental-setup-teardown-rules",
+    excerpt: "How Colorado town rules on vehicles, unloading, setup windows and next-day removal shape when a rental company can deliver tents, tables, restrooms and staging, and what to confirm before you book.",
+    category: "Party Rentals",
+    stateCode: "CO",
+    publishedAt: "2026-12-16",
+    metaTitle: "Event Rental Delivery and Setup Rules in Colorado | Event Rental Finder",
+    metaDescription: "Colorado park and hall rules for rental delivery and setup: no vehicles on grass, loading from parking stalls, setup inside the booking, portable toilet delivery windows and next-day removal, with examples from Lyons, Fort Lupton and Nederland.",
+    h1: "Delivery, Setup and Pickup Rules for Colorado Event Rentals",
+    topicCategorySlug: "party-rentals",
+    intro: [
+      "Booking a shelter or a hall doesn't settle when the rental truck can arrive. Many Colorado towns limit where vehicles can go, how long setup can take and how fast everything has to leave, and those limits decide whether a tent, a restroom trailer or a stack of chairs can actually be delivered on your schedule.",
+      "This guide collects the delivery and teardown rules from Colorado town park and facility documents, explains what each one means for a rental order, and lists what to confirm with the town and your rental company. Rules vary by town and change, and delivery windows and fees vary by provider.",
+    ],
+    sections: [
+      {
+        id: "vehicles",
+        heading: "Where Rental Trucks Can and Can't Go",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The most common rule is simple: no vehicles on the grass. It means rentals are carried from a lot or street to the setup spot, which affects how much a crew can move and how long it takes.",
+          },
+          {
+            type: "table",
+            rows: [
+              { label: "City of Fort Lupton", value: "Motor vehicles aren't allowed on public property, including parks, walkways and grass, without Parks Department approval" },
+              { label: "Town of Nederland", value: "Driving or biking on the grass isn't permitted; access to the Chipeta Park pavilion or other areas has to be arranged with the Town Clerk in advance" },
+              { label: "Town of Lyons", value: "No designated parking for renters; loading and unloading only from a designated parking stall, with no idling; food trucks and trailers stay off grass unless a separate plan is approved" },
+              { label: "Town of Kersey", value: "No vehicles on turf or sidewalks in parks" },
+              { label: "Town of Eaton, Town Square", value: "Motorized vehicles only on roads and in parking areas" },
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "Tell your rental company the carry distance and surface before you book. A long carry over lawn can change the crew size, the equipment a company is willing to bring, or the setup fee. See the [Fort Lupton](/locations/fort-lupton-co), [Nederland](/locations/nederland-co), [Lyons](/locations/lyons-co) and [Kersey](/locations/kersey-co) pages for local detail.",
+          },
+        ],
+      },
+      {
+        id: "setup-window",
+        heading: "Setup and Cleanup Count Inside Your Booking",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Many rentals start the clock at the reserved start time, not when guests arrive, and expect cleanup to finish before the end time:",
+          },
+          {
+            type: "list",
+            items: [
+              "Kersey requires setup to happen inside the reserved time, never before it",
+              "The Eaton Area Park and Recreation District's community center form says rental time includes setup and cleanup, and renters enter at the scheduled start and leave by the scheduled end",
+              "The Town of Bennett's indoor facility policy requires setup and dismantling of tables and chairs within the rented hours, and doors unlock at the rented time",
+              "Platteville and Mead count setup and cleanup inside community room rentals",
+              "Lyons shelters run in blocks of 9 a.m. to 2 p.m., 3 to 8 p.m. or a full day, and must be vacated by 8 p.m.",
+            ],
+          },
+          {
+            type: "callout",
+            text: "When setup counts inside the booking, book enough hours on both ends. A delivery window, a linen setup and your decorating time all have to fit before guests arrive, and pickup or reset has to fit before the end time.",
+          },
+        ],
+      },
+      {
+        id: "windows",
+        heading: "Delivery and Removal Windows for Permitted Events",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Special event permits often add fixed windows for equipment. Lyons is the most detailed example:",
+          },
+          {
+            type: "list",
+            items: [
+              "Portable toilets can be delivered no earlier than noon the business day before the event and must be removed by noon the business day after; for a Saturday event, that means no earlier than noon Friday and out by noon Monday",
+              "All tents come down at the end of the event, and all other event apparatus, including signs, is removed by noon the following day",
+              "Town property is returned to its pre-event condition by noon the next day, with a photo of the trash and recycling cleanup emailed to the Town",
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "Other towns set the window through the permit or closure itself. Fort Lupton street closures must finish no later than 9 p.m., with barricades staffed for the whole closure. Nederland requires the permit holder to clean and restore the area right after the event. Ask the town for your windows in writing, then give them to every rental company on the job so restroom, tent and barricade pickups don't collide.",
+          },
+        ],
+      },
+      {
+        id: "anchoring",
+        heading: "Anchoring Rules That Change the Delivery",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Stake rules change what arrives on the truck. Weights and water barrels are heavier and bulkier than stakes, so they affect carry distance and crew time:",
+          },
+          {
+            type: "list",
+            items: [
+              "Lyons permits require tents to be held down with weights or water barrels only, to protect the irrigation system",
+              "Nederland's park rules say tents must be held in place with weights, with no stakes",
+              "Fort Lupton doesn't allow stakes in the grass without Parks Department approval, and the renter pays for damaged water or electrical lines",
+              "Basalt allows staking only with an extra deposit, which applicants can avoid by using sandbags or water",
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "Ask the tent company how many weights a tent of your size needs and how they'll be moved from the truck. The [Colorado tent planning guide](/resources/colorado-outdoor-event-tent-planning) covers wind and anchoring in more depth.",
+          },
+        ],
+      },
+      {
+        id: "shared-space",
+        heading: "Your Booking Doesn't Close the Park",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "A reservation usually covers one structure or area, not the whole park. Basalt's 2026 code says a reservation doesn't let a group keep the public away from restrooms, trash and recycling bins, fields or playgrounds. Kersey's restrooms, playgrounds and open lawn stay public during a pavilion rental. Lyons permits say Town facilities generally remain available to other visitors and don't grant exclusive use of the site or parking.",
+          },
+          {
+            type: "paragraph",
+            text: "Plan delivery routes and equipment placement so public paths stay open. If the setup needs more room than the shelter, ask the town whether it needs a larger reservation or a special event permit.",
+          },
+        ],
+      },
+      {
+        id: "questions",
+        heading: "Questions to Settle Before Delivery Day",
+        blocks: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "When does my booking start and end, and does setup and cleanup count inside it?",
+              "Where can the rental truck park or unload, and how far is the carry?",
+              "Are vehicles allowed on the grass with approval, and who grants it?",
+              "Are stakes allowed, or do tents need weights or water barrels?",
+              "What are the delivery and removal deadlines for restrooms, tents and signs?",
+              "What has to be cleaned, reset or photographed before I leave?",
+            ],
+          },
+          {
+            type: "callout",
+            text: "Town details here summarize park and facility rules from the City of Fort Lupton, the Towns of Lyons, Nederland, Kersey, Eaton, Bennett, Basalt, Platteville and Mead, and the Eaton Area Park and Recreation District, as linked from the city pages on this site. They change, so confirm current rules with the town before you book.",
+          },
+        ],
+      },
+    ],
+    relatedHeading: "Related Planning Guides",
+    relatedResourceSlugs: [
+      "colorado-event-rental-booking-timeline",
+      "colorado-park-pavilion-reservation-guide",
+      "colorado-event-site-plan-guide",
+    ],
+    relatedCategorySlugs: ["party-rentals", "tent-rentals", "restroom-trailer-rentals"],
+    cta: {
+      heading: "Ready to Schedule Your Rentals?",
+      description: "Browse party, tent and restroom rental options and ask providers about delivery windows, carry distance and weights before you book.",
+      primaryLabel: "Find Party Rentals",
+      primaryHref: "/categories/party-rentals",
+      secondaryLabel: "Find Tent Rentals",
+      secondaryHref: "/categories/tent-rentals",
+    },
+  },
+  {
+    title: "Fire Restrictions and Open Flames at Colorado Events: Grills, Candles, Fire Pits and Tents",
+    slug: "colorado-event-fire-restrictions-guide",
+    excerpt: "How county fire restrictions, town park rules and the fire code's tent rules affect grills, candles, fire pits, torches and food trucks at a Colorado event, and what to ask before you rent.",
+    category: "Permits",
+    stateCode: "CO",
+    publishedAt: "2026-12-16",
+    metaTitle: "Colorado Event Fire Restrictions and Open Flames | Event Rental Finder",
+    metaDescription: "Colorado event fire rules: county Stage 1 and Stage 2 restrictions, town bans on grills and fires in parks, no open flames within 20 feet of a tent, candle rules indoors, and fire district review of torches and open burning.",
+    h1: "Fire Restrictions and Open Flames at Colorado Events",
+    topicCategorySlug: "party-rentals",
+    intro: [
+      "Fire rules reach further into an event rental order than most hosts expect. A rented grill, a table of candles, a fire pit for a fall wedding, tiki torches along a path or a food truck's smoker can each be limited by a county fire restriction, a town park rule or the fire code that applies around tents.",
+      "This guide explains how those layers stack up, with examples from Colorado county and town documents and the 2021 International Fire Code as adopted by the Colorado Division of Fire Prevention and Control. Restrictions change with the weather, and local adoptions vary, so confirm the rules for your site and date.",
+    ],
+    sections: [
+      {
+        id: "layers",
+        heading: "Three Layers of Fire Rules",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "County fire restrictions, enacted by the sheriff or commissioners when fire danger rises, which in Boulder County apply only to unincorporated land",
+              "Town and park rules, which can ban fires or grills year-round no matter what the county does",
+              "Fire code rules for tents and outdoor assembly events, enforced by the local fire district or fire department",
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "Boulder County's June 30, 2026 restriction notice spells out the split: county restrictions apply only to unincorporated areas and don't alter rules set by towns, the state or federal land agencies. An event inside a town follows that town's rules, and the county's stage still signals how cautious local fire officials are likely to be.",
+          },
+        ],
+      },
+      {
+        id: "stages",
+        heading: "What Stage 1 and Stage 2 Mean for Rentals",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Stage definitions vary by county. Boulder County's 2026 notice is a useful example of how each stage treats common event equipment:",
+          },
+          {
+            type: "table",
+            rows: [
+              { label: "Stage 1 (plains area, 2026)", value: "Open fires, grills and lanterns that burn wood, pressed logs, briquettes, pellets or charcoal are prohibited; gas or pressurized-liquid devices with shut-off valves are allowed in a cleared area at least three feet across, and fully enclosed wood or charcoal devices with a spark-arrester screen are allowed in a cleared area at least ten feet across" },
+              { label: "Stage 2 (mountain area, 2026)", value: "Wood, pellet and charcoal fires, grills and lanterns are prohibited, with no exception for enclosed devices, and smoking is limited to enclosed structures or vehicles; devices fueled only by liquid or gas that can be turned on and off are allowed with three feet of clearance" },
+              { label: "Penalties", value: "Civil infractions of $500 for a first offense, $750 for a second and $1,000 after that" },
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "In that example, open charcoal grills, wood-burning fire pits and wood or pellet smokers are what these restrictions prohibit, while propane equipment with a shut-off valve may stay allowed with clearance. Check the current stage for your county and ask the venue or town whether its own rules are stricter.",
+          },
+        ],
+      },
+      {
+        id: "parks",
+        heading: "Town Park Rules on Grills and Fires",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Many town parks restrict fire regardless of the county stage:",
+          },
+          {
+            type: "list",
+            items: [
+              "Lyons doesn't allow external grills in parks; only the Town's permanent grills may be used, with charcoal you supply, and fire bans can override even what a permit allowed",
+              "Nederland's Chipeta Park and Guercio Field rules say no fires",
+              "Castle Rock allows gas grills at park pavilions but not charcoal grills, and Town fire restrictions can prohibit all grills",
+              "Eaton's Town Square has a gas fire pit that the Town turns on for free with a reservation, and its rules ask users to fully extinguish charcoal and pack it out",
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "If the menu depends on a grill, confirm the park's rule before you rent one, and ask the caterer or food truck what it cooks with. The [Lyons](/locations/lyons-co), [Nederland](/locations/nederland-co), [Castle Rock](/locations/castle-rock-co) and [Eaton](/locations/eaton-co) pages have local detail.",
+          },
+        ],
+      },
+      {
+        id: "tents",
+        heading: "Open Flames Near Rented Tents",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The 2021 International Fire Code, as published for Colorado by the Division of Fire Prevention and Control, sets distances that rental companies and fire inspectors work from:",
+          },
+          {
+            type: "list",
+            items: [
+              "Open flames, heat-emitting devices, flammable liquids, gas, charcoal and other cooking devices aren't permitted inside or within 20 feet of a tent while it's open to the public, unless the fire code official approves",
+              "Outdoor cooking that produces sparks or grease-laden vapors can't be done within 20 feet of a tent",
+              "Fireworks can't be used within 100 feet of a tent",
+              "Smoking isn't permitted in tents",
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "Local fire districts add their own review. Fort Lupton's event packet asks about open burning, open flame torches and candles, and tents over 400 square feet, and sends those applications to the Fort Lupton Fire Protection District for follow-up. For tent heaters, see the [tent heater guide](/resources/colorado-event-tent-heater-guide); for generators, the [generator and power guide](/resources/colorado-event-generator-power-guide).",
+          },
+        ],
+      },
+      {
+        id: "indoors",
+        heading: "Candles and Flames in Rented Rooms",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Indoor venues often ban open flames outright. The Eaton Area Park and Recreation District's community center doesn't allow open flames, and the Town of Bennett's indoor facility policy bans open flame candles anywhere on the property while allowing flameless LED candles. Ask your decor or wedding rental company for LED candles and lanterns when the venue rules out real flames.",
+          },
+        ],
+      },
+      {
+        id: "questions",
+        heading: "Questions to Ask Before You Rent",
+        blocks: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Is the site inside a town, or in unincorporated county land?",
+              "What fire restriction stage is in effect, and who announces changes?",
+              "Does the park or venue allow grills, fire pits, candles or torches at all?",
+              "Is the grill or heater propane with a shut-off valve, or charcoal or wood?",
+              "How far will cooking and flames be from any tent?",
+              "Does the fire district need to review the plan?",
+            ],
+          },
+          {
+            type: "callout",
+            text: "Restrictions can change between booking and event day. Ask rental companies and caterers what happens if a fire ban takes a grill, fire pit or smoker off the menu, since refund and swap policies vary by provider. Details here summarize Boulder County's June 30, 2026 fire restriction notice, the Colorado DFPC edition of the 2021 International Fire Code (Sections 3106 and 3107), and park and facility rules from Lyons, Nederland, Castle Rock, Eaton, Fort Lupton, Bennett and the Eaton Area Park and Recreation District.",
+          },
+        ],
+      },
+    ],
+    relatedHeading: "Related Planning Guides",
+    relatedResourceSlugs: [
+      "colorado-event-tent-heater-guide",
+      "colorado-outdoor-event-tent-planning",
+      "colorado-event-food-vendor-guide",
+    ],
+    relatedCategorySlugs: ["party-rentals", "tent-rentals", "wedding-rentals"],
+    cta: {
+      heading: "Planning Around Fire Rules?",
+      description: "Browse party, tent and wedding rental options and ask providers about propane equipment, LED lighting and what happens if a fire ban takes effect.",
+      primaryLabel: "Find Party Rentals",
+      primaryHref: "/categories/party-rentals",
+      secondaryLabel: "Find Wedding Rentals",
+      secondaryHref: "/categories/wedding-rentals",
+    },
+  },
 ];

@@ -567,3 +567,17 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 |---|---|
 | Sitemap (204 URLs) | https://www.eventrentalfinder.com/sitemap.xml |
 | Robots | https://www.eventrentalfinder.com/robots.txt |
+
+
+## Batch — 2026-12-23 (Mountain & Resort Corridor: Roaring Fork, Vail Valley & Summit County)
+
+**New city pages (5, all with 1080x720 WebP heroes):**
+- /locations/aspen-co — Aspen, CO (Pitkin County) | Gate: cosine 0.358, 5-gram Jaccard 0.004 vs denver-co (PASS) | Sources: aspen.gov/837/A-Park, aspen.gov/385/Special-Events-Principles-Policies, aspenfire.com/tent-permit-requirements
+- /locations/vail-co — Vail, CO (Eagle County) | Gate: cosine 0.323, 5-gram Jaccard 0.003 vs berthoud-co (PASS) | Sources: vailgov.com/business/vail-event-permits/special-event-permits-full-page/, vail.gov/government/departments/fire/fire-permits/operational-fire-permits, vail.gov/government/donovan-pavilion/resources/frequently-asked-questions, vail.gov/government/donovan-pavilion/services/, vailrec.com/groups-private-events
+- /locations/avon-co — Avon, CO (Eagle County) | Gate: cosine 0.270, 5-gram Jaccard 0.002 vs windsor-co (PASS) | Sources: avon.org/895, avon.org/2349/Event-Venues, avon.org/488/Rules-Regulations, avon.org/DocumentCenter/View/19616/Application-Permit-for-Outdoor-Sound, eagleriverfire.org (2021 IFC Amendments)
+- /locations/breckenridge-co — Breckenridge, CO (Summit County) | Gate: cosine 0.242, 5-gram Jaccard 0.001 vs berthoud-co (PASS) | Sources: townofbreckenridge.com/departments/administration-town-manager-s-office/permitting/special-events-permitting, breckenridgerecreation.com/home/showdocument?id=2394 (Carter Park Pavilion), rwbfire.org/files/fc548c21a/Tent+and+Canopy+Policy.pdf
+- /locations/frisco-co — Frisco, CO (Summit County) | Gate: cosine 0.306, 5-gram Jaccard 0.002 vs monument-co (PASS) | Sources: townoffrisco.com/things-to-do/reserve-a-park-or-facility/, friscogov.com/departments/recreation/events/special-event-permitting/, summitfire.org
+
+**New resource guides (2, both with 1080x720 WebP heroes):**
+- /resources/colorado-event-noise-curfew-guide — Colorado Event Noise Ordinances, Amplified Sound Permits & Curfews (Sources: C.R.S. § 25-12-103, Avon Ch. 5.24, Aspen, Vail, Basalt, Lyons municipal rules)
+- /resources/colorado-mountain-high-altitude-event-rental-guide — Colorado Mountain & High-Altitude Event Rental Planning Guide (Sources: Red, White & Blue Fire Tent Weight Policy, Aspen Fire, Eagle County / Avon, Frisco, Vail, Breckenridge municipal rules)

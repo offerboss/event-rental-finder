@@ -252,4 +252,24 @@ export const locationImages: Record<string, LocationImage> = {
     src: "/images/locations/basalt-co-event-rentals.webp",
     alt: "White frame tent, pop-up canopies and a small stage on a riverside park lawn in a mountain valley at golden hour in Basalt, CO",
   },
+  "aspen-co": {
+    src: "/images/locations/aspen-co-event-rentals.webp",
+    alt: "White frame tent with string lights, ivory-linen round tables and teal napkins on an aspen-lined park lawn in Aspen, CO",
+  },
+  "vail-co": {
+    src: "/images/locations/vail-co-event-rentals.webp",
+    alt: "White frame tent, wood dance floor and ivory banquet tables beside a timber mountain pavilion in Vail, CO",
+  },
+  "avon-co": {
+    src: "/images/locations/avon-co-event-rentals.webp",
+    alt: "Two weighted white pop-up canopies, round ivory-linen tables and a portable stage beside a mountain lake in Avon, CO",
+  },
+  "breckenridge-co": {
+    src: "/images/locations/breckenridge-co-event-rentals.webp",
+    alt: "Weighted white frame tent over wooden farm tables and white cross-back chairs near a park pavilion in Breckenridge, CO",
+  },
+  "frisco-co": {
+    src: "/images/locations/frisco-co-event-rentals.webp",
+    alt: "Weighted white frame tent with ivory round tables and teal napkins overlooking an alpine reservoir in Frisco, CO",
+  },
 };

@@ -4724,4 +4724,269 @@ export const resources: ResourceArticle[] = [
       secondaryHref: "/categories/wedding-rentals",
     },
   },
+  {
+    "title": "Colorado Event Noise Ordinances, Amplified Sound Permits & Curfews",
+    "slug": "colorado-event-noise-curfew-guide",
+    "excerpt": "How Colorado's state noise statute (C.R.S. § 25-12-103) and local municipal sound permits affect DJs, bands, PA rentals and reception end times.",
+    "category": "Permits & Planning",
+    "stateCode": "CO",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "metaTitle": "Colorado Event Noise Ordinances & Sound Permits | Event Rental Finder",
+    "metaDescription": "Plan outdoor event music in Colorado: state decibel baselines under C.R.S. § 25-12-103, municipal amplified sound permits, park curfews and speaker placement.",
+    "h1": "Colorado Event Noise Ordinances, Amplified Sound Permits & Curfews",
+    "topicCategorySlug": "av-lighting-rentals",
+    "heroImage": {
+      "src": "/images/resources/colorado-event-noise-curfew-guide.webp",
+      "alt": "Black-skirted portable stage with two PA speakers on tripod stands beside white folding chairs and ivory cocktail tables at golden hour in Colorado"
+    },
+    "intro": [
+      "Outdoor music is one of the fastest ways a Colorado wedding, block party or community festival runs into permit surprises. Even when your venue or park reservation is approved, amplified sound is often regulated under a separate municipal code section—with strict speaker limits, advance permit diagrams and evening curfews.",
+      "This guide explains Colorado's baseline state noise statute (C.R.S. § 25-12-103), shows how individual Colorado towns tighten those rules for parks and public venues, and outlines practical steps to keep your DJ, live band or PA rental compliant."
+    ],
+    "sections": [
+      {
+        "id": "state-baseline",
+        "heading": "Colorado's Baseline Noise Statute (C.R.S. § 25-12-103)",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Colorado Revised Statutes § 25-12-103 sets statewide prima facie noise limits measured 25 feet or more from a property line. Local cities, counties and venues frequently enforce stricter rules, but these statutory thresholds explain why 7:00 p.m. and residential setbacks matter across the state:"
+          },
+          {
+            "type": "table",
+            "rows": [
+              {
+                "label": "Residential zone",
+                "value": "55 dB(A) from 7:00 a.m. to 7:00 p.m.; 50 dB(A) from 7:00 p.m. to 7:00 a.m."
+              },
+              {
+                "label": "Commercial zone",
+                "value": "60 dB(A) from 7:00 a.m. to 7:00 p.m.; 55 dB(A) from 7:00 p.m. to 7:00 a.m."
+              },
+              {
+                "label": "Light industrial zone",
+                "value": "70 dB(A) from 7:00 a.m. to 7:00 p.m.; 65 dB(A) from 7:00 p.m. to 7:00 a.m."
+              },
+              {
+                "label": "Industrial zone",
+                "value": "80 dB(A) from 7:00 a.m. to 7:00 p.m.; 75 dB(A) from 7:00 p.m. to 7:00 a.m."
+              },
+              {
+                "label": "Daytime brief-peak allowance",
+                "value": "Up to +10 dB(A) for no more than 15 minutes in any one-hour period between 7:00 a.m. and 7:00 p.m."
+              },
+              {
+                "label": "Periodic, impulsive or shrill noise",
+                "value": "Threshold drops by 5 dB(A) below the standard zone limits (relevant for sharp percussion or feedback)."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "text": "State thresholds are a baseline, not a guarantee. Many Colorado towns prohibit amplified sound entirely in neighborhood parks or require a standalone Amplified Sound Permit even during daytime hours."
+          }
+        ]
+      },
+      {
+        "id": "municipal-examples",
+        "heading": "How Colorado Towns Regulate Outdoor Amplified Sound",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Because every municipality writes its own park and event code, the exact same PA setup can be routine in one town and prohibited in the next. Real examples from verified Colorado municipal rules show the range:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "[Avon](/locations/avon-co) (Municipal Code Chapter 5.24): requires an Amplified Sound Permit with a speaker-direction map for any outdoor amplified sound beyond a small low-wattage personal speaker. Town Manager administrative hours at Nottingham Park and the Avon Pavilion run 9:00 a.m.–8:00 p.m. Sunday–Wednesday and 9:00 a.m.–10:00 p.m. Thursday–Saturday; later hours require Town Council approval.",
+              "[Aspen](/locations/aspen-co): standard Park Use Permits only allow a low-wattage battery-operated speaker. Anything louder triggers a Special Event Application—and City Special Events on public property must remain open to the public.",
+              "[Vail](/locations/vail-co): outdoor amplified sound requires an Amplified Sound Permit (either standalone/annual or bundled inside a 45-day Special Event Permit) reviewed by the Special Events Manager and Vail Police Records.",
+              "[Basalt](/locations/basalt-co): under the Town's 2026 Municipal Code update, adding amplified sound to a park shelter or stage booking converts a 14-day reservation into a 45-day Special Event Activity permit.",
+              "[Lyons](/locations/lyons-co): park shelter reservations prohibit amplified sound outright, keeping shelter gatherings acoustic or low-volume."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "speaker-planning",
+        "heading": "Practical Audio Rental Steps to Stay Inside Curfews",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Good audio planning lets guests hear toasts and music clearly without pushing sound past property lines or triggering an early shutdown:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Aim speakers inward toward the dance floor or tent center rather than across open water, valleys or residential fences—mountain basins and lakes carry bass far farther than flat urban lots.",
+              "Use distributed smaller speakers at moderate volume for cocktail hours and speeches instead of blasting two large mains from one end of a lawn.",
+              "Ask your AV or DJ rental company for a simple speaker-location and projection sketch early—towns like Avon require that diagram on the sound permit application.",
+              "Build a hard music-off time 15 minutes before the municipal curfew so teardown and final announcements finish cleanly without risking a fine or deposit deduction.",
+              "Consider silent-disco headphones for late-night after-parties when a mountain town's outdoor sound cutoff is 8:00 p.m. or 10:00 p.m."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "power-and-generator-noise",
+        "heading": "Don't Overlook Generator & Teardown Noise",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Music isn't the only sound neighbors hear. Standard open-frame construction generators can exceed residential evening dB(A) limits on their own, and clattering folding-chair stacks at 11:00 p.m. draw complaints just as quickly as a subwoofer. Request whisper-quiet inverter or towable event generators when power isn't on site (see the [Colorado event generator and power guide](/resources/colorado-event-generator-power-guide)) and schedule heavy load-out within the venue's permitted hours."
+          }
+        ]
+      }
+    ],
+    "relatedHeading": "Related Planning Guides & Categories",
+    "relatedResourceSlugs": [
+      "colorado-stage-av-lighting-rental-guide",
+      "colorado-special-event-permit-guide",
+      "colorado-event-generator-power-guide",
+      "colorado-event-rental-setup-teardown-rules"
+    ],
+    "relatedCategorySlugs": [
+      "av-lighting-rentals",
+      "stage-rentals",
+      "dance-floor-rentals"
+    ],
+    "cta": {
+      "heading": "Compare Colorado AV, Lighting & Stage Rental Options",
+      "description": "Browse rental categories and local Colorado city pages to match your audio, lighting and staging setup with municipal rules.",
+      "primaryLabel": "Browse AV & Lighting Rentals",
+      "primaryHref": "/categories/av-lighting-rentals",
+      "secondaryLabel": "Explore Colorado Locations",
+      "secondaryHref": "/locations"
+    }
+  },
+  {
+    "title": "Colorado Mountain & High-Altitude Event Rental Planning Guide",
+    "slug": "colorado-mountain-high-altitude-event-rental-guide",
+    "excerpt": "How mountain wind gusts, weight-only anchoring policies, fire restrictions, narrow road access and rapid evening temperature drops affect Colorado event rentals.",
+    "category": "Outdoor & Mountain Planning",
+    "stateCode": "CO",
+    "publishedAt": "2026-12-23",
+    "updatedAt": "2026-12-23",
+    "metaTitle": "Colorado Mountain & High-Altitude Event Rental Guide | Event Rental Finder",
+    "metaDescription": "Plan high-altitude Colorado event rentals: wind-rated tent weights, no-stake park rules, safe tent heating, fire bans, mountain truck access and delivery timing.",
+    "h1": "Colorado Mountain & High-Altitude Event Rental Planning Guide",
+    "topicCategorySlug": "tent-rentals",
+    "heroImage": {
+      "src": "/images/resources/colorado-mountain-high-altitude-event-rental-guide.webp",
+      "alt": "Heavy-duty white frame tent with clear wind sidewalls, black leg weights, ivory tables and gold chairs in a Colorado alpine meadow"
+    },
+    "intro": [
+      "Hosting an outdoor wedding, retreat or community festival in a Colorado mountain town is a different logistical job than hosting on the Front Range. Afternoon wind gusts build fast across valleys and reservoirs, municipal parks strictly protect turf and irrigation lines from ground stakes, temperatures can plunge 30 degrees after sunset, and narrow mountain roads limit delivery truck sizes.",
+      "This guide pulls together verified rules from Colorado mountain towns and fire districts—including Summit County, Eagle County and the Roaring Fork Valley—so you can spec wind-safe tents, code-compliant heating and realistic delivery plans before contracts are signed."
+    ],
+    "sections": [
+      {
+        "id": "wind-and-anchoring",
+        "heading": "Wind Gusts & Weight-Only Tent Anchoring Rules",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Calm morning load-ins are deceptive in Colorado's high country. Afternoon convective storms regularly send sudden gusts through mountain valleys, and most mountain town parks prohibit driving stakes into turf anyway:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Suspended 40-lb weights in Summit County: Red, White & Blue Fire Protection District in [Breckenridge](/locations/breckenridge-co) mandates permanently sealed 40-pound weights suspended from each top corner and secured to each leg for canopies up to 20' x 20' (or manufacturer-designed sandbags/weight plates). Cinder blocks, bricks, rocks, gym weights and loose water jugs are explicitly banned.",
+              "No stakes on Town turf: [Aspen](/locations/aspen-co), [Frisco](/locations/frisco-co), [Lyons](/locations/lyons-co) and [Basalt](/locations/basalt-co) all restrict or ban ground stakes under standard park permits, requiring commercial weights or water barrels instead.",
+              "Weight immediately—and drop immediately: fire districts note canopies are most likely to lift during setup and teardown. Never leave an unweighted frame standing while crews load trucks.",
+              "Plan clear or solid sidewalls: removable windward sidewalls block chilly cross-breezes without sacrificing mountain views, and keep rain off banquet linens during passing showers."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "heating-and-fire-bans",
+        "heading": "High-Altitude Evening Cooling, Tent Heating & Fire Bans",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Even in July and August, mountain receptions above 7,500 feet cool quickly at dusk. At the same time, wildfire risk makes mountain fire districts strict about open flames, heaters and grills:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "No mushroom heaters inside tents: Aspen Fire Protection District prohibits open-flame patio/mushroom heaters inside tents and requires tested carbon monoxide detectors whenever fuel-burning appliances are used.",
+              "Use indirect-fired tent heaters for enclosed spaces: external indirect-fired heaters sit safely outside the tent perimeter and duct warm air inside, keeping combustion and propane tanks away from guests and fabric.",
+              "Watch county fire-restriction stages: [Avon](/locations/avon-co) prohibits personal park grills year-round and shuts down park charcoal grills during Eagle County Stage 2 Fire Restrictions, while [Aspen](/locations/aspen-co) bars park grills altogether. Check our [Colorado fire restrictions guide](/resources/colorado-event-fire-restrictions-guide) and [Colorado tent heater guide](/resources/colorado-event-tent-heater-guide) before finalizing catering or heating."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "access-and-delivery",
+        "heading": "Mountain Roads, Village Docks & Parking-Lot Load-Ins",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Delivery logistics add real time and crew labor in resort towns and alpine venues. Share site photos and access rules with rental suppliers before they quote:"
+          },
+          {
+            "type": "table",
+            "rows": [
+              {
+                "label": "I-70 & mountain-pass timing",
+                "value": "Weekend ski and summer tourism traffic can double transit times; confirm if your supplier delivers the day before or uses local staging."
+              },
+              {
+                "label": "Pedestrian village cores",
+                "value": "Venues in [Vail](/locations/vail-co) Village, Lionshead or downtown resort plazas rely on timed loading-dock passes and hand-cart transfers rather than curbside box trucks."
+              },
+              {
+                "label": "Turf-protection zones",
+                "value": "Towns like [Frisco](/locations/frisco-co) and [Avon](/locations/avon-co) bar motorized vehicles from park grass; factor rolling cart distance from the nearest lot into setup hours."
+              },
+              {
+                "label": "Steep private driveways",
+                "value": "26-foot box trucks often cannot turn around on steep mountain estates; ask whether smaller shuttle vans or lift-gate sprinters are required."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "permits-and-sustainability",
+        "heading": "Longer Permit Windows & Local Sustainability Rules",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Resort municipalities balance heavy tourist calendars with resident impacts, which means earlier permit deadlines and local waste rules than many suburban Front Range cities:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Lead times run 45 to 150 days: [Vail](/locations/vail-co) and [Frisco](/locations/frisco-co) require Special Event Permits at least 45 days ahead, while [Breckenridge](/locations/breckenridge-co) sets a 90-day SEPA deadline and a 150-day Pre-Application for Tier 2 and Tier 3 events.",
+              "Multi-agency overlap: mountain towns bordered by reservoirs, state highways or national forests (like Frisco with Dillon Reservoir, USFS, Summit County and CDOT Hwy 9) can require extra sign-offs.",
+              "Plastic & glass bans: Carter Park Pavilion in Breckenridge bans single-use plastic water bottles and plastic food service ware, while Frisco parks prohibit glass containers. Confirm vessel rules before ordering barware and tabletop rentals."
+            ]
+          }
+        ]
+      }
+    ],
+    "relatedHeading": "Related Mountain & Outdoor Planning Guides",
+    "relatedResourceSlugs": [
+      "colorado-outdoor-event-tent-planning",
+      "colorado-event-tent-heater-guide",
+      "colorado-event-fire-restrictions-guide",
+      "colorado-event-noise-curfew-guide"
+    ],
+    "relatedCategorySlugs": [
+      "tent-rentals",
+      "wedding-rentals",
+      "restroom-trailer-rentals"
+    ],
+    "cta": {
+      "heading": "Plan Your Colorado Mountain Event Rentals",
+      "description": "Compare tents, tables, chairs, lighting and restroom trailers across Colorado's mountain towns and resort corridors.",
+      "primaryLabel": "Browse Tent Rentals",
+      "primaryHref": "/categories/tent-rentals",
+      "secondaryLabel": "Explore Colorado Locations",
+      "secondaryHref": "/locations"
+    }
+  },
 ];

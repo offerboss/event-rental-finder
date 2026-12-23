@@ -410,3 +410,11 @@ Secondary angles in use for resources (don't build a second page around these wi
 ## Reserved (planned, not live)
 
 None right now.
+
+| /locations/aspen-co | event rentals aspen co | 2026-12-23 |
+| /locations/vail-co | event rentals vail co | 2026-12-23 |
+| /locations/avon-co | event rentals avon co | 2026-12-23 |
+| /locations/breckenridge-co | event rentals breckenridge co | 2026-12-23 |
+| /locations/frisco-co | event rentals frisco co | 2026-12-23 |
+| /resources/colorado-event-noise-curfew-guide | colorado event noise ordinances amplified sound permits | 2026-12-23 |
+| /resources/colorado-mountain-high-altitude-event-rental-guide | colorado mountain high altitude event rentals | 2026-12-23 |

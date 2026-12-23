@@ -612,6 +612,27 @@ Nearby links (all reciprocal):
 
 ---
 
+### Week of 2026-12-21 Progress
+
+| Item | Target | Shipped | Pages |
+|---|---|---|---|
+| New city pages (rich) | 5 | 5 | Aspen, Vail, Avon, Breckenridge, Frisco (heroes shipped) |
+| New planning resources | 2 | 2 | Colorado event noise & curfew guide; Colorado mountain & high-altitude rental guide (heroes shipped) |
+
+---
+
+## Current Cluster: Colorado Mountain & Resort Corridor (Roaring Fork, Vail Valley & Summit County)
+
+Extends from Basalt, Carbondale and Glenwood Springs along the Roaring Fork Valley and I-70 ski-town corridor. Shipped 2026-12-23 with all seven 1080x720 WebP heroes.
+
+- **Aspen:** 4-hour / 100-guest Park Use Permits (7 days ahead, max four 10x10 weighted pop-ups, no stakes/grills/inflatables); public-only Special Events; Aspen Fire 7-day tent permits >400 sq ft with post-furnishing inspection, CO detectors and no interior mushroom heaters.
+- **Vail:** 45-day Special Event Permits with Vail Village/Lionshead base maps; Donovan Pavilion (200 guests, >60 catered, TIPS bartender, strict decor bans); Vail Fire contractor registration for >400 sq ft tents, 1,000+ outdoor assemblies and mobile food vehicles; Amplified Sound Permits.
+- **Avon:** Nottingham Park & Avon Pavilion (25'x45' stage, lakeside Terrace); 50-guest threshold; no personal grills / Stage 2 charcoal ban; Chapter 5.24 Amplified Sound Permits (9am-8pm Sun-Wed, 9am-10pm Thu-Sat); Eagle River Fire 2021 IFC.
+- **Breckenridge:** 90-day SEPA (150-day pre-app for Tier 2/3) covering public and outdoor private-property events; Carter Park Pavilion (70 indoor/55 patio, no single-use plastics); Red, White & Blue Fire 40-lb suspended tent weight policy.
+- **Frisco:** Historic Park & Frisco Bay Marina rentals (5-10 business days, holiday blackouts); no stakes, glass or vehicles on turf; 45-day Special Event Permit for 50+ public attendees; DRReC, USFS, Summit County, CDOT Hwy 9 & Summit Fire coordination.
+
+---
+
 ## Next Candidate Clusters
 
 | Cluster | Candidate cities | Notes |

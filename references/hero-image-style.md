@@ -151,3 +151,11 @@ close to the tent with no extinguisher) and registered in a follow-up commit the
 `references/hero-image-references/` holds copies of two approved heroes (Monument and Woodland Park) to use as style
 references for new generations.
 
+
+| aspen-co | public/images/locations/aspen-co-event-rentals.webp | 1080x720, 178 KB | White frame tent with string lights, ivory-linen round tables and teal napkins on an aspen-lined park lawn in Aspen, CO | 2026-12-23 |
+| vail-co | public/images/locations/vail-co-event-rentals.webp | 1080x720, 140 KB | White frame tent, wood dance floor and ivory banquet tables beside a timber mountain pavilion in Vail, CO | 2026-12-23 |
+| avon-co | public/images/locations/avon-co-event-rentals.webp | 1080x720, 141 KB | Two weighted white pop-up canopies, round ivory-linen tables and a portable stage beside a mountain lake in Avon, CO | 2026-12-23 |
+| breckenridge-co | public/images/locations/breckenridge-co-event-rentals.webp | 1080x720, 139 KB | Weighted white frame tent over wooden farm tables and white cross-back chairs near a park pavilion in Breckenridge, CO | 2026-12-23 |
+| frisco-co | public/images/locations/frisco-co-event-rentals.webp | 1080x720, 133 KB | Weighted white frame tent with ivory round tables and teal napkins overlooking an alpine reservoir in Frisco, CO | 2026-12-23 |
+| colorado-event-noise-curfew-guide | public/images/resources/colorado-event-noise-curfew-guide.webp | 1080x720, 134 KB | Black-skirted portable stage with two PA speakers on tripod stands beside white folding chairs and ivory cocktail tables at golden hour in Colorado | 2026-12-23 |
+| colorado-mountain-high-altitude-event-rental-guide | public/images/resources/colorado-mountain-high-altitude-event-rental-guide.webp | 1080x720, 162 KB | Heavy-duty white frame tent with clear wind sidewalls, black leg weights, ivory tables and gold chairs in a Colorado alpine meadow | 2026-12-23 |

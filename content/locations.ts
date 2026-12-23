@@ -4033,7 +4033,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "glenwood-springs-co",
     county: "Garfield County",
-    nearbyCities: ["rifle-co", "carbondale-co", "basalt-co"],
+    nearbyCities: ["rifle-co", "carbondale-co", "basalt-co", "vail-co", "avon-co"],
     metaDescription:
       "Plan event rentals in Glenwood Springs, CO: tents, tables and chairs, party rentals, sound and restrooms, plus the Parks and Recreation Facility Use Permit, tent weight rules, fire permits, liquor and security requirements and neighbor notices.",
     heroSupportingCopy:
@@ -6275,7 +6275,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "carbondale-co",
     county: "Garfield County",
-    nearbyCities: ["glenwood-springs-co", "rifle-co", "basalt-co"],
+    nearbyCities: ["glenwood-springs-co", "rifle-co", "basalt-co", "aspen-co"],
     metaDescription: "Plan event rentals in Carbondale, CO: park weddings at Sopris, Triangle, Gianinetti and Miners parks, written approval for tents, bounce houses only at Sopris Park, 30-day permits for music, and Carbondale fire tent permits.",
     heroSupportingCopy: "Compare event rental options for Carbondale, from tents, tables and chairs to sound, staging and bounce houses for park weddings, shelter parties, ranch receptions and community events.",
     heroTagline: "Carbondale markets its parks for weddings, but the rules are tight: tents need written approval, everything is hand-carried across the grass, commercially rented bounce houses go only in Sopris Park, and there's no weekend trash pickup.",
@@ -8093,7 +8093,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "basalt-co",
     county: "Eagle and Pitkin Counties",
-    nearbyCities: ["carbondale-co", "glenwood-springs-co"],
+    nearbyCities: ["carbondale-co", "glenwood-springs-co", "aspen-co"],
     metaDescription: "Plan event rentals in Basalt, CO: park shelter and stage reservations 14 days ahead, a Special Event Activity permit for 50+ guests, amplified sound, staking or tents over 400 sq ft, four 10x10 pop-ups without review, and a 45-day filing.",
     heroSupportingCopy: "Compare event rental options for Basalt, from pop-up canopies, tables and chairs to tents, staging and restrooms for shelter parties, riverside weddings, concerts and community events.",
     heroTagline: "Basalt rewrote its park rules in 2026: a park shelter or stage can be reserved 14 days ahead, but 50 guests, amplified sound, staked tents or anything over four 10x10 pop-ups turns the booking into a Special Event Activity permit.",
@@ -8200,5 +8200,494 @@ export const locations: Location[] = [
         },
       ],
     },
+  },
+  {
+    "city": "Aspen",
+    "state": "Colorado",
+    "stateCode": "CO",
+    "slug": "aspen-co",
+    "county": "Pitkin County",
+    "nearbyCities": [
+      "basalt-co",
+      "carbondale-co",
+      "glenwood-springs-co",
+      "vail-co"
+    ],
+    "metaDescription": "Plan event rentals in Aspen, CO: City Park Use Permits (4 hours, 100 guests, max four 10x10 weighted pop-ups), Special Event rules, and Aspen Fire tent permits over 400 sq ft.",
+    "heroSupportingCopy": "Compare event rental options for Aspen, from weighted canopies, banquet tables and folding chairs to commercial frame tents, lighting, staging and restroom trailers for park gatherings, mountain weddings and public festivals.",
+    "heroTagline": "City of Aspen Park Use Permits cap park rentals at four hours, 100 guests and four 10x10 weighted pop-ups—anything staked, amplified beyond a low-wattage battery speaker, or larger than 400 square feet shifts into Special Event and Aspen Fire review.",
+    "categoriesIntro": "Explore the rental categories Aspen hosts rely on for park picnics, private-estate receptions, cultural gatherings and public festivals.",
+    "localIntro": [
+      "Aspen sits at the upper end of the Roaring Fork Valley in Pitkin County, and event rental companies based elsewhere in the valley or along the I-70 corridor often serve Aspen addresses alongside local suppliers. Event Rental Finder helps you compare rental categories and plan the details of your setup; delivery minimums, mountain travel fees, availability and service areas vary by company, so confirm terms directly before booking.",
+      "For gatherings in City of Aspen parks—including Ajax Park, Herron Park, Koch Park, Mollie Gibson Park, Paepcke Park, Tot Lot Park, Triangle Park, Yellow Brick Park and Rio Grande Field—a Park Use Permit is required for group gatherings and for-hire catered occasions such as picnics or graduation parties. Park rental inquiries are due at least seven days ahead (for 2027 dates, the City's inquiry portal opens January 1, 2027). The City limits park rentals to a maximum of four hours and 100 people, and notes that a Park Use Permit prevents double-booking by the City without granting exclusive private use of a public park.",
+      "Equipment rules on a standard Park Use Permit are explicit: hosts may set up at most four 10-by-10 pop-up tents (or two 10-by-20s), anchored strictly with weights or water barrels—no staking is permitted. Tables, chairs and lawn games are allowed, while bounce houses, dunk tanks, mechanical bulls and grills (due to fire danger) are prohibited in City parks. Exceeding 400 square feet of tenting, staking any structure, using amplified sound beyond a low-wattage battery speaker, selling food, alcohol, merchandise or tickets, setting up stages, barricades or fences, or booking more than six months ahead requires a Special Event Application—and the City states that all Special Events on public property must remain open to the public, with no private or exclusive special events permitted."
+    ],
+    "useCases": {
+      "heading": "Where Aspen Hosts Put Rentals to Work",
+      "intro": "Matching equipment to City park limits, private-estate layouts and Pitkin County mountain terrain avoids last-minute redesigns.",
+      "items": [
+        {
+          "title": "City Park Picnics & Catered Gatherings",
+          "description": "For groups up to 100 guests on a four-hour City Park Use Permit at Paepcke, Herron, Koch or Rio Grande Field, keep shade within four weighted 10x10 pop-ups (or two 10x20s) paired with banquet tables, folding chairs and lawn games. Because grills and inflatables are barred in City parks, plan cold-hold or pre-cooked catering setups and check the [Colorado setup and teardown guide](/resources/colorado-event-rental-setup-teardown-rules) for park load-in timing.",
+          "categorySlug": "table-chair-rentals"
+        },
+        {
+          "title": "Private Estate & Mountain Ranch Receptions",
+          "description": "Private weddings and multi-hour celebrations that need a commercial frame tent, dance floor, full bar service or amplified music usually take place on private property or booked venues rather than public City parks. Any tent, canopy or membrane structure over 400 square feet—inside City limits or unincorporated Pitkin County—requires an Aspen Fire Protection District tent permit submitted at least seven days before installation.",
+          "categorySlug": "tent-rentals"
+        },
+        {
+          "title": "Public Festivals, Concerts & Cultural Markets",
+          "description": "Public events on City streets, trails or parks run through Aspen's Special Events office under Municipal Code Section 14.20.010 and Section 26.450 temporary land use rules. Stages, fencing, barricades, vendor booths and full PA systems require multi-department review covering fire, police, parks and transportation; see the [Colorado noise and curfew guide](/resources/colorado-event-noise-curfew-guide) when planning outdoor sound.",
+          "categorySlug": "stage-rentals"
+        },
+        {
+          "title": "High-Altitude Evening Lighting & Tent Climate",
+          "description": "Summer evenings in the upper Roaring Fork Valley cool quickly once the sun drops behind the ridges. Pair warm bistro lighting with code-compliant tent heating—Aspen Fire prohibits open-flame mushroom heaters inside tents and requires working carbon monoxide detectors whenever fuel-burning appliances are used. Review the [mountain high-altitude rental guide](/resources/colorado-mountain-high-altitude-event-rental-guide) before finalizing power and heating specs.",
+          "categorySlug": "av-lighting-rentals"
+        }
+      ]
+    },
+    "considerations": {
+      "heading": "Aspen Park, Special Event & Fire Permit Rules",
+      "intro": "Verify current requirements with the City of Aspen Parks & Recreation, Aspen Special Events and the Aspen Fire Protection District before signing rental contracts.",
+      "items": [
+        "Park Use Permit caps & published City fees: standard City park rentals are capped at 4 hours and 100 guests, with inquiries due at least 7 days ahead. Published City application fees are $23 for a one-time park rental ($94 recurring, $188 for a Special Event Permit) plus a $34 hourly base park/field rate and daily commercial add-on fees ($10 under 5 participants, $35 for 5+). Rental company equipment pricing is separate and varies by provider.",
+        "Weighted pop-ups only in parks—no stakes, grills or inflatables: up to four 10x10 pop-ups (or two 10x20s) anchored by weights or water barrels are allowed under a Park Use Permit. Bounce houses, dunk tanks, mechanical bulls and park grills are prohibited.",
+        "Public-access rule for City Special Events: tents over 400 sq ft, staking, stages, barricades, amplified sound beyond a low-wattage battery speaker, vending or ticket sales trigger a Special Event Application—and the City requires Special Events on public property to be open to the public.",
+        "Aspen Fire Protection District tent permits (7-day lead time): required for any temporary tent, canopy or membrane structure over 400 sq ft (exempt: open-sided fabric canopies under 700 sq ft total with at least 12 feet of clearance to buildings and other tents). City-limit submittals go through Aspen's permit portal; unincorporated county events go through Pitkin County Special Events.",
+        "Mandatory pre-event fire inspection & interior safety gear: tent installation cannot start until the permit is issued, and Aspen Fire inspects after all furnishings and decorations are installed. Submittals require a site map, tent seating/flooring/exit/heating/electrical diagram and IFC flame-resistance certificates for both the tent and interior drapery or bunting.",
+        "Extinguishers, exits & heating rules inside tents: Aspen Fire requires current annual-inspection fire extinguishers hung on proper hangers (never zip-tied) within 75 feet of travel distance (plus a Type K extinguisher within 30 feet of cooking equipment), clear exit paths within 75 feet, No Smoking signs, carbon monoxide detectors for any fuel-burning appliance, and no open flames or mushroom heaters inside tents."
+      ],
+      "disclaimer": "Municipal park schedules, blackout dates and fire-code checklists are updated periodically; confirm exact permit timelines and inspection windows directly with the City of Aspen, Pitkin County and Aspen Fire Protection District.",
+      "closing": "Pair these local rules with the [Colorado tent heater guide](/resources/colorado-event-tent-heater-guide), the [Colorado fire restrictions guide](/resources/colorado-event-fire-restrictions-guide) and the [Colorado special event permit guide](/resources/colorado-special-event-permit-guide)."
+    },
+    "checklist": {
+      "heading": "Aspen Event Rental Planning Checklist",
+      "intro": "Walk through these six items with your venue and rental providers before locking in equipment.",
+      "items": [
+        "Confirm if your site sits inside City of Aspen limits or unincorporated Pitkin County—both park rules and tent-permit portals split at the municipal boundary.",
+        "For City parks, verify your guest count (100 max), duration (4 hours max) and blackout dates before reserving tables, chairs or weighted canopies.",
+        "Request IFC flame-resistance certificates from both your tent supplier and any decor or drapery vendor at least two weeks before install so the 7-day Aspen Fire submittal isn't delayed.",
+        "Check road width, driveway grade and street-parking restrictions along your delivery route; steep mountain driveways often require smaller box trucks or shuttle carts.",
+        "Schedule your Aspen Fire inspection window after tables, linens, lighting and decor are fully installed—not when the empty tent frame goes up.",
+        "Verify with your heater supplier that any tent heating uses external indirect-fired ducts (never interior mushroom heaters) and bring tested carbon monoxide detectors on site."
+      ]
+    },
+    "faqs": {
+      "heading": "Aspen Event Rental FAQs",
+      "items": [
+        {
+          "question": "Can I host a private tented wedding in a City of Aspen park?",
+          "answer": "Not with a large staked tent or exclusive closure. City Park Use Permits cap gatherings at 100 people, four hours and four weighted 10x10 pop-ups without granting exclusive use of the park, and City Special Events (required for tents over 400 sq ft, stages or amplified sound) must remain open to the public."
+        },
+        {
+          "question": "When does Aspen Fire require a tent permit and inspection?",
+          "answer": "Aspen Fire Protection District requires a permit—submitted at least seven days before installation—for any temporary tent, canopy or membrane structure larger than 400 square feet (open-sided canopies under 700 sq ft with 12 feet of clearance are exempt). Installation cannot begin until the permit is issued, and a fire inspection is required once furnishings and decor are in place."
+        },
+        {
+          "question": "Are bounce houses or outdoor grills allowed in Aspen City parks?",
+          "answer": "No. The City of Aspen Park & Field Reservation rules prohibit bounce houses, dunk tanks and mechanical bulls in City parks, and also prohibit grills due to fire danger."
+        },
+        {
+          "question": "Can I use patio mushroom heaters inside a rented tent in Aspen?",
+          "answer": "No. Aspen Fire's tent permit requirements explicitly state that open-flame heating devices such as mushroom heaters are not allowed inside tents, and any fuel-burning appliance used with a tent requires tested carbon monoxide detectors."
+        },
+        {
+          "question": "How does amplified music work for a park gathering in Aspen?",
+          "answer": "A standard Park Use Permit only covers low-wattage battery-operated speakers. Any larger amplified sound system triggers a Special Event Application through the City of Aspen."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Vail",
+    "state": "Colorado",
+    "stateCode": "CO",
+    "slug": "vail-co",
+    "county": "Eagle County",
+    "nearbyCities": [
+      "avon-co",
+      "frisco-co",
+      "breckenridge-co",
+      "glenwood-springs-co"
+    ],
+    "metaDescription": "Plan event rentals in Vail, CO: 45-day Special Event Permits, Donovan Pavilion 200-guest rules, Vail Fire permits for tents over 400 sq ft, and amplified sound permits.",
+    "heroSupportingCopy": "Compare event rental options for Vail, from commercial tents, banquet tables and dance floors to staging, AV, lighting and restroom trailers for mountain weddings, corporate retreats and village festivals.",
+    "heroTagline": "Vail divides event paperwork across three desks: Town of Vail Special Event Permits (45 days ahead), Vail Fire operational permits for tents over 400 sq ft or 1,000+ outdoor assemblies, and venue-specific rules at Donovan Pavilion and Vail Recreation District sites.",
+    "categoriesIntro": "Explore the rental categories Vail planners use for pavilion receptions, corporate summits, athletic tournaments and village activations.",
+    "localIntro": [
+      "Vail runs along I-70 in Eagle County, with pedestrian villages in Vail Village and Lionshead flanked by municipal parks and open space. Event rental companies across the Vail Valley, Summit County and the Front Range frequently deliver into Vail, though mountain-pass travel, village loading docks and seasonal congestion affect scheduling. Event Rental Finder helps you compare rental categories; pricing, delivery windows and service areas are set by each rental company.",
+      "Any organized activity in Vail that uses or impacts public property, parks, sidewalks or streets—or temporarily uses private or public property in a way that varies from its current land use—requires a Town of Vail Special Event Permit. The Town asks organizers to check for date conflicts and secure their venue first, then file on the Special Event application portal at least 45 days ahead. Applications commonly require to-scale site maps (the Town supplies base maps for Vail Village and Lionshead), security plans, transportation and parking plans, and entertainment schedules. Outdoor amplified music also requires an Amplified Sound Permit coordinated with the Special Events Manager and Vail Police Records.",
+      "For private weddings, receptions and corporate retreats, the Town-owned Donovan Pavilion in West Vail offers 5,200 square feet of timber-and-stone indoor space plus 50 acres of surrounding park and open space for up to 200 guests, while the Vail Recreation District rents Dobson Arena (over 56,000 square feet), the Vail Golf & Nordic Clubhouse, Ford Park and Vail Athletic Fields. (The Grand View Room is under new management—confirm current availability directly with the Town before planning around it.) On the fire-safety side, Vail Fire & Emergency Services requires operational permits for tents, temporary special event structures and air-supported membrane structures over 400 square feet, outdoor assembly events expecting 1,000 or more people, and mobile food preparation vehicles."
+    ],
+    "useCases": {
+      "heading": "Common Vail Event Setups & Venue Logistics",
+      "intro": "Vail's mix of pedestrian village plazas, mountain lodges and athletic complexes creates distinct rental and load-in needs.",
+      "items": [
+        {
+          "title": "Donovan Pavilion Weddings & Corporate Retreats",
+          "description": "Donovan Pavilion accommodates up to 200 guests across 5,200 square feet with three table sizes and two chair styles on site, while many hosts bring in specialty linens, lounge seating, outdoor patio chairs, audio gear or ceiling drapery. Note that self-catering is prohibited above 60 guests, new caterers need a free Town of Vail business registration, and alcohol service requires a TIPS-certified bartender.",
+          "categorySlug": "wedding-rentals"
+        },
+        {
+          "title": "Vail Village & Lionshead Public Activations",
+          "description": "Festivals, concerts and brand activations in the pedestrian village cores rely on to-scale site plans, clean perimeter fencing, portable staging and quiet power distribution. Because vehicle access into Vail Village and Lionshead is tightly controlled, confirm exact dock-pass and hand-cart transfer windows with your rental crew—see the [Colorado event site plan guide](/resources/colorado-event-site-plan-guide).",
+          "categorySlug": "stage-rentals"
+        },
+        {
+          "title": "Tented Receptions & Outdoor Assembly Events",
+          "description": "Any commercial tent, air-inflated structure or temporary special event structure exceeding 400 square feet requires an operational fire permit from Vail Fire & Emergency Services, and outdoor assemblies with 1,000+ planned attendees trigger a separate Outdoor Assembly Event fire permit. Vendors must register as a 'Fire Contractor Other' with Community Development before submitting checklists.",
+          "categorySlug": "tent-rentals"
+        },
+        {
+          "title": "Dobson Arena & Ford Park Tournaments and Concerts",
+          "description": "Large conferences, trade shows and concerts at Vail Recreation District's Dobson Arena or Ford Park often combine pipe-and-drape, banquet seating, portable restrooms and supplemental AV/lighting. Check Town parking calendars early—major Ford Park events can close the Ford Park parking lot for multi-day load-in and show windows.",
+          "categorySlug": "av-lighting-rentals"
+        }
+      ]
+    },
+    "considerations": {
+      "heading": "Vail Permitting, Fire Registration & Venue Restrictions",
+      "intro": "Review these verified Town of Vail and Vail Fire & Emergency Services requirements before confirming equipment lists or decor rentals.",
+      "items": [
+        "45-day Special Event Permit lead time: Town of Vail Special Event Permits are filed online at least 45 days before the event after clearing calendar conflicts with the Special Events Manager. Expect to submit to-scale site maps, security plans, parking/transportation plans and entertainment schedules.",
+        "Amplified Sound Permits: outdoor amplified music requires a Special Event or annual Amplified Sound Permit coordinated through the Town Special Events Manager and Vail Police Records; review the [Colorado noise and curfew guide](/resources/colorado-event-noise-curfew-guide) when positioning speakers.",
+        "Vail Fire contractor registration before tent or food-truck permits: before applying for an operational fire permit—required for tents/membrane structures over 400 sq ft, mobile food vehicles, or outdoor assemblies of 1,000+ people—the applicant or vendor must register as 'Fire Contractor Other' through Vail Community Development.",
+        "Strict decor bans at Donovan Pavilion: no open flames (candles must sit inside containers with flames below the rim), no smoke or fog machines, no confetti, no sparklers, and no tape, nails or thumbtacks on walls. Helium balloons must be weighted so they don't reach vaulted ceilings.",
+        "Ceiling drapery & disco-ball rules at Donovan Pavilion: hanging lanterns, drapery or twinkle lights from Pavilion beams requires pre-approval, added contract time for install/teardown, and renter-supplied ladders or lifts (the venue does not supply ladders for liability reasons). A disco ball may only hang from the beam nearest the Alcove Room, never on the patio.",
+        "Public-event insurance at Town venues: Donovan Pavilion requires lessee liability insurance from a Colorado-authorized insurer whenever an event is open to the public rather than invitation-only; see the [Colorado event insurance guide](/resources/colorado-event-insurance-guide)."
+      ],
+      "disclaimer": "Town of Vail permit portals, Vail Fire checklists and Vail Recreation District facility policies can change between winter and summer seasons; confirm current forms directly with Town staff and your venue.",
+      "closing": "For broader mountain and permit planning, read the [mountain high-altitude rental guide](/resources/colorado-mountain-high-altitude-event-rental-guide) and the [Colorado food vendor guide](/resources/colorado-event-food-vendor-guide)."
+    },
+    "checklist": {
+      "heading": "Vail Rental & Permitting Readiness Steps",
+      "intro": "Confirm these details with your venue coordinator and rental companies at least two months before your Vail event.",
+      "items": [
+        "Ask your tent supplier or mobile food vendor early if they are already registered as a 'Fire Contractor Other' with Vail Community Development—unregistered vendors add lead time.",
+        "If booking Donovan Pavilion, check if your guest count exceeds 60 (triggering required outside catering), verify the caterer's free Town of Vail business registration, and book a TIPS-certified bartender.",
+        "Request the Town's to-scale Vail Village or Lionshead base map if your event touches public plazas or streets so tent footprints, fire lanes and stage placement match staff expectations.",
+        "For ceiling drapery or specialty lighting at Donovan Pavilion, reserve extra load-in/teardown hours on the venue contract and confirm your lighting vendor brings its own rated ladder or lift.",
+        "Coordinate I-70 delivery timing and village dock or Ford Park parking access with your rental crew to avoid peak ski-season or weekend traffic bottlenecks."
+      ]
+    },
+    "faqs": {
+      "heading": "Vail Event Rental FAQs",
+      "items": [
+        {
+          "question": "How far in advance do I need a Town of Vail Special Event Permit?",
+          "answer": "The Town of Vail states that Special Event Permit applications should be submitted at least 45 days in advance on the dedicated portal, after first checking with the Special Events Manager for date conflicts and securing your venue."
+        },
+        {
+          "question": "When does Vail Fire require a tent or outdoor assembly permit?",
+          "answer": "Vail Fire & Emergency Services requires an operational permit for any commercial tent, air-supported membrane structure or temporary special event structure over 400 square feet, as well as for outdoor assembly events with 1,000 or more planned attendees and for mobile food preparation vehicles."
+        },
+        {
+          "question": "What rental decor items are prohibited at Donovan Pavilion?",
+          "answer": "Donovan Pavilion prohibits smoke and fog machines, confetti, sparklers, open flames (candles must sit below the rim of a container) and any tape, nails or thumbtacks on walls. Weighted helium balloons and pre-approved beam drapery are allowed if the renter supplies the lift or ladder."
+        },
+        {
+          "question": "Can we self-cater a wedding or party at Donovan Pavilion?",
+          "answer": "Only for groups of 60 people or fewer. Self-catering is not allowed for groups larger than 60, caterers new to the venue must obtain a free Town of Vail business registration, and alcohol service requires a TIPS-certified bartender."
+        },
+        {
+          "question": "Do I need a separate permit for outdoor amplified music in Vail?",
+          "answer": "Yes. Outdoor amplified sound in Vail requires an Amplified Sound Permit—either as part of a Special Event Permit Application or via an annual permit—handled through the Town Special Events Manager and Vail Police Records."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Avon",
+    "state": "Colorado",
+    "stateCode": "CO",
+    "slug": "avon-co",
+    "county": "Eagle County",
+    "nearbyCities": [
+      "vail-co",
+      "glenwood-springs-co",
+      "frisco-co",
+      "breckenridge-co"
+    ],
+    "metaDescription": "Plan event rentals in Avon, CO: Harry A. Nottingham Park & Avon Pavilion venues, 50-guest park permit threshold, Chapter 5.24 outdoor sound curfews, and Eagle River Fire rules.",
+    "heroSupportingCopy": "Compare event rental options for Avon, from pop-up canopies, lakeside banquet seating and portable stages to lighting, AV and restroom trailers for Nottingham Park concerts, weddings and community gatherings.",
+    "heroTagline": "Harry A. Nottingham Park and the Avon Pavilion anchor most outdoor events in Avon—and Town rules draw clear lines at 50 guests, bounce houses, personal grills, and Chapter 5.24 outdoor amplified sound curfews.",
+    "categoriesIntro": "Explore the rental categories Avon hosts use for lakeside receptions, amphitheater concerts, athletic tournaments and community festivals.",
+    "localIntro": [
+      "Avon sits just west of Vail in Eagle County, with Harry A. Nottingham Park and Nottingham Lake forming the town's central outdoor event hub. Event rental suppliers from across the Vail Valley, Roaring Fork Valley and Front Range commonly deliver into Avon; because travel charges, minimums and inventory vary by company, confirm delivery terms and availability directly with each provider.",
+      "The Town of Avon's primary municipal event venues are Harry A. Nottingham Park, the Avon Performance Pavilion (which features a 25-by-45-foot performance stage sized for up to a 60-piece orchestra, the lakeside Terrace overlooking Nottingham Lake, and a connected green room that doubles as a small event kitchen), and the Pedestrian Mall & Possibilities Plaza. Event bookings start with the Town's Event Rental Inquiry Form reviewed by the Special Events Team.",
+      "Avon's park and sound ordinances directly shape what you can rent and when you can run it. Town parks are open sunrise to sunset daily, and gatherings over 50 people, bounce houses or inflatables, vending, and motorized vehicles off designated areas all require special permit authorization. Personal grills are prohibited in Town parks, and park charcoal grills cannot be used during Eagle County Stage 2 Fire Restrictions. For DJs, bands or PA systems, Avon Municipal Code Chapter 5.24 requires an Amplified Sound Permit prior to any outdoor amplified sound beyond a small low-wattage personal speaker—with strict administrative cutoffs at 8:00 p.m. Sunday through Wednesday and 10:00 p.m. Thursday through Saturday at Nottingham Park and the Pavilion."
+    ],
+    "useCases": {
+      "heading": "How Avon Venues Shape Rental Packages",
+      "intro": "From the Avon Pavilion Terrace to a Nottingham Lake picnic lawn, plan around the venue's built-in footprint and sound rules.",
+      "items": [
+        {
+          "title": "Avon Pavilion & Lakeside Terrace Receptions",
+          "description": "With a 25' x 45' covered stage, green room kitchen and lakeside Terrace already on site, Pavilion hosts often focus rentals on round or farm banquet tables, upgraded chairs, ivory or color-matched linens, cocktail high-tops and accent lighting rather than hauling in a full main stage.",
+          "categorySlug": "wedding-rentals"
+        },
+        {
+          "title": "Nottingham Park Festivals & Community Concerts",
+          "description": "Large lawn gatherings over 50 people require Special Events authorization and frequently pair weighted pop-up vendor canopies, perimeter fencing, supplemental restroom trailers and PA systems. Submit your Chapter 5.24 speaker-layout diagram early so sound projection stays within Town Manager administrative windows.",
+          "categorySlug": "av-lighting-rentals"
+        },
+        {
+          "title": "Family Reunions & Park Gatherings",
+          "description": "Town park rules prohibit bounce houses without explicit authorization and bar personal grills altogether—and Eagle County Stage 2 restrictions shut down park charcoal grills too. Pair weighted canopies and folding seating with non-open-flame catering equipment; see the [Colorado fire restrictions guide](/resources/colorado-event-fire-restrictions-guide).",
+          "categorySlug": "party-rentals"
+        },
+        {
+          "title": "Pedestrian Mall & Possibilities Plaza Markets",
+          "description": "Pop-up markets, art shows and seasonal activations on the Pedestrian Mall rely on weighted canopies (no ground staking on hardscape), folding display tables and compact power setups. Coordinate vehicle drop-off zones with Avon staff because motorized vehicles are barred off designated areas.",
+          "categorySlug": "tent-rentals"
+        }
+      ]
+    },
+    "considerations": {
+      "heading": "Avon Park Rules, Sound Curfews & Fire Code Compliance",
+      "intro": "Confirm these Town of Avon and Eagle River Fire Protection District rules before booking sound gear, inflatables or large tents.",
+      "items": [
+        "50-person park threshold & sunrise-to-sunset hours: Town of Avon parks are open sunrise to sunset daily. Any group gathering exceeding 50 people requires approval through the Town's Culture, Arts & Special Events office.",
+        "Bounce houses, vending & vehicle limits: setting up inflatables ('bounce houses'), selling goods or services, or driving motorized vehicles off designated areas is unlawful in Town parks without a special permit.",
+        "Personal grills banned & Stage 2 charcoal cutoff: personal grills are not permitted in Avon parks. Park charcoal grills may only be used when fire restrictions allow and are prohibited during Eagle County Stage 2 Fire Restrictions.",
+        "Avon Municipal Code Chapter 5.24 Amplified Sound Permit: required before operating outdoor amplified sound (other than small low-wattage personal devices that do not disturb others). The application requires a map showing speaker locations, projection direction and estimated projection distance.",
+        "Strict administrative sound hours (Town Council required outside windows): the Town Manager may administratively approve outdoor amplified sound at Nottingham Park and Avon Pavilion from 9:00 a.m. to 8:00 p.m. Sun–Wed and 9:00 a.m. to 10:00 p.m. Thu–Sat (non-commercial zones: 9:00 a.m.–8:00 p.m.; commercial zones: 8:00 a.m.–10:00 p.m.). Anything outside those hours requires Avon Town Council approval.",
+        "Eagle River Fire Protection District (2021 IFC): Eagle River Fire enforces the 2021 International Fire Code with local amendments; permitted temporary structures cannot begin installation prior to permit issuance without written fire-official authority and are subject to field inspection."
+      ],
+      "disclaimer": "Town of Avon park policies, Nottingham Park construction schedules and Eagle River Fire permit submittals are updated by local officials; verify current requirements with the Town Clerk, Special Events Team and Eagle River Fire before your event.",
+      "closing": "Dive deeper into sound and altitude planning with the [Colorado noise and curfew guide](/resources/colorado-event-noise-curfew-guide) and the [mountain high-altitude rental guide](/resources/colorado-mountain-high-altitude-event-rental-guide)."
+    },
+    "checklist": {
+      "heading": "Avon Event Rental Coordination Checklist",
+      "intro": "Check off these local details before finalizing rental orders for Nottingham Park, the Pavilion or private Avon venues.",
+      "items": [
+        "Submit the Town of Avon Event Rental Inquiry Form early if your gathering exceeds 50 guests or uses the Avon Pavilion, Nottingham Park or Possibilities Plaza.",
+        "Ask your DJ, band or AV provider for a speaker-placement sketch showing direction and projected reach so you can attach it to your Chapter 5.24 Amplified Sound Permit application.",
+        "Schedule music end times inside Avon's administrative windows (8:00 p.m. Sun–Wed, 10:00 p.m. Thu–Sat at Nottingham Park) unless you have time to go before Town Council.",
+        "Confirm with your rental crew how tables, chairs and canopies will roll from designated parking areas to the lawn without driving motorized vehicles onto park turf.",
+        "Verify current Eagle County fire-restriction stage the week of your event if catering involves any outdoor cooking, and confirm any tent over IFC thresholds with Eagle River Fire before install."
+      ]
+    },
+    "faqs": {
+      "heading": "Avon Event Rental FAQs",
+      "items": [
+        {
+          "question": "How late can outdoor amplified music play at Nottingham Park in Avon?",
+          "answer": "Under Avon Municipal Code Chapter 5.24, the Town Manager can administratively approve outdoor amplified sound at Nottingham Park and the Avon Performance Pavilion from 9:00 a.m. to 8:00 p.m. Sunday through Wednesday and from 9:00 a.m. to 10:00 p.m. Thursday through Saturday. Later hours require Avon Town Council approval."
+        },
+        {
+          "question": "At what group size do I need a permit in Avon Town parks?",
+          "answer": "Town of Avon park rules prohibit gatherings of more than 50 people without authorization through the Culture, Arts & Special Events office."
+        },
+        {
+          "question": "Can we rent a bounce house for a birthday party in an Avon park?",
+          "answer": "Not without special permit authorization. Avon's park rules explicitly prohibit setting up inflatable devices ('bounce houses') in Town parks unless specifically approved by permit."
+        },
+        {
+          "question": "Are personal grills allowed at Harry A. Nottingham Park?",
+          "answer": "No. Personal grills are prohibited in Town of Avon parks, and the park's own charcoal grills may not be used during Eagle County Stage 2 Fire Restrictions."
+        },
+        {
+          "question": "What does the Avon Pavilion include for receptions or concerts?",
+          "answer": "The Town of Avon lists a 25' x 45' performance stage (large enough for a 60-piece orchestra), the Terrace overlooking Nottingham Lake, and a connected green room that also serves as a small kitchen for events."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Breckenridge",
+    "state": "Colorado",
+    "stateCode": "CO",
+    "slug": "breckenridge-co",
+    "county": "Summit County",
+    "nearbyCities": [
+      "frisco-co",
+      "vail-co",
+      "avon-co"
+    ],
+    "metaDescription": "Plan event rentals in Breckenridge, CO: 90-day SEPA permits (150-day pre-app for Tier 2/3), Carter Park Pavilion rules, and Red, White & Blue Fire's 40-lb tent weight policy.",
+    "heroSupportingCopy": "Compare event rental options for Breckenridge, from wind-weighted frame tents, farm tables and cross-back chairs to staging, dance floors and restroom trailers for high-alpine weddings, Carter Park gatherings and town festivals.",
+    "heroTagline": "Breckenridge regulates outdoor entertainment events on both public and private property through a 90-day tiered SEPA process—and Red, White & Blue Fire enforces strict 40-pound suspended tent weights for Summit County's erratic mountain winds.",
+    "categoriesIntro": "Explore the rental categories Breckenridge hosts book for high-altitude weddings, Carter Park receptions, multi-day festivals and corporate retreats.",
+    "localIntro": [
+      "Breckenridge sits at high elevation in Summit County, where unpredictable afternoon wind gusts, steep terrain and heavy tourist seasons make equipment anchoring and permit lead times critical. Event rental suppliers based in Summit County, the Vail Valley and the Denver metro area serve Breckenridge addresses; delivery fees, mountain-pass surcharges and minimum orders vary by company, so verify terms directly before reserving.",
+      "The Town of Breckenridge's Special Events Permitting (SEPA) ordinance stands out because it applies to outdoor entertainment events on both public Town property and private property within Town limits (indoor private-property events are exempt, and First Amendment events follow a fee-exempt application path). Events are classified into Tier Zero (private, 1–150 people, one day on Town property with minimal impact), Tier One (public, 50–500 people, one day, minor impact), and larger Tier Two and Tier Three categories. Standard SEPA applications are due 90 to 365 days ahead—late filings under 90 days face increased fees and added conditions—while Tier Two and Tier Three events require a Pre-Application at least 150 days before the event, plus a Town of Breckenridge business license.",
+      "For private celebrations and family gatherings, the Town's Carter Park Pavilion rents up to 12 months ahead in three blocks (8:00 a.m.–2:00 p.m., 3:00 p.m.–9:00 p.m., or 8:00 a.m.–9:00 p.m.), pairing an indoor pavilion (capacity 70, with 10 six-foot tables and 70 chairs) with an outdoor patio (capacity 55, with 10 six-foot tables). Notably, single-use plastic water bottles and plastic food service ware are prohibited at Carter Park. Wherever you set up a canopy or tent in the district, Red, White & Blue Fire Protection District enforces a detailed Tent, Canopy, and Special Event Structures Weight Policy requiring permanently sealed 40-pound weights per leg—suspended from the top corner—for tents up to 20' x 20'."
+    ],
+    "useCases": {
+      "heading": "Breckenridge Event Formats & Equipment Priorities",
+      "intro": "High-alpine gusts, single-use plastic bans and tiered Town permitting determine what belongs on your Breckenridge rental quote.",
+      "items": [
+        {
+          "title": "Carter Park Pavilion Receptions & Reunions",
+          "description": "Carter Park provides 10 six-foot tables and 70 chairs indoors plus 10 six-foot tables on the patio, so hosts commonly rent upgraded linens, glassware, reusable flatware and dishware (since single-use plastic water bottles and plastic food service ware are prohibited), plus lounge pieces or heaters for the patio.",
+          "categorySlug": "table-chair-rentals"
+        },
+        {
+          "title": "Wind-Rated Alpine Tents & Pop-Up Canopies",
+          "description": "Red, White & Blue Fire warns that Summit County winds can turn an improperly weighted canopy into a hazard during setup, show hours or teardown. Confirm your rental provider supplies permanently sealed 40-pound weights per leg (or manufacturer-designed weight plates/sandbags) for canopies up to 20' x 20'—never cinder blocks, bricks, rocks, gym weights or loose water jugs.",
+          "categorySlug": "tent-rentals"
+        },
+        {
+          "title": "Multi-Day Mountain Festivals & Public Events",
+          "description": "Tier One, Two and Three public events reviewed by the Breckenridge Events Committee and SEPA Review Group typically require perimeter fencing, portable stages, ADA-compliant restrooms and generator power. Build the 150-day Tier 2/3 Pre-Application and 90-day SEPA filing deadlines into your [Colorado rental booking timeline](/resources/colorado-event-rental-booking-timeline).",
+          "categorySlug": "stage-rentals"
+        },
+        {
+          "title": "Private Mountain-Home Weddings & Cocktail Hours",
+          "description": "Because Breckenridge's SEPA rules can reach outdoor entertainment events on private property within Town limits, confirm early with the SEPA Administrator if a backyard or estate tent, band and lighting setup needs a permit—and pair warm lighting with [mountain high-altitude rental planning](/resources/colorado-mountain-high-altitude-event-rental-guide).",
+          "categorySlug": "wedding-rentals"
+        }
+      ]
+    },
+    "considerations": {
+      "heading": "Breckenridge SEPA Deadlines, Carter Park Rules & Fire Weight Standards",
+      "intro": "Keep these verified Town of Breckenridge and Red, White & Blue Fire Protection District rules front and center when booking rentals.",
+      "items": [
+        "90-day SEPA & 150-day Pre-Application deadlines: SEPA applications must be filed 90 to 365 days ahead (under 90 days triggers late fees and added conditions). Tier Two and Tier Three events require a Pre-Application at least 150 days ahead, and applicants must hold or apply for a Town of Breckenridge business license.",
+        "Outdoor private-property reach: unlike many towns, Breckenridge's Special Events Permitting applies to outdoor entertainment events on both public and private property within Town limits (indoor private-property events are exempt).",
+        "Alcohol permit lead-time note: the Town's SEPA page states a Special Event Liquor License is required at least 30 days ahead for public alcohol sales (not required for private invitation-only events), while the Carter Park Pavilion policy sheet cites 90 days for public alcohol permits—confirm the earlier deadline with the Breckenridge Town Clerk if serving the public.",
+        "Carter Park Pavilion capacities, fees & plastic ban: indoor capacity is 70 (10 six-foot tables, 70 chairs) and outdoor patio capacity is 55 (10 six-foot tables), rented in 8am–2pm, 3pm–9pm or 8am–9pm blocks. Published Town fees include a refundable $500 deposit and a $150 cleaning fee ($250 for 150+ guests), with full payment due at booking and 30-day cancellation for a full refund; single-use plastic water bottles and plastic food service ware are prohibited.",
+        "Red, White & Blue Fire 40-lb suspended tent weight policy: canopies up to 20' x 20' must use 40-pound permanently sealed weights suspended from each top corner and secured to each leg (manufacturer-designed sandbags or weight plates are permitted). Bricks, cinder blocks, rocks, gym weights and water containers other than approved 55-gallon drums are prohibited.",
+        "Setup & teardown wind discipline: Red, White & Blue Fire requires structures to be fully secured immediately upon setup and broken down immediately once weights are removed—never leave a canopy standing unweighted while loading trucks."
+      ],
+      "disclaimer": "Breckenridge SEPA tier fees, Carter Park resident/base rates and Red, White & Blue Fire tent checklists are updated by local agencies; verify current forms directly with the Breckenridge Tourism Office SEPA Administrator, Breckenridge Recreation and Red, White & Blue Fire.",
+      "closing": "Pair these local rules with the [Colorado setup and teardown guide](/resources/colorado-event-rental-setup-teardown-rules) and the [Colorado special event liquor permit guide](/resources/colorado-special-event-liquor-permit-guide)."
+    },
+    "checklist": {
+      "heading": "Breckenridge Event Rental Verification Steps",
+      "intro": "Confirm these five local items with your rental company and Town staff before putting down deposits.",
+      "items": [
+        "Verify if your outdoor venue sits inside Breckenridge Town limits and which SEPA tier applies—start 150+ days out for Tier 2/3 or 90+ days out for Tier 0/1.",
+        "Require your tent or canopy vendor to confirm compliance with Red, White & Blue Fire's 40-lb suspended weight rule (no cinder blocks, bricks or unapproved water jugs).",
+        "If hosting at Carter Park Pavilion, order real glassware, ceramic plates or compostable alternatives instead of single-use plastic bottles and plastic service ware.",
+        "Remember that Carter Park keys are picked up at the Breckenridge Recreation Center only after both your contract and any required special event permit are finalized.",
+        "Plan a rain-and-wind contingency with sidewalls and weighted anchoring for afternoon Summit County storms, and confirm truck access for snow or steep grades in shoulder seasons."
+      ]
+    },
+    "faqs": {
+      "heading": "Breckenridge Event Rental FAQs",
+      "items": [
+        {
+          "question": "How far ahead do I need a Special Event Permit in Breckenridge?",
+          "answer": "Standard SEPA applications are due 90 to 365 days before the event (late applications under 90 days incur higher fees and extra requirements). Tier Two and Tier Three events also require a Pre-Application at least 150 days ahead."
+        },
+        {
+          "question": "Does Breckenridge require a permit for an outdoor event on private property?",
+          "answer": "It can. The Town of Breckenridge states that its Special Events Permitting applies to outdoor entertainment events on both public and private property within Town limits, while indoor private-property events are exempt."
+        },
+        {
+          "question": "What tent weights does Red, White & Blue Fire require in Breckenridge?",
+          "answer": "For tents and canopies up to 20' x 20', Red, White & Blue Fire requires 40-pound permanently sealed weights suspended from each top corner and secured to each leg (or manufacturer-designed sandbags/weight plates). Cinder blocks, bricks, rocks, gym weights and loose water jugs are prohibited."
+        },
+        {
+          "question": "What tables, chairs and rules come with Carter Park Pavilion?",
+          "answer": "Carter Park's indoor pavilion holds 70 people (with 10 six-foot tables and 70 chairs) and the outdoor patio holds 55 people (with 10 six-foot tables). Single-use plastic water bottles and plastic food service ware are prohibited, and bookings require a $500 refundable deposit plus a $150 or $250 cleaning fee."
+        },
+        {
+          "question": "When should canopies be weighted during setup and teardown in Breckenridge?",
+          "answer": "Immediately. Red, White & Blue Fire's policy notes canopies are most vulnerable during setup and breakdown, requiring structures to be fully weighted as soon as they go up and dismantled immediately once weights come off."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Frisco",
+    "state": "Colorado",
+    "stateCode": "CO",
+    "slug": "frisco-co",
+    "county": "Summit County",
+    "nearbyCities": [
+      "breckenridge-co",
+      "vail-co",
+      "avon-co"
+    ],
+    "metaDescription": "Plan event rentals in Frisco, CO: Historic Park & Frisco Bay Marina reservations, weight-only turf rules (no stakes or vehicles on grass), and 45-day Special Event Permits.",
+    "heroSupportingCopy": "Compare event rental options for Frisco, from weighted frame tents, banquet seating and ceremony chairs to portable staging, lighting and restrooms for Dillon Reservoir weddings, Historic Park gatherings and Main Street festivals.",
+    "heroTagline": "Frisco's parks and lakeside venues prohibit ground stakes, glass containers and vehicles on turf—and outdoor public events for 50 or more people require a 45-day Town Special Event Permit plus multi-agency checks around Dillon Reservoir.",
+    "categoriesIntro": "Explore the rental categories Frisco hosts use for lakeside ceremonies, Historic Park receptions, marina parties and Summit County festivals.",
+    "localIntro": [
+      "Frisco sits right off I-70 on the western shore of Dillon Reservoir in Summit County, making it a central gathering spot for mountain weddings, lakeside receptions and community festivals. Rental companies operating in Summit County, Eagle County and the Front Range frequently deliver to Frisco; delivery minimums, mountain travel fees and setup policies vary by provider, so confirm them directly before reserving.",
+      "The Town of Frisco rents distinctive municipal venues through its Recreation and Events team, including the Frisco Historic Park Log Chapel and Gazebo, the Frisco Bay Marina's Frisco Bay Landing Flexible Space (with the Lighthouse Lawn amenity), and Town parks—while the Old Community Center Building at 110 South 3rd Avenue is booked separately through SOS Outreach. Reservation request forms take 5 to 10 business days for initial staff response and are confirmed once you sign the contract and submit the security deposit; note that most Town parks and facilities are unavailable for rental on major holidays such as Memorial Day, the 4th of July and Labor Day.",
+      "For outdoor public entertainment events expecting 50 or more people on Town property, Frisco requires a Special Event Permit submitted at least 45 days before the event—though Town staff recommend scheduling a concept call six to twelve months ahead, and Main Street closures require Frisco Town Council approval (typically reviewed each January). Special events on private property run through Community Development instead. Because Frisco is bordered by Dillon Reservoir, public lands, Summit County recreation paths and Highway 9, larger events may also require coordination with the Dillon Reservoir Recreation Committee (DRReC), the U.S. Forest Service, Summit County or CDOT, along with Summit Fire & EMS for fire-code review."
+    ],
+    "useCases": {
+      "heading": "Frisco Venues & Rental Setup Realities",
+      "intro": "Lakeside wind off Dillon Reservoir, historic-park turf protection and parking-lot load-ins define how rentals work in Frisco.",
+      "items": [
+        {
+          "title": "Frisco Bay Marina & Lighthouse Lawn Receptions",
+          "description": "Lakeside receptions at Frisco Bay Landing and the Lighthouse Lawn pair weighted frame tents or canopies with round banquet tables, folding chairs and warm evening lighting. Because stakes and tent pegs are banned on Town property and afternoon gusts sweep across Dillon Reservoir, specify heavy commercial leg weights and sidewalls.",
+          "categorySlug": "wedding-rentals"
+        },
+        {
+          "title": "Frisco Historic Park Log Chapel & Gazebo Ceremonies",
+          "description": "Intimate ceremonies at the Historic Log Chapel and Gazebo often need ceremony seating, small PA systems, cocktail tables and linen packages. Remember that vehicles must stay off turf and landscaping—all rental gear must unload from the parking lot on hand carts.",
+          "categorySlug": "table-chair-rentals"
+        },
+        {
+          "title": "Main Street & Town Park Public Festivals (50+ Guests)",
+          "description": "Public outdoor events for 50 or more attendees on Town property require a 45-day Special Event Permit and frequently combine vendor canopies, portable stages, barricades and restroom trailers. If your event touches Main Street, plan ahead for Town Council's January closure review.",
+          "categorySlug": "stage-rentals"
+        },
+        {
+          "title": "Park Picnics & Non-Glass Catering Setups",
+          "description": "Frisco park rules prohibit glass containers and limit unpermitted park alcohol to fermented malt beverages under state law (third-party public alcohol service requires a Special Event Liquor Permit). Order shatterproof drinkware, weighted canopies and self-contained catering tables that roll cleanly from parking lots.",
+          "categorySlug": "party-rentals"
+        }
+      ]
+    },
+    "considerations": {
+      "heading": "Frisco Park Rules, Special Event Deadlines & Multi-Agency Checks",
+      "intro": "Verify these Town of Frisco rules and neighboring agency jurisdictions before signing rental contracts.",
+      "items": [
+        "No stakes, tent pegs or ground signs—weights required: Town of Frisco park rules prohibit driving any stakes, tent pegs or sign posts into the ground; all tents, canopies and signs must be secured with weights.",
+        "Vehicles off turf & parking-lot unloading only: rental trucks and caterer vans cannot drive onto grass or landscaping. Confirm your rental crew brings wheeled carts and factors carry distance into delivery labor.",
+        "Park hours, glass ban & alcohol limits: Town parks operate 6:00 a.m. to 10:00 p.m., glass containers are prohibited, and state law bars alcoholic beverages other than fermented malt beverages in parks unless permitted. Publicly supplying or selling alcohol at a special event requires a Special Event Liquor Permit.",
+        "Holiday blackouts & 5–10 business-day booking review: most Town-owned parks and facilities cannot be rented on Memorial Day, 4th of July or Labor Day. Initial reservation inquiries take 5 to 10 business days to review, and dates aren't held until the signed contract and security deposit are received.",
+        "45-day Special Event Permit & separate private-property desk: outdoor public entertainment events of 50+ people on Town property require a Special Event Permit filed at least 45 days ahead through Recreation & Events (6–12 months advance discussion recommended). Private-property special events are permitted through Community Development.",
+        "Multi-agency coordination around Dillon Reservoir & Hwy 9: events near the shoreline, rec paths, forest land or Highway 9 may also involve the Dillon Reservoir Recreation Committee (DRReC), U.S. Forest Service, Summit County, CDOT and Summit Fire & EMS."
+      ],
+      "disclaimer": "Town of Frisco park capacities, Marina reservation forms and Summit Fire & EMS permit procedures are set by local officials; confirm current requirements directly with Frisco Recreation & Events before locking in equipment.",
+      "closing": "For wind-anchoring, sound and load-in tips, see the [mountain high-altitude rental guide](/resources/colorado-mountain-high-altitude-event-rental-guide) and the [Colorado setup and teardown guide](/resources/colorado-event-rental-setup-teardown-rules)."
+    },
+    "checklist": {
+      "heading": "Frisco Event Rental Planning Checklist",
+      "intro": "Run through these local checks with your venue contact and rental providers before confirming your order.",
+      "items": [
+        "Submit your Frisco park or Marina reservation inquiry early—allow 5 to 10 business days for staff response, and avoid major holiday weekends when most Town venues are unavailable.",
+        "Tell your tent and canopy vendor upfront that Frisco prohibits ground stakes and tent pegs so they quote commercial ballast weights sized for Dillon Reservoir winds.",
+        "Confirm carry distance from the nearest parking lot to your ceremony or reception lawn, since delivery trucks cannot drive onto turf or landscaping.",
+        "Swap glass stemware and bottles for shatterproof drinkware if hosting in a Town park, where glass containers are prohibited.",
+        "If expecting 50+ public attendees, file your Special Event Permit at least 45 days out and ask Town staff whether DRReC, Summit County, USFS, CDOT or Summit Fire & EMS sign-off is needed."
+      ]
+    },
+    "faqs": {
+      "heading": "Frisco Event Rental FAQs",
+      "items": [
+        {
+          "question": "Can we stake a tent into the grass at a Frisco Town park?",
+          "answer": "No. Town of Frisco park rules explicitly prohibit placing stakes, tent pegs or signs in the ground; weights must be used to secure all tents and signs."
+        },
+        {
+          "question": "Can rental delivery trucks drive onto the lawn to unload in Frisco parks?",
+          "answer": "No. Vehicles must stay off turf and landscaping in Town of Frisco parks and unload from the parking lot."
+        },
+        {
+          "question": "When does a Frisco park gathering need a Special Event Permit?",
+          "answer": "Any outdoor event on Town of Frisco property that is open to the public for entertainment with 50 or more attendees requires a Special Event Permit, submitted at least 45 days before the event."
+        },
+        {
+          "question": "Are glass containers or full bars allowed in Frisco parks?",
+          "answer": "Glass containers are prohibited in Town parks. State law restricts park alcohol to fermented malt beverages unless permitted, and third-party organizers selling or supplying alcohol at a special event must obtain a Special Event Liquor Permit."
+        },
+        {
+          "question": "Can we reserve a Frisco park or Marina space on a summer holiday weekend?",
+          "answer": "Usually not. The Town of Frisco notes that most Town-owned parks and facilities are not available for rental on major holidays including Memorial Day, the 4th of July and Labor Day."
+        }
+      ]
+    }
   },
 ];

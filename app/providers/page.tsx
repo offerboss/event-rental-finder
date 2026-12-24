@@ -133,6 +133,15 @@ export default function ProvidersPage() {
                   List Your Business
                 </Link>
               </div>
+              <p className="mt-5 text-[15px] text-[#1F2937]/70">
+                Planning an event in Arizona?{" "}
+                <Link
+                  href="/locations/arizona"
+                  className="font-semibold text-[#2C7A78] hover:text-[#256866]"
+                >
+                  Browse Arizona providers <span aria-hidden>→</span>
+                </Link>
+              </p>
             </div>
           </div>
         </section>

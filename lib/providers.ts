@@ -1,7 +1,10 @@
+import { arizonaRegions } from "@/content/arizonaRegions";
 import { regions } from "@/content/regions";
 import type { Provider } from "@/types";
 
-const regionNameBySlug = new Map(regions.map((r) => [r.slug, r.name]));
+export const regionNameBySlug = new Map(
+  [...regions, ...arizonaRegions].map((r) => [r.slug, r.name]),
+);
 
 // A simple, explainable completeness signal used only to decide whether a
 // provider's own detail page is worth indexing. It is NOT shown to visitors

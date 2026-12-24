@@ -6,6 +6,7 @@ const footerColumns = [
     title: "Explore",
     links: [
       { label: "Locations", href: "/locations" },
+      { label: "Arizona Event Rentals", href: "/locations/arizona" },
       { label: "Categories", href: "/categories" },
       { label: "Providers", href: "/providers" },
       { label: "Resources", href: "/resources" },

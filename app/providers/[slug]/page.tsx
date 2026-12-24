@@ -4,9 +4,14 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { categories } from "@/content/categories";
 import { locations } from "@/content/locations";
-import { regions } from "@/content/regions";
-import { providers } from "@/content/providers";
-import { isProviderProfileThin, specialtiesByTier, titleizeSlug } from "@/lib/providers";
+import { allProviders as providers } from "@/content/allProviders";
+import { ARIZONA_PATH, arizonaRegionPath, arizonaRegions } from "@/lib/arizona";
+import {
+  isProviderProfileThin,
+  regionNameBySlug,
+  specialtiesByTier,
+  titleizeSlug,
+} from "@/lib/providers";
 import {
   Breadcrumb,
   Section,
@@ -27,14 +32,18 @@ export function generateStaticParams() {
 
 const categoryBySlug = new Map(categories.map((c) => [c.slug, c]));
 const locationBySlug = new Map(locations.map((l) => [l.slug, l]));
-const regionNameBySlug = new Map(regions.map((r) => [r.slug, r.name]));
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const provider = providers.find((p) => p.slug === slug);
   if (!provider) return {};
 
-  const place = provider.city ? `${provider.city}, ${provider.stateCode ?? "CO"}` : "Colorado";
+  const isArizona = provider.stateCode === "AZ";
+  const regionName = provider.primaryRegion && regionNameBySlug.get(provider.primaryRegion);
+  const fallbackPlace = isArizona ? [regionName, "Arizona"].filter(Boolean).join(", ") : "Colorado";
+  const place = provider.city
+    ? `${provider.city}, ${provider.stateCode ?? "CO"}`
+    : fallbackPlace;
   const categoryNames = provider.categories
     .map((c) => categoryBySlug.get(c)?.name)
     .filter(Boolean);
@@ -63,6 +72,16 @@ export default async function ProviderPage({ params }: Props) {
   const place = provider.city ? `${provider.city}, ${provider.stateCode ?? "CO"}` : undefined;
   const regionName = provider.primaryRegion ? regionNameBySlug.get(provider.primaryRegion) : undefined;
 
+  // Arizona providers sit under their state and region pages rather than the
+  // Colorado provider directory.
+  const arizonaRegion =
+    provider.stateCode === "AZ"
+      ? arizonaRegions.find((r) => r.slug === provider.primaryRegion)
+      : undefined;
+  const back = arizonaRegion
+    ? { label: `Browse ${arizonaRegion.name} providers`, href: arizonaRegionPath(arizonaRegion) }
+    : { label: "Browse all providers", href: "/providers" };
+
   const matchedLocations = provider.serviceAreas
     .map((slugId) => locationBySlug.get(slugId))
     .filter((l): l is NonNullable<typeof l> => Boolean(l));
@@ -80,7 +99,12 @@ export default async function ProviderPage({ params }: Props) {
             <Breadcrumb
               items={[
                 { label: "Home", href: "/" },
-                { label: "Providers", href: "/providers" },
+                ...(arizonaRegion
+                  ? [
+                      { label: "Arizona", href: ARIZONA_PATH },
+                      { label: arizonaRegion.name, href: arizonaRegionPath(arizonaRegion) },
+                    ]
+                  : [{ label: "Providers", href: "/providers" }]),
                 { label: provider.name },
               ]}
             />
@@ -144,6 +168,12 @@ export default async function ProviderPage({ params }: Props) {
                 );
               })}
             </ul>
+          )}
+          {arizonaRegion && provider.categories.length === 0 && (
+            <p className="mt-6 max-w-2xl text-[15px] leading-7 text-[#1F2937]/70">
+              We haven&rsquo;t confirmed which rental categories this company
+              offers. Contact them directly to ask about equipment.
+            </p>
           )}
           {(provider.productTags?.length ?? 0) > 0 && (
             <ul className="mt-4 flex flex-wrap gap-2">
@@ -233,7 +263,8 @@ export default async function ProviderPage({ params }: Props) {
             )}
             {otherMarkets.length > 0 && (
               <p className="mt-5 text-[15px] leading-7 text-[#1F2937]/60">
-                Also documented as serving: {otherMarkets.join(", ")}.
+                {arizonaRegion ? "Documented" : "Also documented"} as serving:{" "}
+                {otherMarkets.join(", ")}.
               </p>
             )}
           </Section>
@@ -247,10 +278,10 @@ export default async function ProviderPage({ params }: Props) {
 
         <section className={`${container} pb-16 lg:pb-24`}>
           <Link
-            href="/providers"
+            href={back.href}
             className="text-[15px] font-semibold text-[#2C7A78] transition hover:text-[#256866]"
           >
-            ← Browse all providers
+            ← {back.label}
           </Link>
         </section>
       </main>

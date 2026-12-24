@@ -11,12 +11,21 @@ const locationNameBySlug = new Map(locations.map((l) => [l.slug, `${l.city}, ${l
 // A denser, more detailed listing than ProviderCard — used in the
 // Providers-by-Region accordion, where each row needs to stand on its own
 // without a visitor first picking a filter.
-export default function ProviderRow({ provider }: { provider: Provider }) {
+export default function ProviderRow({
+  provider,
+  showDocumentedMarkets = false,
+}: {
+  provider: Provider;
+  /** Show documented markets, for states whose cities have no location pages. */
+  showDocumentedMarkets?: boolean;
+}) {
   const { specializesIn, serves } = specialtiesByTier(provider);
   const place = providerPlaceLabel(provider);
-  const serviceAreaNames = provider.serviceAreas
-    .map((slug) => locationNameBySlug.get(slug))
-    .filter((n): n is string => Boolean(n));
+  const serviceAreaNames = showDocumentedMarkets
+    ? (provider.documentedMarkets ?? [])
+    : provider.serviceAreas
+        .map((slug) => locationNameBySlug.get(slug))
+        .filter((n): n is string => Boolean(n));
   const shownAreas = serviceAreaNames.slice(0, 4);
   const moreAreas = serviceAreaNames.length - shownAreas.length;
 

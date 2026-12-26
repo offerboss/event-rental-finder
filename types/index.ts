@@ -174,6 +174,17 @@ export type Provider = {
   image?: string;
 };
 
+/** A region in a state directory whose pages are organized by region, not city. */
+export type StateRegion = {
+  slug: string;
+  name: string;
+  /** False when a region has too few providers for its own page. */
+  hasPage: boolean;
+  cities: string[];
+  /** Short geographic description, used on cards and in the page hero. */
+  summary: string;
+};
+
 // A block of body content within a ResourceSection. Kept intentionally small
 // (four shapes) so a single generic renderer can support this article and
 // future resource articles without a new template per article.

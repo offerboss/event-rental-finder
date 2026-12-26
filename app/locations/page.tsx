@@ -4,12 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { locations } from "@/content/locations";
 import { locationImages } from "@/content/locationImages";
-import {
-  ARIZONA_PATH,
-  arizonaProviders,
-  arizonaRegionPath,
-  arizonaRegions,
-} from "@/lib/arizona";
+import { regionPath, regionsWithPages, stateDirectories } from "@/lib/stateDirectories";
 import {
   Breadcrumb,
   cardClass,
@@ -20,7 +15,7 @@ import {
 
 const TITLE = "Event Rental Locations | Event Rental Finder";
 const DESCRIPTION =
-  "Browse local event rental companies serving Colorado and Arizona. Explore rental categories, compare options, and connect with providers serving your area.";
+  "Browse local event rental companies serving Colorado, Arizona and Texas. Explore rental categories, compare options, and connect with providers serving your area.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -49,9 +44,9 @@ export default function LocationsPage() {
                 Find Event Rentals Near You
               </h1>
               <p className="mt-5 max-w-2xl text-lg leading-8 text-[#1F2937]/75">
-                Browse local event rental companies serving Colorado and
-                Arizona. Explore rental categories, compare options, and
-                connect with providers serving your area.
+                Browse local event rental companies serving Colorado,
+                Arizona and Texas. Explore rental categories, compare options,
+                and connect with providers serving your area.
               </p>
               <p className="mt-6 inline-flex items-center gap-2 rounded-full border border-[#E8E1D5] bg-white px-4 py-1.5 text-sm font-medium text-[#1F2937]">
                 <span aria-hidden className="h-2 w-2 rounded-full bg-[#C8A96B]" />
@@ -61,33 +56,36 @@ export default function LocationsPage() {
           </div>
         </section>
 
-        {/* Arizona directory (regions, not city pages) */}
-        <section aria-labelledby="arizona" className={`${container} pt-14 lg:pt-20`}>
-          <div className={`${cardClass} p-6 sm:p-8`}>
-            <h2 id="arizona" className="font-serif text-2xl font-medium text-[#1F2937]">
-              <Link href={ARIZONA_PATH} className="hover:text-[#2C7A78]">
-                Arizona Event Rentals
-              </Link>
-            </h2>
-            <p className="mt-2 text-[15px] leading-7 text-[#1F2937]/70">
-              Browse {arizonaProviders.length} rental companies across Arizona
-              by region or category.
-            </p>
-            <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
-              {arizonaRegions
-                .filter((region) => region.hasPage)
-                .map((region) => (
+        {/* State directories organized by region, not city pages */}
+        <section
+          aria-label="Browse by state"
+          className={`${container} grid gap-6 pt-14 lg:grid-cols-2 lg:pt-20`}
+        >
+          {stateDirectories.map((state) => (
+            <div key={state.code} className={`${cardClass} p-6 sm:p-8`}>
+              <h2 className="font-serif text-2xl font-medium text-[#1F2937]">
+                <Link href={state.path} className="hover:text-[#2C7A78]">
+                  {state.name} Event Rentals
+                </Link>
+              </h2>
+              <p className="mt-2 text-[15px] leading-7 text-[#1F2937]/70">
+                Browse {state.providers.length} {state.name} rental companies by
+                region or category.
+              </p>
+              <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+                {regionsWithPages(state).map((region) => (
                   <li key={region.slug}>
                     <Link
-                      href={arizonaRegionPath(region)}
+                      href={regionPath(state, region)}
                       className="text-[15px] font-semibold text-[#2C7A78] hover:text-[#256866]"
                     >
                       {region.name} <span aria-hidden>→</span>
                     </Link>
                   </li>
                 ))}
-            </ul>
-          </div>
+              </ul>
+            </div>
+          ))}
         </section>
 
         {/* Location grid */}

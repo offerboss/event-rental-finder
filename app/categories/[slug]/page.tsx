@@ -8,7 +8,7 @@ import { categories } from "@/content/categories";
 import { categoryImages } from "@/content/categoryImages";
 import { locations } from "@/content/locations";
 import { providers } from "@/content/providers";
-import { arizonaProviders, countLabel } from "@/lib/arizona";
+import { countLabel, stateDirectories } from "@/lib/stateDirectories";
 import { resources } from "@/content/resources";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -139,9 +139,12 @@ export default async function CategoryPage({ params }: Props) {
     .filter((p) => p.categories.includes(category.slug))
     .slice(0, 6);
 
-  const arizonaCount = arizonaProviders.filter((p) =>
-    p.categories.includes(category.slug),
-  ).length;
+  const stateCounts = stateDirectories
+    .map((state) => ({
+      state,
+      count: state.providers.filter((p) => p.categories.includes(category.slug)).length,
+    }))
+    .filter(({ count }) => count > 0);
 
   const providerCta = category.providerCta ?? {
     heading: "Are You an Event Rental Provider?",
@@ -247,18 +250,18 @@ export default async function CategoryPage({ params }: Props) {
               </li>
             ))}
           </ul>
-          {arizonaCount > 0 && (
-            <p className="mt-8 text-[15px] text-[#1F2937]/70">
-              Planning an event in Arizona?{" "}
+          {stateCounts.map(({ state, count }, i) => (
+            <p key={state.code} className={`${i === 0 ? "mt-8" : "mt-2"} text-[15px] text-[#1F2937]/70`}>
+              Planning an event in {state.name}?{" "}
               <Link
-                href="/locations/arizona#categories"
+                href={`${state.path}#categories`}
                 className="font-semibold text-[#2C7A78] hover:text-[#256866]"
               >
-                See {countLabel(arizonaCount)} listing {category.name} in Arizona{" "}
+                See {countLabel(count)} listing {category.name} in {state.name}{" "}
                 <span aria-hidden>→</span>
               </Link>
             </p>
-          )}
+          ))}
         </Section>
 
         {/* Types */}

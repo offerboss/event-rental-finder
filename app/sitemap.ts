@@ -3,8 +3,8 @@ import { categories } from "@/content/categories";
 import { locations } from "@/content/locations";
 import { allProviders } from "@/content/allProviders";
 import { resources } from "@/content/resources";
-import { ARIZONA_PATH, arizonaRegionPath, arizonaRegions } from "@/lib/arizona";
 import { isProviderProfileThin } from "@/lib/providers";
+import { regionPath, regionsWithPages, stateDirectories } from "@/lib/stateDirectories";
 
 const baseUrl = "https://www.eventrentalfinder.com";
 
@@ -33,14 +33,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  const arizonaPages: MetadataRoute.Sitemap = [
-    ARIZONA_PATH,
-    ...arizonaRegions.filter((region) => region.hasPage).map(arizonaRegionPath),
-  ].map((path) => ({
-    url: `${baseUrl}${path}`,
-    changeFrequency: "monthly",
-    priority: 0.8,
-  }));
+  const statePages: MetadataRoute.Sitemap = stateDirectories
+    .flatMap((state) => [
+      state.path,
+      ...regionsWithPages(state).map((region) => regionPath(state, region)),
+    ])
+    .map((path) => ({
+      url: `${baseUrl}${path}`,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    }));
 
   const categoryPages: MetadataRoute.Sitemap = categories.map((category) => ({
     url: `${baseUrl}/categories/${category.slug}`,
@@ -69,7 +71,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...staticPages,
     ...locationPages,
-    ...arizonaPages,
+    ...statePages,
     ...categoryPages,
     ...resourcePages,
     ...providerPages,

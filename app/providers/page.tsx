@@ -142,6 +142,15 @@ export default function ProvidersPage() {
                   Browse Arizona providers <span aria-hidden>→</span>
                 </Link>
               </p>
+              <p className="mt-2 text-[15px] text-[#1F2937]/70">
+                Planning an event in Texas?{" "}
+                <Link
+                  href="/locations/texas"
+                  className="font-semibold text-[#2C7A78] hover:text-[#256866]"
+                >
+                  Browse Texas providers <span aria-hidden>→</span>
+                </Link>
+              </p>
             </div>
           </div>
         </section>

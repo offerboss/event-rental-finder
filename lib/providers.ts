@@ -1,9 +1,10 @@
 import { arizonaRegions } from "@/content/arizonaRegions";
 import { regions } from "@/content/regions";
+import { texasRegions } from "@/content/texasRegions";
 import type { Provider } from "@/types";
 
 export const regionNameBySlug = new Map(
-  [...regions, ...arizonaRegions].map((r) => [r.slug, r.name]),
+  [...regions, ...arizonaRegions, ...texasRegions].map((r) => [r.slug, r.name]),
 );
 
 // A simple, explainable completeness signal used only to decide whether a

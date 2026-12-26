@@ -5,13 +5,13 @@ import { notFound } from "next/navigation";
 import { categories } from "@/content/categories";
 import { locations } from "@/content/locations";
 import { allProviders as providers } from "@/content/allProviders";
-import { ARIZONA_PATH, arizonaRegionPath, arizonaRegions } from "@/lib/arizona";
 import {
   isProviderProfileThin,
   regionNameBySlug,
   specialtiesByTier,
   titleizeSlug,
 } from "@/lib/providers";
+import { directoryForProvider, regionPath } from "@/lib/stateDirectories";
 import {
   Breadcrumb,
   Section,
@@ -38,9 +38,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const provider = providers.find((p) => p.slug === slug);
   if (!provider) return {};
 
-  const isArizona = provider.stateCode === "AZ";
-  const regionName = provider.primaryRegion && regionNameBySlug.get(provider.primaryRegion);
-  const fallbackPlace = isArizona ? [regionName, "Arizona"].filter(Boolean).join(", ") : "Colorado";
+  const directory = directoryForProvider(provider);
+  const fallbackPlace = directory
+    ? `${directory.region.name}, ${directory.state.name}`
+    : "Colorado";
   const place = provider.city
     ? `${provider.city}, ${provider.stateCode ?? "CO"}`
     : fallbackPlace;
@@ -72,14 +73,17 @@ export default async function ProviderPage({ params }: Props) {
   const place = provider.city ? `${provider.city}, ${provider.stateCode ?? "CO"}` : undefined;
   const regionName = provider.primaryRegion ? regionNameBySlug.get(provider.primaryRegion) : undefined;
 
-  // Arizona providers sit under their state and region pages rather than the
-  // Colorado provider directory.
-  const arizonaRegion =
-    provider.stateCode === "AZ"
-      ? arizonaRegions.find((r) => r.slug === provider.primaryRegion)
-      : undefined;
-  const back = arizonaRegion
-    ? { label: `Browse ${arizonaRegion.name} providers`, href: arizonaRegionPath(arizonaRegion) }
+  // Providers outside Colorado sit under their state and region pages rather
+  // than the Colorado provider directory.
+  const directory = directoryForProvider(provider);
+  const trail = directory
+    ? [
+        { label: directory.state.name, href: directory.state.path },
+        { label: directory.region.name, href: regionPath(directory.state, directory.region) },
+      ]
+    : [{ label: "Providers", href: "/providers" }];
+  const back = directory
+    ? { label: `Browse ${directory.region.name} providers`, href: trail[1].href }
     : { label: "Browse all providers", href: "/providers" };
 
   const matchedLocations = provider.serviceAreas
@@ -99,12 +103,7 @@ export default async function ProviderPage({ params }: Props) {
             <Breadcrumb
               items={[
                 { label: "Home", href: "/" },
-                ...(arizonaRegion
-                  ? [
-                      { label: "Arizona", href: ARIZONA_PATH },
-                      { label: arizonaRegion.name, href: arizonaRegionPath(arizonaRegion) },
-                    ]
-                  : [{ label: "Providers", href: "/providers" }]),
+                ...trail,
                 { label: provider.name },
               ]}
             />
@@ -169,7 +168,7 @@ export default async function ProviderPage({ params }: Props) {
               })}
             </ul>
           )}
-          {arizonaRegion && provider.categories.length === 0 && (
+          {directory && provider.categories.length === 0 && (
             <p className="mt-6 max-w-2xl text-[15px] leading-7 text-[#1F2937]/70">
               We haven&rsquo;t confirmed which rental categories this company
               offers. Contact them directly to ask about equipment.
@@ -263,7 +262,7 @@ export default async function ProviderPage({ params }: Props) {
             )}
             {otherMarkets.length > 0 && (
               <p className="mt-5 text-[15px] leading-7 text-[#1F2937]/60">
-                {arizonaRegion ? "Documented" : "Also documented"} as serving:{" "}
+                {directory ? "Documented" : "Also documented"} as serving:{" "}
                 {otherMarkets.join(", ")}.
               </p>
             )}

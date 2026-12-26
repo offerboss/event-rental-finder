@@ -4,7 +4,12 @@ import { locations } from "@/content/locations";
 import { allProviders } from "@/content/allProviders";
 import { resources } from "@/content/resources";
 import { isProviderProfileThin } from "@/lib/providers";
-import { regionPath, regionsWithPages, stateDirectories } from "@/lib/stateDirectories";
+import {
+  COLORADO_PATH,
+  regionPath,
+  regionsWithPages,
+  stateDirectories,
+} from "@/lib/stateDirectories";
 
 const baseUrl = "https://www.eventrentalfinder.com";
 
@@ -33,16 +38,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  const statePages: MetadataRoute.Sitemap = stateDirectories
-    .flatMap((state) => [
+  const statePages: MetadataRoute.Sitemap = [
+    COLORADO_PATH,
+    ...stateDirectories.flatMap((state) => [
       state.path,
       ...regionsWithPages(state).map((region) => regionPath(state, region)),
-    ])
-    .map((path) => ({
-      url: `${baseUrl}${path}`,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    }));
+    ]),
+  ].map((path) => ({
+    url: `${baseUrl}${path}`,
+    changeFrequency: "monthly",
+    priority: 0.8,
+  }));
 
   const categoryPages: MetadataRoute.Sitemap = categories.map((category) => ({
     url: `${baseUrl}/categories/${category.slug}`,

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { arizonaRegions } from "@/content/arizonaRegions";
 import { categories } from "@/content/categories";
+import { providers as coloradoProviders } from "@/content/providers";
 import { arizonaProviders } from "@/content/providersArizona";
 import { texasRegions } from "@/content/texasRegions";
 import { texasProviders } from "@/content/providersTexas";
@@ -9,7 +10,7 @@ import { socialMeta } from "@/lib/seo";
 import type { Provider, StateRegion } from "@/types";
 
 // States organized by region pages rather than city pages. Colorado, the
-// original directory, keeps its own city pages and /providers listing.
+// original directory, has city pages and its own statewide page instead.
 export type StateDirectory = {
   name: string;
   code: string;
@@ -46,6 +47,15 @@ export const texas: StateDirectory = {
 };
 
 export const stateDirectories = [arizona, texas];
+
+export const COLORADO_PATH = "/locations/colorado";
+
+/** Every state with listings, A to Z, for the state chooser on /providers. */
+export const providerStates = [
+  ...stateDirectories.map((s) => ({ name: s.name, count: s.providers.length, href: s.path })),
+  // Colorado's listings start well down its page, so link straight to them.
+  { name: "Colorado", count: coloradoProviders.length, href: `${COLORADO_PATH}#by-region` },
+].sort((a, b) => a.name.localeCompare(b.name));
 
 export const LISTING_NOTE =
   "Listings are compiled from publicly available business information. Not every business has been independently verified, and a listing is not an endorsement. Service areas, inventory and availability can change, so confirm the details with the company before you book.";

@@ -33,7 +33,7 @@ export default function ProvidersPage() {
       <main>
         <section className={heroBackground}>
           <div className={`${container} pb-12 pt-8 lg:pb-16 lg:pt-10`}>
-            <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Providers" }]} />
+            <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Providers" }]} path="/providers" />
             <div className="mt-10 max-w-3xl">
               <p className="flex items-center gap-3 text-sm font-semibold uppercase tracking-[0.16em] text-[#2C7A78]">
                 <span aria-hidden className="h-px w-8 bg-[#C8A96B]" />

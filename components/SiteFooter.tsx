@@ -7,6 +7,7 @@ const footerColumns = [
     links: [
       { label: "Locations", href: "/locations" },
       { label: "Arizona Event Rentals", href: "/locations/arizona" },
+      { label: "Colorado Event Rentals", href: "/locations/colorado" },
       { label: "Texas Event Rentals", href: "/locations/texas" },
       { label: "Categories", href: "/categories" },
       { label: "Providers", href: "/providers" },

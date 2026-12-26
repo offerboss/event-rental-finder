@@ -8,7 +8,7 @@ import { categories } from "@/content/categories";
 import { categoryImages } from "@/content/categoryImages";
 import { locations } from "@/content/locations";
 import { providers } from "@/content/providers";
-import { countLabel, stateDirectories } from "@/lib/stateDirectories";
+import { COLORADO_PROVIDERS_PATH, countLabel, stateDirectories } from "@/lib/stateDirectories";
 import { resources } from "@/content/resources";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -134,17 +134,27 @@ export default async function CategoryPage({ params }: Props) {
   ].slice(0, 3);
 
   // Capped so this stays a lightweight cross-link, not a second directory
-  // page; see the full category filter on /providers for the rest.
-  const categoryProviders = providers
-    .filter((p) => p.categories.includes(category.slug))
-    .slice(0, 6);
+  // page; the Colorado directory lists the rest.
+  const coloradoProviders = providers.filter((p) => p.categories.includes(category.slug));
+  const categoryProviders = coloradoProviders.slice(0, 6);
 
-  const stateCounts = stateDirectories
-    .map((state) => ({
-      state,
+  const stateCounts = [
+    ...stateDirectories.map((state) => ({
+      name: state.name,
       count: state.providers.filter((p) => p.categories.includes(category.slug)).length,
-    }))
-    .filter(({ count }) => count > 0);
+      href: `${state.path}#${category.slug}`,
+      note: "",
+    })),
+    // Colorado's page is grouped by region only, so its link can't open one category.
+    {
+      name: "Colorado",
+      count: coloradoProviders.length,
+      href: COLORADO_PROVIDERS_PATH,
+      note: ", in the full Colorado directory",
+    },
+  ]
+    .filter(({ count }) => count > 0)
+    .sort((a, b) => a.name.localeCompare(b.name));
 
   const providerCta = category.providerCta ?? {
     heading: "Are You an Event Rental Provider?",
@@ -221,9 +231,20 @@ export default async function CategoryPage({ params }: Props) {
           <SectionHeading
             id="by-location"
             title={`Find ${category.name} by Location`}
-            intro="Explore event rental providers across Colorado’s most popular markets."
+            intro="Choose a state to see its rental companies, or go straight to a Colorado city."
           />
-          <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:mt-10 lg:grid-cols-3 lg:gap-6">
+          <ul className="mt-6 space-y-2 text-[15px] text-[#1F2937]/70">
+            {stateCounts.map(({ name, count, href, note }) => (
+              <li key={name}>
+                {name}:{" "}
+                <Link href={href} className="font-semibold text-[#2C7A78] hover:text-[#256866]">
+                  {countLabel(count)} listing {category.name}{note} <span aria-hidden>→</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <h3 className="mt-10 font-serif text-2xl font-medium text-[#1F2937]">Colorado Cities</h3>
+          <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
             {locations.map((location) => (
               <li key={location.slug}>
                 <Link
@@ -250,18 +271,6 @@ export default async function CategoryPage({ params }: Props) {
               </li>
             ))}
           </ul>
-          {stateCounts.map(({ state, count }, i) => (
-            <p key={state.code} className={`${i === 0 ? "mt-8" : "mt-2"} text-[15px] text-[#1F2937]/70`}>
-              Planning an event in {state.name}?{" "}
-              <Link
-                href={`${state.path}#categories`}
-                className="font-semibold text-[#2C7A78] hover:text-[#256866]"
-              >
-                See {countLabel(count)} listing {category.name} in {state.name}{" "}
-                <span aria-hidden>→</span>
-              </Link>
-            </p>
-          ))}
         </Section>
 
         {/* Types */}
@@ -476,8 +485,8 @@ export default async function CategoryPage({ params }: Props) {
           <Section label="category-providers">
             <SectionHeading
               id="category-providers"
-              title={`${category.name} Providers`}
-              intro="A sample of providers in our directory offering this category. See all of them, plus filter by location and event type, on the full provider directory."
+              title={`${category.name} Providers in Colorado`}
+              intro="A sample of Colorado companies in our directory offering this category. The Colorado directory lists every company by region."
             />
             <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:mt-10 lg:grid-cols-3">
               {categoryProviders.map((provider) => (
@@ -488,10 +497,10 @@ export default async function CategoryPage({ params }: Props) {
             </ul>
             <div className="mt-8 text-center">
               <Link
-                href={`/providers?category=${category.slug}`}
+                href={COLORADO_PROVIDERS_PATH}
                 className="text-[15px] font-semibold text-[#2C7A78] transition hover:text-[#256866]"
               >
-                Browse all providers →
+                Browse all Colorado providers →
               </Link>
             </div>
           </Section>

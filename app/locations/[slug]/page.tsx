@@ -9,6 +9,7 @@ import { locations } from "@/content/locations";
 import { locationImages } from "@/content/locationImages";
 import { providers } from "@/content/providers";
 import JsonLd from "@/components/JsonLd";
+import { COLORADO_PATH, COLORADO_PROVIDERS_PATH } from "@/lib/stateDirectories";
 import {
   WEBSITE_ID,
   absoluteUrl,
@@ -149,6 +150,7 @@ export default async function LocationPage({ params }: Props) {
         ...breadcrumbList([
           { name: "Home", path: "/" },
           { name: "Locations", path: "/locations" },
+          { name: "Colorado", path: COLORADO_PATH },
           { name: city, path: `/locations/${location.slug}` },
         ]),
       },
@@ -179,6 +181,7 @@ export default async function LocationPage({ params }: Props) {
               items={[
                 { label: "Home", href: "/" },
                 { label: "Locations", href: "/locations" },
+                { label: "Colorado", href: COLORADO_PATH },
                 { label: city },
               ]}
             />
@@ -494,7 +497,7 @@ export default async function LocationPage({ params }: Props) {
             <SectionHeading
               id="providers"
               title={`Providers Serving ${city}`}
-              intro="A sample of providers in our directory with documented coverage of this city. See all of them, plus filter by category and event type, on the full provider directory."
+              intro="A sample of providers in our directory with documented coverage of this city. The Colorado directory lists every company by region."
             />
             <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:mt-10 lg:grid-cols-3">
               {cityProviders.map((provider) => (
@@ -505,10 +508,10 @@ export default async function LocationPage({ params }: Props) {
             </ul>
             <div className="mt-8 text-center">
               <Link
-                href={`/providers?location=${location.slug}`}
+                href={COLORADO_PROVIDERS_PATH}
                 className="text-[15px] font-semibold text-[#2C7A78] transition hover:text-[#256866]"
               >
-                Browse all providers →
+                Browse all Colorado providers →
               </Link>
             </div>
           </Section>

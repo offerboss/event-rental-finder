@@ -11,7 +11,7 @@ import {
   specialtiesByTier,
   titleizeSlug,
 } from "@/lib/providers";
-import { directoryForProvider, regionPath } from "@/lib/stateDirectories";
+import { COLORADO_PATH, COLORADO_PROVIDERS_PATH, directoryForProvider, regionPath } from "@/lib/stateDirectories";
 import {
   Breadcrumb,
   Section,
@@ -73,18 +73,17 @@ export default async function ProviderPage({ params }: Props) {
   const place = provider.city ? `${provider.city}, ${provider.stateCode ?? "CO"}` : undefined;
   const regionName = provider.primaryRegion ? regionNameBySlug.get(provider.primaryRegion) : undefined;
 
-  // Providers outside Colorado sit under their state and region pages rather
-  // than the Colorado provider directory.
+  // Colorado has no region pages, so its providers sit under the state page.
   const directory = directoryForProvider(provider);
   const trail = directory
     ? [
         { label: directory.state.name, href: directory.state.path },
         { label: directory.region.name, href: regionPath(directory.state, directory.region) },
       ]
-    : [{ label: "Providers", href: "/providers" }];
+    : [{ label: "Colorado", href: COLORADO_PATH }];
   const back = directory
     ? { label: `Browse ${directory.region.name} providers`, href: trail[1].href }
-    : { label: "Browse all providers", href: "/providers" };
+    : { label: "Browse Colorado providers", href: COLORADO_PROVIDERS_PATH };
 
   const matchedLocations = provider.serviceAreas
     .map((slugId) => locationBySlug.get(slugId))
@@ -106,6 +105,7 @@ export default async function ProviderPage({ params }: Props) {
                 ...trail,
                 { label: provider.name },
               ]}
+              path={`/providers/${provider.slug}`}
             />
 
             <div className="mt-10 max-w-3xl lg:mt-14">

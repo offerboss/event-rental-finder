@@ -17,6 +17,7 @@ import {
   basedInRegion,
   categoryCounts,
   countLabel,
+  equipmentCounts,
   regionPath,
   regionText,
   type StateDirectory,
@@ -46,6 +47,7 @@ export default function StateRegionPage({
 }) {
   const providers = basedInRegion(state, region);
   const cityGroups = groupByCity(providers);
+  const equipment = equipmentCounts(providers, 6);
   const also = alsoServingRegion(state, region);
   const otherRegions = state.regions.filter((r) => r.slug !== region.slug);
   const { title, description } = regionText(state, region);
@@ -127,6 +129,18 @@ export default function StateRegionPage({
             Numbers show how many companies based here list each category. Links
             open our planning guides.
           </p>
+          {equipment.length > 0 && (
+            <p className="mt-5 max-w-3xl text-[15px] leading-7 text-[#1F2937]/75">
+              Equipment listed most often in {region.name}:{" "}
+              {equipment.map((e) => `${e.name} (${e.count})`).join(", ")}.
+            </p>
+          )}
+          <Link
+            href={`${state.path}#categories`}
+            className="mt-5 inline-flex items-center gap-1.5 text-[15px] font-semibold text-[#2C7A78] hover:text-[#256866]"
+          >
+            See {state.name} companies by category <span aria-hidden>→</span>
+          </Link>
         </Section>
 
         <Section id="providers">
@@ -176,12 +190,20 @@ export default function StateRegionPage({
               </li>
             ))}
           </ul>
-          <Link
-            href={state.path}
-            className="mt-6 inline-flex items-center gap-1.5 text-[15px] font-semibold text-[#2C7A78] hover:text-[#256866]"
-          >
-            All {state.name} event rentals <span aria-hidden>→</span>
-          </Link>
+          <div className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
+            <Link
+              href={state.path}
+              className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-[#2C7A78] hover:text-[#256866]"
+            >
+              All {state.name} event rentals <span aria-hidden>→</span>
+            </Link>
+            <Link
+              href="/providers"
+              className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-[#2C7A78] hover:text-[#256866]"
+            >
+              Event rental providers in other states <span aria-hidden>→</span>
+            </Link>
+          </div>
         </Section>
 
         <ProviderCtaPanel

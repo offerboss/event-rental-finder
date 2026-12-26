@@ -1,4 +1,6 @@
 import Link from "next/link";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbList } from "@/lib/seo";
 
 // Shared building blocks for the ERF content pages (locations hub + city pages).
 
@@ -44,11 +46,22 @@ export function renderRichText(text: string): React.ReactNode {
 
 export function Breadcrumb({
   items,
+  path,
 }: {
   items: { label: string; href?: string }[];
+  /** The page's own path. Set it to add BreadcrumbList data, on pages that don't already include it. */
+  path?: string;
 }) {
   return (
     <nav aria-label="Breadcrumb" className="text-sm text-[#1F2937]/60">
+      {path && (
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            ...breadcrumbList(items.map((i) => ({ name: i.label, path: i.href ?? path }))),
+          }}
+        />
+      )}
       <ol className="flex flex-wrap items-center gap-2">
         {items.map((item, index) => (
           <li key={item.label} className="flex items-center gap-2">

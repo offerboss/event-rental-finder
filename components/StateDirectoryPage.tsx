@@ -36,6 +36,14 @@ export default function StateDirectoryPage({ state }: { state: StateDirectory })
   const smallRegions = regionStats.filter((r) => !r.region.hasPage && r.providers.length > 0);
   const categoryStats = categoryCounts(state.providers);
 
+  // "Party Rentals" is a catch-all, so lead with the specific categories.
+  const [first, second, third] = categoryStats
+    .filter(({ category }) => category.slug !== "party-rentals")
+    .map(({ category, providers }) => ({
+      name: category.name.toLowerCase(),
+      count: providers.length,
+    }));
+
   const pageUrl = absoluteUrl(state.path);
   const pageJsonLd = {
     "@context": "https://schema.org",
@@ -83,10 +91,11 @@ export default function StateDirectoryPage({ state }: { state: StateDirectory })
                 Event Rentals in {state.name}
               </h1>
               <p className="mt-5 max-w-2xl text-lg leading-8 text-[#1F2937]/75">
-                Find {state.name} companies that rent tents, tables and chairs,
-                inflatables, photo booths, dance floors, staging and more.
-                Start with the region where your event is happening, or look up
-                the equipment you need.
+                Compare {state.name} event rental companies. The most widely
+                listed are {first.name} ({first.count} companies), {second.name}{" "}
+                ({second.count}) and {third.name} ({third.count}). Start with the
+                region where your event is happening, or look up the equipment
+                you need.
               </p>
               <p className="mt-6 inline-flex items-center gap-2 rounded-full border border-[#E8E1D5] bg-white px-4 py-1.5 text-sm font-medium text-[#1F2937]">
                 <span aria-hidden className="h-2 w-2 rounded-full bg-[#C8A96B]" />
@@ -149,7 +158,7 @@ export default function StateDirectoryPage({ state }: { state: StateDirectory })
           />
           <div className="mt-8 space-y-3">
             {categoryStats.map(({ category, providers }) => (
-              <details key={category.slug} className={`${cardClass} group`}>
+              <details key={category.slug} id={category.slug} className={`${cardClass} group scroll-mt-6`}>
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 px-6 py-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#2C7A78] [&::-webkit-details-marker]:hidden">
                   <span className="font-serif text-xl font-medium text-[#1F2937]">
                     {category.name}{" "}
@@ -248,6 +257,12 @@ export default function StateDirectoryPage({ state }: { state: StateDirectory })
           <p className="mt-8 max-w-3xl rounded-xl border border-[#E8E1D5] bg-white px-5 py-4 text-sm leading-6 text-[#1F2937]/70">
             {LISTING_NOTE}
           </p>
+          <Link
+            href="/providers"
+            className="mt-6 inline-flex items-center gap-1.5 text-[15px] font-semibold text-[#2C7A78] hover:text-[#256866]"
+          >
+            Event rental providers in other states <span aria-hidden>→</span>
+          </Link>
         </Section>
 
         <ProviderCtaPanel

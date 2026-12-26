@@ -49,12 +49,13 @@ export const texas: StateDirectory = {
 export const stateDirectories = [arizona, texas];
 
 export const COLORADO_PATH = "/locations/colorado";
+/** Colorado's company listings, which start well down its page. */
+export const COLORADO_PROVIDERS_PATH = `${COLORADO_PATH}#by-region`;
 
 /** Every state with listings, A to Z, for the state chooser on /providers. */
 export const providerStates = [
   ...stateDirectories.map((s) => ({ name: s.name, count: s.providers.length, href: s.path })),
-  // Colorado's listings start well down its page, so link straight to them.
-  { name: "Colorado", count: coloradoProviders.length, href: `${COLORADO_PATH}#by-region` },
+  { name: "Colorado", count: coloradoProviders.length, href: COLORADO_PROVIDERS_PATH },
 ].sort((a, b) => a.name.localeCompare(b.name));
 
 export const LISTING_NOTE =
@@ -102,6 +103,18 @@ export function categoryCounts(list: Provider[]) {
     }))
     .filter((c) => c.providers.length > 0)
     .sort((a, b) => b.providers.length - a.providers.length);
+}
+
+/** Equipment most often documented by `list`; empty where the source data has none. */
+export function equipmentCounts(list: Provider[], max: number) {
+  const counts = new Map<string, number>();
+  for (const tag of list.flatMap((p) => [...new Set(p.productTags ?? [])])) {
+    counts.set(tag, (counts.get(tag) ?? 0) + 1);
+  }
+  return [...counts.entries()]
+    .sort(([a, x], [b, y]) => y - x || a.localeCompare(b))
+    .slice(0, max)
+    .map(([tag, count]) => ({ name: tag.replaceAll("-", " "), count }));
 }
 
 export function countLabel(n: number): string {

@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { locations } from "@/content/locations";
 import { locationImages } from "@/content/locationImages";
-import { regionPath, regionsWithPages, stateDirectories } from "@/lib/stateDirectories";
+import { COLORADO_PATH, providerStates, regionPath, regionsWithPages, stateDirectories } from "@/lib/stateDirectories";
 import {
   Breadcrumb,
   cardClass,
@@ -24,6 +24,24 @@ export const metadata: Metadata = {
   ...socialMeta({ title: TITLE, description: DESCRIPTION, path: "/locations" }),
 };
 
+// Colorado is organized by city page, the other states by region page.
+const stateCards = providerStates.map(({ name, count }) => {
+  const state = stateDirectories.find((s) => s.name === name);
+  return state
+    ? {
+        name,
+        path: state.path,
+        text: `Browse ${count} ${name} rental companies by region or category.`,
+        links: regionsWithPages(state).map((r) => ({ label: r.name, href: regionPath(state, r) })),
+      }
+    : {
+        name,
+        path: COLORADO_PATH,
+        text: `Browse ${count} ${name} rental companies by region, or choose from ${locations.length} city pages.`,
+        links: [{ label: "Colorado cities", href: "#colorado-cities" }],
+      };
+});
+
 export default function LocationsPage() {
   return (
     <div className="flex-1 overflow-x-hidden bg-[#F8F5EF] text-[#1F2937]">
@@ -33,6 +51,7 @@ export default function LocationsPage() {
           <div className={`${container} pb-14 pt-8 lg:pb-20 lg:pt-10`}>
             <Breadcrumb
               items={[{ label: "Home", href: "/" }, { label: "Locations" }]}
+              path="/locations"
             />
 
             <div className="mt-10 max-w-3xl lg:mt-14">
@@ -56,30 +75,29 @@ export default function LocationsPage() {
           </div>
         </section>
 
-        {/* State directories organized by region, not city pages */}
+        {/* State directories */}
         <section
           aria-label="Browse by state"
-          className={`${container} grid gap-6 pt-14 lg:grid-cols-2 lg:pt-20`}
+          className={`${container} grid gap-6 pt-14 lg:grid-cols-3 lg:pt-20`}
         >
-          {stateDirectories.map((state) => (
-            <div key={state.code} className={`${cardClass} p-6 sm:p-8`}>
+          {stateCards.map((state) => (
+            <div key={state.name} className={`${cardClass} p-6 sm:p-8`}>
               <h2 className="font-serif text-2xl font-medium text-[#1F2937]">
                 <Link href={state.path} className="hover:text-[#2C7A78]">
                   {state.name} Event Rentals
                 </Link>
               </h2>
               <p className="mt-2 text-[15px] leading-7 text-[#1F2937]/70">
-                Browse {state.providers.length} {state.name} rental companies by
-                region or category.
+                {state.text}
               </p>
               <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
-                {regionsWithPages(state).map((region) => (
-                  <li key={region.slug}>
+                {state.links.map((link) => (
+                  <li key={link.href}>
                     <Link
-                      href={regionPath(state, region)}
+                      href={link.href}
                       className="text-[15px] font-semibold text-[#2C7A78] hover:text-[#256866]"
                     >
-                      {region.name} <span aria-hidden>→</span>
+                      {link.label} <span aria-hidden>→</span>
                     </Link>
                   </li>
                 ))}
@@ -90,10 +108,16 @@ export default function LocationsPage() {
 
         {/* Location grid */}
         <section
-          aria-label="All event rental locations"
+          aria-labelledby="colorado-cities"
           className={`${container} py-14 lg:py-20`}
         >
-          <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+          <h2
+            id="colorado-cities"
+            className="scroll-mt-6 font-serif text-3xl font-medium tracking-tight text-[#1F2937] sm:text-4xl"
+          >
+            Colorado Event Rentals by City
+          </h2>
+          <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
             {locations.map((location) => {
               const image = locationImages[location.slug];
 
@@ -134,9 +158,9 @@ export default function LocationsPage() {
                       )}
                     </div>
                     <div className="flex flex-1 flex-col p-6">
-                      <h2 className="font-serif text-xl font-medium text-[#1F2937]">
+                      <h3 className="font-serif text-xl font-medium text-[#1F2937]">
                         {location.city}, {location.stateCode}
-                      </h2>
+                      </h3>
                       {location.county && (
                         <p className="mt-1 flex-1 text-[15px] text-[#1F2937]/65">
                           {location.county}

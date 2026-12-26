@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { DEFAULT_DESCRIPTION, DEFAULT_TITLE, socialMeta } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
+import { providerStates } from "@/lib/stateDirectories";
 import { categories } from "@/content/categories";
 
 export const metadata: Metadata = {
@@ -404,6 +405,21 @@ export default function Home() {
               </Link>
             ))}
           </div>
+
+          <p className="mt-8 text-[15px] leading-7 text-[#1E2A36]/70 lg:mt-10">
+            Browse rental companies by state:{" "}
+            {providerStates.map((state, i) => (
+              <span key={state.name}>
+                {i > 0 && " · "}
+                <Link
+                  href={`/locations/${state.name.toLowerCase()}`}
+                  className="font-semibold text-[#2C7A78] transition hover:text-[#256866]"
+                >
+                  {state.name} event rentals
+                </Link>
+              </span>
+            ))}
+          </p>
         </div>
       </section>
 

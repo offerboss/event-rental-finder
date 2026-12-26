@@ -108,6 +108,7 @@ export default function ColoradoPage() {
                 { label: "Locations", href: "/locations" },
                 { label: "Colorado" },
               ]}
+              path={COLORADO_PATH}
             />
 
             <div className="mt-10 max-w-3xl lg:mt-14">
@@ -134,7 +135,7 @@ export default function ColoradoPage() {
               </p>
 
               <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">
-                <Link href="/locations" className={primaryActionClass}>
+                <Link href="#locations" className={primaryActionClass}>
                   Browse Colorado Locations
                 </Link>
                 <Link href="/for-rental-companies" className={secondaryActionClass}>
@@ -325,12 +326,20 @@ export default function ColoradoPage() {
               </li>
             ))}
           </ul>
-          <Link
-            href="/locations"
-            className="mt-6 inline-flex items-center gap-1.5 text-[15px] font-semibold text-[#2C7A78] hover:text-[#256866]"
-          >
-            Browse all locations <span aria-hidden>→</span>
-          </Link>
+          <div className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
+            <Link
+              href="/locations"
+              className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-[#2C7A78] hover:text-[#256866]"
+            >
+              Browse all locations <span aria-hidden>→</span>
+            </Link>
+            <Link
+              href="/providers"
+              className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-[#2C7A78] hover:text-[#256866]"
+            >
+              Event rental providers in other states <span aria-hidden>→</span>
+            </Link>
+          </div>
         </Section>
 
         {/* Planning resources */}

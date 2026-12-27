@@ -39,9 +39,9 @@ export const texas: StateDirectory = {
   code: "TX",
   path: "/locations/texas",
   withArticle: "a Texas",
-  description: `Browse ${texasProviders.length} Texas event rental companies by region and category, from tents, tables and chairs to inflatables, in Dallas–Fort Worth, Houston, Austin and San Antonio.`,
+  description: `Browse ${texasProviders.length} Texas event rental companies by region and category, in Dallas–Fort Worth, Houston, Austin, San Antonio, Waco, Tyler, Beaumont and nearby.`,
   coverageNote:
-    "Our Texas listings currently cover the Dallas–Fort Worth, Houston, Austin and San Antonio areas, not the whole state.",
+    "Our Texas listings currently cover the Dallas–Fort Worth, Houston, Austin and San Antonio areas, plus Central, East and Southeast Texas. South Texas, West Texas and the Panhandle aren’t covered yet.",
   providers: texasProviders,
   regions: texasRegions,
 };

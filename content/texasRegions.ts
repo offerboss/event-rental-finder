@@ -51,4 +51,37 @@ export const texasRegions: StateRegion[] = [
     ],
     summary: "San Antonio, New Braunfels, Boerne, Schertz, Cibolo, Seguin and Kerrville.",
   },
+  {
+    slug: "waco-central-texas",
+    name: "Waco & Central Texas",
+    hasPage: true,
+    cities: [
+      "Waco", "Bellmead", "Belton", "Bryan", "College Station", "Copperas Cove", "Crawford", "Eddy", "Gatesville",
+      "Hamilton", "Harker Heights", "Hewitt", "Killeen", "Lorena", "McGregor", "Navasota", "Robinson", "Temple",
+      "Woodway",
+    ],
+    summary: "Waco, Temple, Belton, Killeen and Gatesville, plus Bryan and College Station.",
+  },
+  {
+    slug: "tyler-east-texas",
+    name: "Tyler & East Texas",
+    hasPage: true,
+    cities: [
+      "Tyler", "Alto", "Atlanta", "Brownsboro", "Bullard", "Canton", "Center", "Chandler", "Crockett", "Diboll",
+      "Flint", "Gladewater", "Hallsville", "Henderson", "Hooks", "Hudson", "Huntington", "Jacksonville", "Kilgore",
+      "Lindale", "Linden", "Longview", "Lufkin", "Marshall", "Mineola", "Nacogdoches", "Nash", "New Boston",
+      "Palestine", "Queen City", "Texarkana", "Wake Village", "White Oak", "Whitehouse",
+    ],
+    summary: "Tyler, Longview, Marshall and Jacksonville, north to Texarkana and south to Nacogdoches and Lufkin.",
+  },
+  {
+    slug: "beaumont-southeast-texas",
+    name: "Beaumont & Southeast Texas",
+    hasPage: true,
+    cities: [
+      "Beaumont", "Bridge City", "Groves", "Huntsville", "Lumberton", "Madisonville", "Nederland", "Orange",
+      "Port Arthur", "Port Neches", "Silsbee", "Vidor",
+    ],
+    summary: "Beaumont, Port Arthur, Orange, Nederland, Lumberton, Silsbee and Vidor.",
+  },
 ];

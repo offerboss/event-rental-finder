@@ -1,19 +1,23 @@
 #!/usr/bin/env node
-// Texas provider import. Reads the Atlas/Radar launch package from
-// data/atlas-import/ (gitignored) and writes content/providersTexas.ts. It
-// never touches another state's data.
+// Texas provider import. Reads the Atlas/Radar launch package and the later
+// incremental packages from data/atlas-import/ (gitignored) and writes
+// content/providersTexas.ts. It never touches another state's data.
+//
+// Every listing already in content/providersTexas.ts must come out identical.
+// If one would change or disappear the script stops, unless it is run with
+// --allow-changes for a deliberate correction. --check reports without writing.
 //
 // Identity is the export's record_id. A provider keeps the slug it was first
 // given, looked up by record_id, even if its name changes in a later export.
 //
-// overrides.json, kept beside the CSVs and keyed by record_id, corrects a
+// overrides.json, kept beside each package's CSVs and keyed by record_id, corrects a
 // field from a named source (`set`) or leaves an unsupported one off the site
-// (`omit`, `omitCategories`, `omitTags`), or keeps an approved record off the
+// (`omit`, `omitCategories`, `omitTags`, `omitMarkets`), or keeps an approved record off the
 // site entirely (`hold`). Street addresses and ZIPs are not
 // imported: the site doesn't show them, and some are home addresses taken from
 // state registrations. The script stops without writing if any check fails.
 //
-// Usage: node scripts/import-texas-providers.mjs [path-to-export-dir]
+// Usage: node scripts/import-texas-providers.mjs [--check] [--allow-changes]
 // Needs Node 22.18+ (imports the content .ts files directly).
 
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
@@ -25,13 +29,22 @@ import { arizonaProviders } from "../content/providersArizona.ts";
 import { texasRegions } from "../content/texasRegions.ts";
 
 const repoRoot = join(dirname(fileURLToPath(import.meta.url)), "..");
-const dir = process.argv[2] ?? join(repoRoot, "data/atlas-import/ERF_Texas_Launch_2026-12-26");
+const importRoot = join(repoRoot, "data/atlas-import");
+const launchDir = join(importRoot, "ERF_Texas_Launch_2026-12-26");
+// Later packages, which hold only additions to the launch set.
+const INCREMENTS = [
+  {
+    dir: join(importRoot, "ERF_Texas_Incremental_32_Candidates_2026-12-27"),
+    eligible: "import_eligible_31",
+    blocked: "b05_blocked_missing_contact_1",
+    stillHeld: "b04_excluded_held_3",
+  },
+];
+const checkOnly = process.argv.includes("--check");
+const allowChanges = process.argv.includes("--allow-changes");
 const outPath = join(repoRoot, "content/providersTexas.ts");
 
-// Documented markets outside every current region: shown on the provider, but
-// not tied to a regional page.
-const MARKETS_WITHOUT_REGION = new Set(["Bryan"]);
-const CITY_SPELLING = { Mckinney: "McKinney" };
+const CITY_SPELLING = { Mckinney: "McKinney", Mcgregor: "McGregor" };
 
 function parseCsv(text) {
   const rows = [];
@@ -62,7 +75,11 @@ function parseCsv(text) {
   return body.map((r) => Object.fromEntries(header.map((h, i) => [h, (r[i] ?? "").trim()])));
 }
 
-const load = (name) => parseCsv(readFileSync(join(dir, `erf_texas_${name}.csv`), "utf8"));
+const load = (dir, name) => parseCsv(readFileSync(join(dir, `erf_texas_${name}.csv`), "utf8"));
+const loadOverrides = (dir) => {
+  const path = join(dir, "overrides.json");
+  return existsSync(path) ? JSON.parse(readFileSync(path, "utf8")) : {};
+};
 
 const list = (v) => v.split(";").map((x) => x.trim()).filter(Boolean);
 const slugify = (v) =>
@@ -83,11 +100,16 @@ const cityName = (v) => {
   return CITY_SPELLING[city] ?? city;
 };
 
-const approved = load("approved_providers");
-const proposed = new Map(load("proposed_additions").map((r) => [r.record_id, r]));
-const excluded = ["holds", "rejected", "duplicates", "unverified"].flatMap(load);
-const overridesPath = join(dir, "overrides.json");
-const overrides = existsSync(overridesPath) ? JSON.parse(readFileSync(overridesPath, "utf8")) : {};
+const additions = INCREMENTS.flatMap(({ dir, eligible }) => load(dir, eligible));
+const additionIds = new Set(additions.map((r) => r.record_id));
+const approved = [...load(launchDir, "approved_providers"), ...additions];
+const proposed = new Map(load(launchDir, "proposed_additions").map((r) => [r.record_id, r]));
+const excluded = [
+  ...["holds", "rejected", "duplicates", "unverified"].flatMap((name) => load(launchDir, name)),
+  ...INCREMENTS.flatMap(({ dir, blocked }) => load(dir, blocked)),
+];
+const stillHeld = INCREMENTS.flatMap(({ dir, stillHeld }) => load(dir, stillHeld));
+const overrides = Object.assign({}, ...[launchDir, ...INCREMENTS.map((i) => i.dir)].map(loadOverrides));
 const existing = existsSync(outPath) ? (await import(outPath)).texasProviders : [];
 const slugById = new Map(existing.map((p) => [p.businessId, p.slug]));
 
@@ -101,13 +123,16 @@ for (const region of texasRegions) {
 }
 const knownCategories = new Set(categories.map((c) => c.slug));
 const approvedIds = new Set(approved.map((r) => r.record_id));
-if (approvedIds.size !== approved.length) errors.push("Repeated record_id in the approved file");
+if (approvedIds.size !== approved.length) errors.push("Repeated record_id in the approved files");
 for (const [id, o] of Object.entries(overrides)) {
   const row = approved.find((r) => r.record_id === id);
   if (row?.name !== o.name) errors.push(`overrides.json: ${id} is not an approved "${o.name}"`);
 }
 
 const held = approved.filter((r) => overrides[r.record_id]?.hold);
+for (const r of stillHeld) {
+  if (!held.some((h) => h.record_id === r.record_id)) errors.push(`${r.record_id} ${r.name}: should still be held`);
+}
 const providers = approved.filter((r) => !held.includes(r)).map((source) => {
   const o = overrides[source.record_id] ?? {};
   const row = { ...source, ...o.set };
@@ -116,15 +141,20 @@ const providers = approved.filter((r) => !held.includes(r)).map((source) => {
   if (!/^XERF-TX-B\d{2}-\d{3}$/.test(row.record_id)) errors.push(`${label}: unexpected record_id`);
   if (row.verification_status !== "APPROVED") errors.push(`${label}: status ${row.verification_status}`);
   if (row.state !== "TX") errors.push(`${label}: state ${row.state}`);
-  if (proposed.get(row.record_id)?.change_type !== "add_listing") errors.push(`${label}: no add_listing proposal`);
+  if (additionIds.has(row.record_id)) {
+    if (row.record_role !== "NEW_ADDITION_NOT_LIVE") errors.push(`${label}: role ${row.record_role}`);
+    if (!row.import_eligibility.startsWith("IMPORT_ELIGIBLE")) errors.push(`${label}: ${row.import_eligibility}`);
+  } else if (proposed.get(row.record_id)?.change_type !== "add_listing") {
+    errors.push(`${label}: no add_listing proposal`);
+  }
 
   const city = cityName(row.city);
-  const markets = list(row.service_area).map(cityName);
+  const allMarkets = list(row.service_area).map(cityName);
+  for (const m of o.omitMarkets ?? []) if (!allMarkets.includes(m)) errors.push(`overrides.json: ${label} does not list ${m}`);
+  const markets = allMarkets.filter((m) => !(o.omitMarkets ?? []).includes(m));
   if (!regionByCity.has(city)) errors.push(`${label}: base city "${city}" has no region`);
   for (const market of markets) {
-    if (!regionByCity.has(market) && !MARKETS_WITHOUT_REGION.has(market)) {
-      errors.push(`${label}: market "${market}" has no region`);
-    }
+    if (!regionByCity.has(market)) errors.push(`${label}: market "${market}" has no region`);
   }
   const rowCategories = list(row.categories);
   const tags = list(row.equipment_product_tags);
@@ -176,6 +206,16 @@ for (const [label, get, others] of [
 }
 for (const r of excluded) if (approvedIds.has(r.record_id)) errors.push(`${r.record_id}: also ${r.verification_status}`);
 
+const outputById = new Map(providers.map((p) => [p.businessId, p]));
+const changed = existing.filter(
+  (p) => JSON.stringify(outputById.get(p.businessId)) !== JSON.stringify(p),
+);
+if (!allowChanges) {
+  for (const p of changed) {
+    errors.push(`${p.businessId} ${p.name}: existing listing would ${outputById.has(p.businessId) ? "change" : "disappear"}`);
+  }
+}
+
 if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
@@ -190,9 +230,7 @@ const body = providers
     return `  {\n${lines.join("\n")}\n  },`;
   })
   .join("\n");
-writeFileSync(
-  outPath,
-  `// GENERATED FILE — do not hand-edit.
+const output = `// GENERATED FILE — do not hand-edit.
 //
 // Produced by \`node scripts/import-texas-providers.mjs\`. Listings are
 // approved for the directory, not independently verified, so \`verified\` and
@@ -203,10 +241,14 @@ import type { Provider } from "@/types";
 export const texasProviders: Provider[] = [
 ${body}
 ];
-`,
-);
+`;
+if (!checkOnly) writeFileSync(outPath, output);
 
 const counts = Object.fromEntries(
   texasRegions.map((r) => [r.slug, providers.filter((p) => p.primaryRegion === r.slug).length]),
 );
-console.log(`${providers.length} providers written; ${excluded.length} held, rejected, duplicate or unverified records excluded; ${held.length} approved records held back.`, counts);
+const existingIds = new Set(existing.map((p) => p.businessId));
+console.log(
+  `${existing.length - changed.length} existing listings unchanged, ${changed.length} changed; ${providers.filter((p) => !existingIds.has(p.businessId)).length} added.`,
+);
+console.log(`${providers.length} providers ${checkOnly ? "checked, nothing written" : "written"}; ${excluded.length} held, rejected, duplicate or unverified records excluded; ${held.length} approved records held back.`, counts);

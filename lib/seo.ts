@@ -5,9 +5,9 @@ import type { Metadata } from "next";
 // without a hero fall back to the site default image.
 export const SITE_URL = "https://www.eventrentalfinder.com";
 export const SITE_NAME = "Event Rental Finder";
-export const DEFAULT_TITLE = "Event Rental Finder | Find Event Rentals in Colorado";
+export const DEFAULT_TITLE = "Event Rentals in Colorado, Texas & Arizona | Event Rental Finder";
 export const DEFAULT_DESCRIPTION =
-  "Find event rental companies in Colorado for tents, tables and chairs, wedding and party rentals, inflatables, restroom trailers, photo booths, dance floors, staging and AV.";
+  "Find event rental companies in Colorado, Texas and Arizona. Browse bounce houses, water slides, tents, tables, chairs and more by location.";
 export const DEFAULT_OG_IMAGE = "/images/event-rental-finder-hero-event-rentals.png";
 export const LOGO_IMAGE = "/images/event-rental-finder-logo-square.png";
 

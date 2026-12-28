@@ -140,10 +140,14 @@ export function stateMetadata(state: StateDirectory): Metadata {
 
 export function regionText(state: StateDirectory, region: StateRegion) {
   const providers = basedInRegion(state, region);
-  const top = categoryCounts(providers).slice(0, 4).map((c) => c.category.name.toLowerCase());
+  // "Party Rentals" is a catch-all, so name the specific categories.
+  const top = categoryCounts(providers)
+    .filter(({ category }) => category.slug !== "party-rentals")
+    .slice(0, 4)
+    .map(({ category }) => category.name.toLowerCase().replace(/ rentals$/, "").replace(/^av /, "AV "));
   return {
     title: `${region.name} Event Rentals | Event Rental Finder`,
-    description: `Compare ${providers.length} event rental companies based in ${region.name}, including ${top.slice(0, -1).join(", ")} and ${top.at(-1)}. See locations, service areas and contact details.`,
+    description: `Compare ${providers.length} event rental companies based in ${region.name}. Browse ${top.slice(0, -1).join(", ")} and ${top.at(-1)} rentals by city.`,
   };
 }
 

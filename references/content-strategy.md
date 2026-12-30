@@ -6,14 +6,14 @@ Event Rental Finder (https://www.eventrentalfinder.com) is a Colorado event rent
 pages, category pages and planning resources. Providers are not listed yet, so content has to help planners on its own
 merits and must not imply provider coverage, prices or rankings the site doesn't have.
 
+## Operating model from January 4, 2027 (approved by Adam Chandler, Dec 30, 2026)
+- There is no weekly page-count target. Success means completing the prioritized SEO items in Drax's weekly brief, each reported as done, partly done or not done with its URL, commit and publish date, plus Drax's 2-, 4- and 8-week ranking, traffic and lead results.
+- Drax's Monday 6:00 AM MT SEO brief decides each production day's work. The directory day only picks the repo: PTF Monday, RDF Tuesday, ERF Wednesday, CRF Thursday, QA Friday. When a day has no brief item, improve existing priority-metro pages instead of creating new ones.
+- Priority markets: Denver Metro and the Colorado Front Range, Greater Houston, Dallas–Fort Worth, Austin Metro, San Antonio, El Paso, Tucson and Phoenix. Refresh existing pages before adding new ones.
+- New pages, consolidations, redirects, noindex changes and anything touching a protected provider placement need Adam's specific approval. The protected placements are Throne Ranger on PTF Houston, No Bull Waste Solutions on RDF East Houston/Baytown, and Old Pueblo.
+- new mountain-town pages (e.g. Steamboat Springs, Winter Park) are deferred unless Drax's analysis justifies them.
+
 ---
-
-## Weekly Target
-
-| Item | Target per week |
-|---|---|
-| New city pages (rich format) | 5 |
-| New planning resources | 2 |
 
 Pages ship in small batches. Each batch is reviewed, built, pushed to `main` (Vercel auto-deploys) and verified on
 production before the next batch starts. Hero images that pass the approved site standard and QA checklist in `hero-image-style.md` may publish unattended; regenerate failures rather than asking for per-image approval.

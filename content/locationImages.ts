@@ -272,4 +272,24 @@ export const locationImages: Record<string, LocationImage> = {
     src: "/images/locations/frisco-co-event-rentals.webp",
     alt: "Weighted white frame tent with ivory round tables and teal napkins overlooking an alpine reservoir in Frisco, CO",
   },
+  "dillon-co": {
+    src: "/images/locations/dillon-co-event-rentals.webp",
+    alt: "White frame tent with ivory round tables and white chairs beside a reservoir below mountain peaks in Dillon, CO",
+  },
+  "silverthorne-co": {
+    src: "/images/locations/silverthorne-co-event-rentals.webp",
+    alt: "White ceremony chairs facing a flower-covered wooden arch on a riverside lawn below snowy peaks in Silverthorne, CO",
+  },
+  "eagle-co": {
+    src: "/images/locations/eagle-co-event-rentals.webp",
+    alt: "White tent over long dining tables and benches beside a weathered wooden barn in a sagebrush valley in Eagle, CO",
+  },
+  "gypsum-co": {
+    src: "/images/locations/gypsum-co-event-rentals.webp",
+    alt: "Outdoor stage with truss lighting, black chairs, cocktail tables and a white canopy below sandstone hills in Gypsum, CO",
+  },
+  "snowmass-village-co": {
+    src: "/images/locations/snowmass-village-co-event-rentals.webp",
+    alt: "White frame tent weighted with water barrels over ivory tables in a wildflower meadow below mountains in Snowmass Village, CO",
+  },
 };

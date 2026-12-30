@@ -1,6 +1,6 @@
 # ERF Content Strategy
 
-Last updated: 2026-12-30 (Mountain & Resort Corridor II shipped: Dillon, Silverthorne, Eagle, Gypsum, Snowmass Village + national forest permit and mountain booking season guides; heroes pending)
+Last updated: 2026-12-30 (Mountain & Resort Corridor II shipped: Dillon, Silverthorne, Eagle, Gypsum, Snowmass Village + national forest permit and mountain booking season guides; all seven heroes added)
 
 Event Rental Finder (https://www.eventrentalfinder.com) is a Colorado event rental directory. The site has location
 pages, category pages and planning resources. Providers are not listed yet, so content has to help planners on its own
@@ -637,14 +637,14 @@ Extends from Basalt, Carbondale and Glenwood Springs along the Roaring Fork Vall
 
 | Item | Target | Shipped | Pages |
 |---|---|---|---|
-| New city pages (rich) | 5 | 5 | Dillon, Silverthorne, Eagle, Gypsum, Snowmass Village (heroes pending) |
-| New planning resources | 2 | 2 | Colorado national forest wedding & event permit guide; Colorado mountain town booking season guide (heroes pending) |
+| New city pages (rich) | 5 | 5 | Dillon, Silverthorne, Eagle, Gypsum, Snowmass Village (all with 1080x720 WebP heroes) |
+| New planning resources | 2 | 2 | Colorado national forest wedding & event permit guide; Colorado mountain town booking season guide (both with 1080x720 WebP heroes) |
 
 ---
 
 ## Current Cluster: Mountain & Resort Corridor II (Summit County, Eagle Valley & Snowmass Village)
 
-Extends the 2026-12-23 corridor: Dillon and Silverthorne beside Frisco and Breckenridge, Eagle and Gypsum downvalley from Avon and Vail, Snowmass Village beside Aspen and Basalt. Shipped 2026-12-30 without heroes (no image generation tool in the unattended run).
+Extends the 2026-12-23 corridor: Dillon and Silverthorne beside Frisco and Breckenridge, Eagle and Gypsum downvalley from Avon and Vail, Snowmass Village beside Aspen and Basalt. Shipped 2026-12-30; all seven heroes added the same day in a follow-up commit.
 
 - **Dillon:** Marina Park Pavilion (May 1-Sept 30 only, opens each May at 9 a.m., 90 people, four 4-plex outlets, non-refundable, holiday and Amphitheater concert blackouts, no food trucks or personal grills, no vehicles in park); 60-day Special Event Permit for public events; private pavilion events only need one for alcohol sales or traffic impacts; Sapphire Point is USFS (35 people, Forest Service permit); Summit Fire 2026 Tent & Event Checklist (40 lb per leg).
 - **Silverthorne:** Town-run Silverthorne Pavilion (one event a day, 275 seated, ~175 at outdoor ceremony site, no outdoor ceremony seating supplied, no glitter/rice/tacks/tape, 48-hour hold challenge); 20-person park pavilions April-October booked 1 week-3 months ahead, two-hour beer/wine policy; Special Event Permit at 50+; residential ROW party parking permits; Summit Fire vendor extinguisher and IROL rules.
@@ -717,7 +717,7 @@ These are known issues, deliberately left out of Batch 1. Fix them in separate, 
 
 **Images and brand**
 
-- Pending 2026-12-30: heroes for dillon-co, silverthorne-co, eagle-co, gypsum-co, snowmass-village-co and the two 2026-12-30 guides (no image generation tool in the unattended run). Generate to hero-image-style.md, add locationImages entries and guide heroImage fields.
+- Done 2026-12-30: heroes for dillon-co, silverthorne-co, eagle-co, gypsum-co, snowmass-village-co and both 2026-12-30 guides shipped in a same-day follow-up commit.
 
 - Done 2026-12-16: heroes for fort-lupton-co, eaton-co, lyons-co, nederland-co, basalt-co and both 2026-12-16 guides
   shipped in a same-day follow-up commit.

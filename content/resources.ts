@@ -4997,6 +4997,10 @@ export const resources: ResourceArticle[] = [
     "stateCode": "CO",
     "publishedAt": "2026-12-30",
     "updatedAt": "2026-12-30",
+    "heroImage": {
+      "src": "/images/resources/colorado-national-forest-wedding-event-permit-guide.webp",
+      "alt": "White ceremony chairs facing a flower-decorated wooden arch in a Colorado pine forest clearing, with ivory cocktail tables"
+    },
     "metaTitle": "Colorado National Forest Wedding & Event Permits | Event Rental Finder",
     "metaDescription": "Plan a wedding or group event on Colorado national forest land: the 75-person group use rule, commercial events, props like chairs and arches, and delivery logistics.",
     "h1": "Weddings and Group Events on Colorado National Forest Land: Permits, Group Size and Rentals",
@@ -5172,6 +5176,10 @@ export const resources: ResourceArticle[] = [
     "stateCode": "CO",
     "publishedAt": "2026-12-30",
     "updatedAt": "2026-12-30",
+    "heroImage": {
+      "src": "/images/resources/colorado-mountain-town-venue-booking-season-guide.webp",
+      "alt": "Timber park pavilion over ivory dining tables and white chairs, with late snow on mountain peaks in Colorado"
+    },
     "metaTitle": "Colorado Mountain Town Pavilion Booking Seasons | Event Rental Finder",
     "metaDescription": "When Colorado mountain town parks and pavilions open for booking: reservation opening days, summer-only seasons, winterized buildings, holiday blackouts and booking windows.",
     "h1": "Booking Parks and Pavilions in Colorado Mountain Towns: Opening Days, Seasons and Blackout Dates",

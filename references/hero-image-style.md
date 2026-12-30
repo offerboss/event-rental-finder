@@ -1,6 +1,6 @@
 # ERF Hero Image Style
 
-Last updated: 2026-12-30 (standard unchanged; heroes for the 2026-12-30 run are pending)
+Last updated: 2026-12-30 (standard unchanged; all seven heroes for the 2026-12-30 run added)
 
 **Approval status:** Heroes that pass this standard and the QA checklist may publish unattended. Regenerate failures rather than asking for per-image approval. (Unattended publishing authorized 2026-10-05.)
 
@@ -160,6 +160,26 @@ references for new generations.
 | colorado-event-noise-curfew-guide | public/images/resources/colorado-event-noise-curfew-guide.webp | 1080x720, 134 KB | Black-skirted portable stage with two PA speakers on tripod stands beside white folding chairs and ivory cocktail tables at golden hour in Colorado | 2026-12-23 |
 | colorado-mountain-high-altitude-event-rental-guide | public/images/resources/colorado-mountain-high-altitude-event-rental-guide.webp | 1080x720, 162 KB | Heavy-duty white frame tent with clear wind sidewalls, black leg weights, ivory tables and gold chairs in a Colorado alpine meadow | 2026-12-23 |
 
-### 2026-12-30 run: heroes pending
+### 2026-12-30 run
 
-No image generation tool was available to the unattended 2026-12-30 run. Pending: dillon-co, silverthorne-co, eagle-co, gypsum-co, snowmass-village-co (public/images/locations/<slug>-event-rentals.webp + locationImages entries) and colorado-national-forest-wedding-event-permit-guide, colorado-mountain-town-venue-booking-season-guide (public/images/resources/<slug>.webp + heroImage). Suggested subjects: Dillon reservoir-side pavilion reception; Silverthorne riverside ceremony chairs; Eagle barn-and-lawn reception; Gypsum amphitheater lawn with rented stage lighting; Snowmass Village weighted festival tent on a high meadow park; a small forest-clearing ceremony with a few rented chairs; a mountain park pavilion in early-season light.
+Adam generated all seven heroes for this run. Each 1280x720 source was cropped deliberately to 3:2 (full height, no vertical content removed), saved as a 1080x720 WebP under 300 KB, and checked at 2x zoom: no text, lettering or logos. All passed the QA checklist.
+
+| Slug | File | Size | Alt text | Approved |
+|---|---|---|---|---|
+| dillon-co | public/images/locations/dillon-co-event-rentals.webp | 1080x720, 173 KB | White frame tent with ivory round tables and white chairs beside a reservoir below mountain peaks in Dillon, CO | 2026-12-30 |
+| silverthorne-co | public/images/locations/silverthorne-co-event-rentals.webp | 1080x720, 162 KB | White ceremony chairs facing a flower-covered wooden arch on a riverside lawn below snowy peaks in Silverthorne, CO | 2026-12-30 |
+| eagle-co | public/images/locations/eagle-co-event-rentals.webp | 1080x720, 164 KB | White tent over long dining tables and benches beside a weathered wooden barn in a sagebrush valley in Eagle, CO | 2026-12-30 |
+| gypsum-co | public/images/locations/gypsum-co-event-rentals.webp | 1080x720, 196 KB | Outdoor stage with truss lighting, black chairs, cocktail tables and a white canopy below sandstone hills in Gypsum, CO | 2026-12-30 |
+| snowmass-village-co | public/images/locations/snowmass-village-co-event-rentals.webp | 1080x720, 150 KB | White frame tent weighted with water barrels over ivory tables in a wildflower meadow below mountains in Snowmass Village, CO | 2026-12-30 |
+| colorado-national-forest-wedding-event-permit-guide | public/images/resources/colorado-national-forest-wedding-event-permit-guide.webp | 1080x720, 236 KB | White ceremony chairs facing a flower-decorated wooden arch in a Colorado pine forest clearing, with ivory cocktail tables | 2026-12-30 |
+| colorado-mountain-town-venue-booking-season-guide | public/images/resources/colorado-mountain-town-venue-booking-season-guide.webp | 1080x720, 177 KB | Timber park pavilion over ivory dining tables and white chairs, with late snow on mountain peaks in Colorado | 2026-12-30 |
+
+Crop notes (horizontal pixel range of the 1280-pixel source):
+
+- dillon-co, x=30-1110: Shifted left to keep the entire tent, all reception tables, the reservoir and the peaks.
+- silverthorne-co, x=75-1155: Shifted slightly left to keep every ceremony chair and the flower-covered wooden arch.
+- eagle-co, x=148-1228: Shifted right to keep the barn's main gable and doorway, all tent poles and both full dining tables; trims part of the barn's left extension and the far-right canopy tip.
+- gypsum-co, x=130-1210: Shifted right to keep the full stage, chair rows and white canopy; only peripheral cocktail tables are trimmed.
+- snowmass-village-co, x=185-1265: Shifted right to keep the entire tent, its tables and water-barrel ballast; trims meadow and trees on the left.
+- colorado-national-forest-wedding-event-permit-guide, x=120-1200: Shifted slightly right to keep both chair sections and the full wooden arch; trims part of the rightmost cocktail table.
+- colorado-mountain-town-venue-booking-season-guide, x=25-1105: Shifted left to keep the full front gable and most dining tables; the pavilion is wider than a 3:2 crop, so only its far-right end is trimmed.

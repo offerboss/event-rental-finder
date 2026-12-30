@@ -1,6 +1,6 @@
 # ERF Hero Image Style
 
-Last updated: 2026-12-16 (standard unchanged; heroes for the 2026-12-16 run are pending)
+Last updated: 2026-12-30 (standard unchanged; heroes for the 2026-12-30 run are pending)
 
 **Approval status:** Heroes that pass this standard and the QA checklist may publish unattended. Regenerate failures rather than asking for per-image approval. (Unattended publishing authorized 2026-10-05.)
 
@@ -159,3 +159,7 @@ references for new generations.
 | frisco-co | public/images/locations/frisco-co-event-rentals.webp | 1080x720, 133 KB | Weighted white frame tent with ivory round tables and teal napkins overlooking an alpine reservoir in Frisco, CO | 2026-12-23 |
 | colorado-event-noise-curfew-guide | public/images/resources/colorado-event-noise-curfew-guide.webp | 1080x720, 134 KB | Black-skirted portable stage with two PA speakers on tripod stands beside white folding chairs and ivory cocktail tables at golden hour in Colorado | 2026-12-23 |
 | colorado-mountain-high-altitude-event-rental-guide | public/images/resources/colorado-mountain-high-altitude-event-rental-guide.webp | 1080x720, 162 KB | Heavy-duty white frame tent with clear wind sidewalls, black leg weights, ivory tables and gold chairs in a Colorado alpine meadow | 2026-12-23 |
+
+### 2026-12-30 run: heroes pending
+
+No image generation tool was available to the unattended 2026-12-30 run. Pending: dillon-co, silverthorne-co, eagle-co, gypsum-co, snowmass-village-co (public/images/locations/<slug>-event-rentals.webp + locationImages entries) and colorado-national-forest-wedding-event-permit-guide, colorado-mountain-town-venue-booking-season-guide (public/images/resources/<slug>.webp + heroImage). Suggested subjects: Dillon reservoir-side pavilion reception; Silverthorne riverside ceremony chairs; Eagle barn-and-lawn reception; Gypsum amphitheater lawn with rented stage lighting; Snowmass Village weighted festival tent on a high meadow park; a small forest-clearing ceremony with a few rented chairs; a mountain park pavilion in early-season light.

@@ -1,6 +1,6 @@
 # ERF Content Strategy
 
-Last updated: 2026-12-16 (Weld Towns and Mountain Gateways run shipped: Fort Lupton, Eaton, Lyons, Nederland, Basalt + 2 resources; heroes shipped same day)
+Last updated: 2026-12-30 (Mountain & Resort Corridor II shipped: Dillon, Silverthorne, Eagle, Gypsum, Snowmass Village + national forest permit and mountain booking season guides; heroes pending)
 
 Event Rental Finder (https://www.eventrentalfinder.com) is a Colorado event rental directory. The site has location
 pages, category pages and planning resources. Providers are not listed yet, so content has to help planners on its own
@@ -633,6 +633,29 @@ Extends from Basalt, Carbondale and Glenwood Springs along the Roaring Fork Vall
 
 ---
 
+### Week of 2026-12-28 Progress
+
+| Item | Target | Shipped | Pages |
+|---|---|---|---|
+| New city pages (rich) | 5 | 5 | Dillon, Silverthorne, Eagle, Gypsum, Snowmass Village (heroes pending) |
+| New planning resources | 2 | 2 | Colorado national forest wedding & event permit guide; Colorado mountain town booking season guide (heroes pending) |
+
+---
+
+## Current Cluster: Mountain & Resort Corridor II (Summit County, Eagle Valley & Snowmass Village)
+
+Extends the 2026-12-23 corridor: Dillon and Silverthorne beside Frisco and Breckenridge, Eagle and Gypsum downvalley from Avon and Vail, Snowmass Village beside Aspen and Basalt. Shipped 2026-12-30 without heroes (no image generation tool in the unattended run).
+
+- **Dillon:** Marina Park Pavilion (May 1-Sept 30 only, opens each May at 9 a.m., 90 people, four 4-plex outlets, non-refundable, holiday and Amphitheater concert blackouts, no food trucks or personal grills, no vehicles in park); 60-day Special Event Permit for public events; private pavilion events only need one for alcohol sales or traffic impacts; Sapphire Point is USFS (35 people, Forest Service permit); Summit Fire 2026 Tent & Event Checklist (40 lb per leg).
+- **Silverthorne:** Town-run Silverthorne Pavilion (one event a day, 275 seated, ~175 at outdoor ceremony site, no outdoor ceremony seating supplied, no glitter/rice/tacks/tape, 48-hour hold challenge); 20-person park pavilions April-October booked 1 week-3 months ahead, two-hour beer/wine policy; Special Event Permit at 50+; residential ROW party parking permits; Summit Fire vendor extinguisher and IROL rules.
+- **Eagle:** Brush Creek Pavilion & Studio (160 chairs, 19 rounds, six rectangles, audio, catering kitchen; Barn Stage and lawn); resident 1-year / non-resident 6-month windows; 48-hour deposit, 21+ lessee, $1M COI with liquor liability; 8 a.m. to 8 a.m. access; special event triggers at 200 people, alcohol, amplified sound, street closures, multiple vendors; 60-day application; Stage 1/2 fire restrictions.
+- **Gypsum:** Lundgren Amphitheater (no sound, special lighting, tables or chairs; Fox Den kitchen; interiors May-mid-October); every park reservation via 60-day Special Event Permit, not reviewed more than six months out; no stakes or vehicles on turf, Public Works walk-through a week ahead; host-supplied toilets and handwashing; dumpster service at 350+; $1M COI over 100 attendees; BYO beer/wine only at two parks.
+- **Snowmass Village:** no stakes for tents or fencing (water barrels, footed fencing); restrooms on pavement with 1 ADA per 10; planks for vehicles on fields; one water/power point at Town Park; Town Park Gazebo (75, three-hour blocks); 60-day pre-application with transport, alcohol, medical and waste plans; wildlife considered.
+
+Nearby links (all reciprocal): Dillon / Silverthorne <-> Frisco, Breckenridge (and each other); Eagle <-> Gypsum, Avon, Vail; Gypsum <-> Glenwood Springs, Avon; Snowmass Village <-> Aspen, Basalt, Carbondale.
+
+---
+
 ## Next Candidate Clusters
 
 | Cluster | Candidate cities | Notes |
@@ -640,6 +663,7 @@ Extends from Basalt, Carbondale and Glenwood Springs along the Roaring Fork Vall
 | Northern Colorado / Estes Park | Windsor, Longmont, Estes Park, Berthoud, Erie | Shipped 2026-10-14 (see Current Cluster above). Johnstown and Severance shipped 2026-11-18; Frederick (Carbon Valley) shipped 2026-11-18. Firestone, Dacono, Timnath, Wellington and Evans shipped 2026-12-02. Mead, Platteville, Kersey and Hudson shipped 2026-12-10. Fort Lupton, Eaton, Lyons and Nederland shipped 2026-12-16. Further candidates to scope: Loveland/Fort Collins/Greeley upgrades, Milliken (still no event/permit guidance as of 2026-12-16; retry), LaSalle, Gilcrest (2022 form only; site returned 403 2026-12-16), Lochbuie (no park rules found 2026-12-16), Ault, Keenesburg |
 | Denver infill | Littleton, Centennial, Westminster, Thornton, Parker | Shipped 2026-10-08; Infill II (Englewood, Northglenn, Broomfield, Commerce City, Brighton) shipped 2026-10-28; West Metro / Lone Tree / East Boulder County (Wheat Ridge, Golden, Lone Tree, Louisville, Lafayette) shipped 2026-11-04. Infill III (Castle Pines, Superior, Edgewater, Greenwood Village, Cherry Hills Village) shipped 2026-11-11. Glendale shipped 2026-11-18. Federal Heights shipped 2026-12-10. Further candidates: Sheridan needs verifiable official City event sources (its parks are South Suburban) |
 | Western Slope | Fruita, Palisade, Montrose, Rifle, Glenwood Springs | Shipped 2026-10-21. Carbondale shipped 2026-11-18. Basalt shipped 2026-12-16. Further candidates: Delta (only recreation center rentals verified as of 2026-12-10; needs park/event rules), New Castle (official site still returned a bot check to fetches 2026-12-16; retry), Grand Junction hub upgrade |
+| Mountain & Resort Corridor | Aspen, Vail, Avon, Breckenridge, Frisco | Shipped 2026-12-23. Dillon, Silverthorne, Eagle, Gypsum and Snowmass Village shipped 2026-12-30. Further candidates to scope: Steamboat Springs and Winter Park (official special event pages found 2026-12-30), Minturn (only Town code and economic development pages checked), Granby, Crested Butte, Telluride |
 
 ---
 
@@ -692,6 +716,8 @@ These are known issues, deliberately left out of Batch 1. Fix them in separate, 
   checklists and FAQs.
 
 **Images and brand**
+
+- Pending 2026-12-30: heroes for dillon-co, silverthorne-co, eagle-co, gypsum-co, snowmass-village-co and the two 2026-12-30 guides (no image generation tool in the unattended run). Generate to hero-image-style.md, add locationImages entries and guide heroImage fields.
 
 - Done 2026-12-16: heroes for fort-lupton-co, eaton-co, lyons-co, nederland-co, basalt-co and both 2026-12-16 guides
   shipped in a same-day follow-up commit.

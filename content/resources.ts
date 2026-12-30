@@ -4989,4 +4989,354 @@ export const resources: ResourceArticle[] = [
       "secondaryHref": "/locations"
     }
   },
+  {
+    "title": "Weddings and Group Events on Colorado National Forest Land: Permits, Group Size and Rentals",
+    "slug": "colorado-national-forest-wedding-event-permit-guide",
+    "excerpt": "When a wedding, reunion or gathering on national forest land in Colorado needs a Forest Service permit, how the 75-person rule works, and what it means for chairs, arches and tents.",
+    "category": "Permits",
+    "stateCode": "CO",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "metaTitle": "Colorado National Forest Wedding & Event Permits | Event Rental Finder",
+    "metaDescription": "Plan a wedding or group event on Colorado national forest land: the 75-person group use rule, commercial events, props like chairs and arches, and delivery logistics.",
+    "h1": "Weddings and Group Events on Colorado National Forest Land: Permits, Group Size and Rentals",
+    "topicCategorySlug": "wedding-rentals",
+    "intro": [
+      "Plenty of Colorado mountain weddings, reunions and celebrations happen on national forest land, at a designated site such as a group campground or overlook or at a quieter spot near a mountain town. The Forest Service allows these events, but group size, location, commercial activity and the equipment you bring can each trigger a permit.",
+      "This guide covers the federal rule, how Colorado forests apply it, and how it affects a rental order. Rules differ by forest and ranger district, so treat it as a starting point and confirm the details with the district that manages your site."
+    ],
+    "sections": [
+      {
+        "id": "group-use-rule",
+        "heading": "The 75-Person Group Use Rule",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Federal special use regulations (36 CFR 251.51) define group use as an activity on National Forest System land that involves 75 or more people, either as participants or spectators. The Arapaho and Roosevelt National Forests tell event planners that group use events require a permit, and that an event under 75 people still needs one if it's commercial."
+          },
+          {
+            "type": "table",
+            "rows": [
+              {
+                "label": "Group use",
+                "value": "75 or more people, counting participants and spectators. A permit is required."
+              },
+              {
+                "label": "Commercial use",
+                "value": "An entry or participation fee is charged, or the main purpose is selling a good or service. A permit is required at any group size."
+              },
+              {
+                "label": "Noncommercial, under 75",
+                "value": "May not need a permit, depending on the location and the risk of resource damage."
+              },
+              {
+                "label": "Processing fees",
+                "value": "The Pike-San Isabel National Forests note that no processing or monitoring fee is charged for noncommercial group use applications."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "text": "The definition counts spectators as well as participants, so a ceremony that draws extra family or onlookers can pass 75 even when the invitation list doesn't."
+          }
+        ]
+      },
+      {
+        "id": "props-and-rentals",
+        "heading": "Chairs, Arches, Tents and Other Props",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Equipment is where many small events cross into permit territory. The Arapaho and Roosevelt National Forests say events involving props of any kind require a permit and come with other restrictions, and they name tents, lighting, chairs and tables as props that typically need one. Their wedding FAQ adds that people taking photos on the forest may not alter the environment with fences, altars or stages."
+          },
+          {
+            "type": "paragraph",
+            "text": "Designated sites can work differently. On the same forests, group campsites are built for heavy use, so if an event stays within 75 people and the site's maximum occupancy and poses no risk of resource damage, caterers and chair deliveries count as part of the noncommercial group use and don't need a separate permit. Over 75 people, a permit is needed wherever the site allows the event at all."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Hay bales and similar props must be certified weed-free on the Arapaho and Roosevelt.",
+              "Weddings and events aren't permitted along Highway 5 or at developed sites on Mount Blue Sky.",
+              "Wilderness, the Arapaho National Recreation Area, the Cache la Poudre and other designated areas may require a permit, and group size is restricted in wilderness."
+            ]
+          },
+          {
+            "type": "callout",
+            "text": "Before ordering rental chairs or an arch for a forest site, ask the ranger district whether props are allowed at that location and whether the rental company's delivery needs its own authorization."
+          }
+        ]
+      },
+      {
+        "id": "site-limits",
+        "heading": "Site Limits Near Mountain Towns",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Some popular sites have their own caps. The Town of Dillon notes that Sapphire Point, above Dillon Reservoir, is operated by the U.S. Forest Service as a non-exclusive day-use area for small events of up to 35 people, that reserving it doesn't close it to other visitors, and that weddings there need a valid Forest Service permit. See the [Dillon event rental page](/locations/dillon-co) for the Town-run alternatives nearby."
+          },
+          {
+            "type": "paragraph",
+            "text": "On the White River National Forest, a forest order for the Eagle-Holy Cross Ranger District limits group size at several sites unless a special use authorization exempts the group. The order runs through December 31, 2028."
+          },
+          {
+            "type": "table",
+            "rows": [
+              {
+                "label": "Yeoman Park",
+                "value": "10 people per group, May 21 to November 22"
+              },
+              {
+                "label": "Mount of the Holy Cross Overlook",
+                "value": "40 people per group, June 21 to November 22"
+              },
+              {
+                "label": "Piney designated dispersed sites",
+                "value": "15 people per group, June 21 to November 22"
+              },
+              {
+                "label": "Homestake Creek drainage",
+                "value": "40 people, May 21 to November 22"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "commercial-and-vendors",
+        "heading": "Commercial Events, Vendors and Insurance",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The White River National Forest treats a use as commercial when an entry or participation fee is charged or the main purpose is selling a good or service, regardless of profit. Fees that only cover actual event expenses, with any excess returned to participants, can keep a use noncommercial. Businesses that deliver outfitted gear for a fee need their own authorization, and permit holders must carry liability insurance that names the United States as an additional insured."
+          },
+          {
+            "type": "paragraph",
+            "text": "For weddings, the Arapaho and Roosevelt say photographers, caterers and other businesses involved may need their own permits depending on the situation. A wedding photographer at a small ceremony doesn't need a permit when the photos are for friends and family and aren't resold or used commercially. Ask each vendor early whether they already hold the authorization your site requires."
+          }
+        ]
+      },
+      {
+        "id": "timing-and-access",
+        "heading": "Timing, Roads and Season",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Start early. The Arapaho and Roosevelt list six months to a year for a permit, and for temporary recreation events and outfitting they ask for summer proposals by February 15. They also say the forest isn't accepting temporary permit applications for the 2026/2027 winter season."
+          },
+          {
+            "type": "paragraph",
+            "text": "Access affects deliveries. The same forest says most of its roads are closed by snow and hazardous conditions from November 15 to June 15, and the vehicles allowed vary by road under its Motor Vehicle Use Maps. Confirm that a rental truck can legally and physically reach the site before you book heavy items, and keep a town park or pavilion in mind as a backup; the [mountain town booking season guide](/resources/colorado-mountain-town-venue-booking-season-guide) covers when those open."
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Identify which national forest and ranger district manages the site.",
+              "Count everyone expected, including spectators, against the 75-person threshold.",
+              "List every prop (chairs, arch, tables, tent, lighting) and ask whether each is allowed.",
+              "Ask each vendor whether they need their own Forest Service authorization.",
+              "Check road status and vehicle rules for delivery trucks and guest parking.",
+              "Hold a backup site in case the permit or the location doesn't work out."
+            ]
+          }
+        ]
+      }
+    ],
+    "relatedHeading": "Related Mountain Planning Guides",
+    "relatedResourceSlugs": [
+      "colorado-mountain-high-altitude-event-rental-guide",
+      "colorado-wedding-rental-checklist",
+      "colorado-event-fire-restrictions-guide",
+      "colorado-mountain-town-venue-booking-season-guide"
+    ],
+    "relatedCategorySlugs": [
+      "wedding-rentals",
+      "table-chair-rentals",
+      "tent-rentals"
+    ],
+    "cta": {
+      "heading": "Plan a Mountain Ceremony",
+      "description": "Compare wedding rentals, ceremony chairs and tents for Colorado mountain towns, and check local rules before you book.",
+      "primaryLabel": "Browse Wedding Rentals",
+      "primaryHref": "/categories/wedding-rentals",
+      "secondaryLabel": "Explore Colorado Locations",
+      "secondaryHref": "/locations"
+    }
+  },
+  {
+    "title": "Booking Parks and Pavilions in Colorado Mountain Towns: Opening Days, Seasons and Blackout Dates",
+    "slug": "colorado-mountain-town-venue-booking-season-guide",
+    "excerpt": "Many mountain town pavilions open for reservations on a set morning, close for winter or block holidays and concert days. Here's how those calendars work in Summit, Eagle and Pitkin County towns.",
+    "category": "Permits",
+    "stateCode": "CO",
+    "publishedAt": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "metaTitle": "Colorado Mountain Town Pavilion Booking Seasons | Event Rental Finder",
+    "metaDescription": "When Colorado mountain town parks and pavilions open for booking: reservation opening days, summer-only seasons, winterized buildings, holiday blackouts and booking windows.",
+    "h1": "Booking Parks and Pavilions in Colorado Mountain Towns: Opening Days, Seasons and Blackout Dates",
+    "topicCategorySlug": "party-rentals",
+    "intro": [
+      "In Colorado's mountain towns, the venue calendar often decides the rental order. Many Town pavilions can be reserved only in summer, some open for booking on one specific morning, and winterized buildings lose water or close to renters entirely.",
+      "The examples below come from Town sources in Summit, Eagle and Pitkin counties. Each town sets its own dates and can change them, so check the current season's rules before you put down a rental deposit."
+    ],
+    "sections": [
+      {
+        "id": "summer-seasons",
+        "heading": "Summer-Only Reservation Seasons",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Several towns take pavilion reservations only in the warmer months and leave the shelters open to the public the rest of the year."
+          },
+          {
+            "type": "table",
+            "rows": [
+              {
+                "label": "Dillon, Marina Park Pavilion",
+                "value": "Reservable May 1 to September 30; free and first come, first served from October 1 to April 30."
+              },
+              {
+                "label": "Silverthorne, park pavilions",
+                "value": "Rentals April through October, capped at 20 people per pavilion."
+              },
+              {
+                "label": "Gypsum, Town facility interiors",
+                "value": "Available May through mid-October; the buildings are winterized for the cold months."
+              },
+              {
+                "label": "Eagle, Brush Creek Pavilion",
+                "value": "No set season; bookings follow residency-based windows, and the Town describes the barn and lawn setting as usable nearly any time of year."
+              }
+            ]
+          },
+          {
+            "type": "callout",
+            "text": "A shelter that's open to the public in the off-season can't be held for your group, so an October or April party at one of these sites has no guaranteed space."
+          }
+        ]
+      },
+      {
+        "id": "opening-days",
+        "heading": "Reservation Opening Days and Booking Windows",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Some calendars open on a fixed date. Dillon opens Marina Park Pavilion reservations at 9 a.m. in early May (May 3 for the 2027 season), books them first come, first served through its Amilia system, makes no exceptions for earlier requests and doesn't refund them. Other towns use rolling windows."
+          },
+          {
+            "type": "table",
+            "rows": [
+              {
+                "label": "Dillon",
+                "value": "Opens each May at 9 a.m.; reservations are non-refundable."
+              },
+              {
+                "label": "Silverthorne park pavilions",
+                "value": "At least one week and no more than three months ahead; cancel a week out for a full refund."
+              },
+              {
+                "label": "Eagle, Brush Creek Pavilion",
+                "value": "Residents up to one year ahead, non-residents six months; deposit due within 48 hours of the inquiry."
+              },
+              {
+                "label": "Gypsum Town facilities",
+                "value": "Applications due 60 days ahead and not reviewed more than six months out."
+              },
+              {
+                "label": "Snowmass Village special events",
+                "value": "Pre-application at least 60 days ahead, reviewed in 5 to 10 business days."
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Once the venue confirms, ask rental companies about their own lead times for peak summer weekends. The [booking timeline guide](/resources/colorado-event-rental-booking-timeline) covers working back from permit deadlines."
+          }
+        ]
+      },
+      {
+        "id": "blackouts",
+        "heading": "Holiday and Event Blackout Dates",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Even in season, some dates are off the table."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Dillon doesn't rent the Marina Park Pavilion on Memorial Day, July 4, Labor Day or any day with a concert at the Dillon Amphitheater, and concert days bring paid parking and extra noise nearby.",
+              "Frisco says most Town-owned parks and facilities aren't available for rental on major holidays such as Memorial Day, the 4th of July and Labor Day.",
+              "Silverthorne's North Pond Park pavilion rents only on Fridays and Saturdays.",
+              "The Silverthorne Pavilion holds one event per day, and a free date hold has to be confirmed within 48 hours if another party challenges it."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Check these before invitations go out. Town pages for [Dillon](/locations/dillon-co), [Silverthorne](/locations/silverthorne-co) and [Frisco](/locations/frisco-co) list the details."
+          }
+        ]
+      },
+      {
+        "id": "shoulder-season",
+        "heading": "Shoulder Season: Water, Power and Winterized Buildings",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Spring and fall dates can look open while utilities are off. Dillon says running water at Marina Park may not be available before late May or after early September because park water is shut off for spring, fall and winter. Gypsum's indoor areas are rentable only May through mid-October because they're winterized."
+          },
+          {
+            "type": "paragraph",
+            "text": "For a shoulder-season date, ask the venue which utilities will be on, then plan rentals around the answer: handwashing stations if water is off, a generator if there are no usable outlets, and tent heaters where fire rules allow them. The [generator and power guide](/resources/colorado-event-generator-power-guide) and [tent heater guide](/resources/colorado-event-tent-heater-guide) cover the permit side."
+          },
+          {
+            "type": "callout",
+            "text": "Fire restrictions change with conditions. Eagle, for example, posts Stage 1 and Stage 2 restrictions, and Stage 2 bans open flames outdoors, including charcoal grills. Check the current stage the week of the event."
+          }
+        ]
+      },
+      {
+        "id": "forest-sites",
+        "heading": "Forest Service Sites Run on Their Own Calendars",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Scenic sites near town are often on national forest land with separate rules. On the White River National Forest, seasonal group-size limits at several Eagle-Holy Cross Ranger District sites run from May or June through November 22, and the Arapaho and Roosevelt National Forests ask for summer temporary-event proposals by February 15. See the [national forest wedding and event permit guide](/resources/colorado-national-forest-wedding-event-permit-guide)."
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Write down the venue's reservation opening date and time for your season.",
+              "Check holiday and concert blackouts before sending invitations.",
+              "Ask which utilities are on for spring or fall dates.",
+              "Confirm rental delivery windows fit the venue's access hours.",
+              "Keep a covered or indoor backup for shoulder-season weather."
+            ]
+          }
+        ]
+      }
+    ],
+    "relatedHeading": "Related Booking and Mountain Guides",
+    "relatedResourceSlugs": [
+      "colorado-park-pavilion-reservation-guide",
+      "colorado-event-rental-booking-timeline",
+      "colorado-mountain-high-altitude-event-rental-guide",
+      "colorado-national-forest-wedding-event-permit-guide"
+    ],
+    "relatedCategorySlugs": [
+      "tent-rentals",
+      "table-chair-rentals",
+      "restroom-trailer-rentals"
+    ],
+    "cta": {
+      "heading": "Plan Around the Venue Calendar",
+      "description": "Compare tents, tables, chairs and restrooms for Colorado mountain towns once your park or pavilion date is set.",
+      "primaryLabel": "Explore Colorado Locations",
+      "primaryHref": "/locations",
+      "secondaryLabel": "Browse Table & Chair Rentals",
+      "secondaryHref": "/categories/table-chair-rentals"
+    }
+  },
 ];

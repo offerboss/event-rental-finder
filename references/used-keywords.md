@@ -1,6 +1,6 @@
 # ERF Used Keywords Tracker
 
-Last updated: 2026-12-16 (Fort Lupton, Eaton, Lyons, Nederland, Basalt; delivery and setup rules guide; fire restrictions guide)
+Last updated: 2026-12-30 (Dillon, Silverthorne, Eagle, Gypsum, Snowmass Village; national forest wedding and event permit guide; mountain town booking season guide)
 
 Track the primary keyword for each live page so new pages don't cannibalize existing ones. Before you target a new
 keyword, check this file. When a page goes live, log it here.
@@ -418,3 +418,10 @@ None right now.
 | /locations/frisco-co | event rentals frisco co | 2026-12-23 |
 | /resources/colorado-event-noise-curfew-guide | colorado event noise ordinances amplified sound permits | 2026-12-23 |
 | /resources/colorado-mountain-high-altitude-event-rental-guide | colorado mountain high altitude event rentals | 2026-12-23 |
+| /locations/dillon-co | event rentals dillon co | 2026-12-30 |
+| /locations/silverthorne-co | event rentals silverthorne co | 2026-12-30 |
+| /locations/eagle-co | event rentals eagle co | 2026-12-30 |
+| /locations/gypsum-co | event rentals gypsum co | 2026-12-30 |
+| /locations/snowmass-village-co | event rentals snowmass village co | 2026-12-30 |
+| /resources/colorado-national-forest-wedding-event-permit-guide | colorado national forest wedding permit | 2026-12-30 |
+| /resources/colorado-mountain-town-venue-booking-season-guide | colorado mountain town pavilion booking season | 2026-12-30 |

@@ -4033,7 +4033,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "glenwood-springs-co",
     county: "Garfield County",
-    nearbyCities: ["rifle-co", "carbondale-co", "basalt-co", "vail-co", "avon-co"],
+    nearbyCities: ["rifle-co", "carbondale-co", "basalt-co", "vail-co", "avon-co", "gypsum-co"],
     metaDescription:
       "Plan event rentals in Glenwood Springs, CO: tents, tables and chairs, party rentals, sound and restrooms, plus the Parks and Recreation Facility Use Permit, tent weight rules, fire permits, liquor and security requirements and neighbor notices.",
     heroSupportingCopy:
@@ -6275,7 +6275,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "carbondale-co",
     county: "Garfield County",
-    nearbyCities: ["glenwood-springs-co", "rifle-co", "basalt-co", "aspen-co"],
+    nearbyCities: ["glenwood-springs-co", "rifle-co", "basalt-co", "aspen-co", "snowmass-village-co"],
     metaDescription: "Plan event rentals in Carbondale, CO: park weddings at Sopris, Triangle, Gianinetti and Miners parks, written approval for tents, bounce houses only at Sopris Park, 30-day permits for music, and Carbondale fire tent permits.",
     heroSupportingCopy: "Compare event rental options for Carbondale, from tents, tables and chairs to sound, staging and bounce houses for park weddings, shelter parties, ranch receptions and community events.",
     heroTagline: "Carbondale markets its parks for weddings, but the rules are tight: tents need written approval, everything is hand-carried across the grass, commercially rented bounce houses go only in Sopris Park, and there's no weekend trash pickup.",
@@ -8093,7 +8093,7 @@ export const locations: Location[] = [
     stateCode: "CO",
     slug: "basalt-co",
     county: "Eagle and Pitkin Counties",
-    nearbyCities: ["carbondale-co", "glenwood-springs-co", "aspen-co"],
+    nearbyCities: ["carbondale-co", "glenwood-springs-co", "aspen-co", "snowmass-village-co"],
     metaDescription: "Plan event rentals in Basalt, CO: park shelter and stage reservations 14 days ahead, a Special Event Activity permit for 50+ guests, amplified sound, staking or tents over 400 sq ft, four 10x10 pop-ups without review, and a 45-day filing.",
     heroSupportingCopy: "Compare event rental options for Basalt, from pop-up canopies, tables and chairs to tents, staging and restrooms for shelter parties, riverside weddings, concerts and community events.",
     heroTagline: "Basalt rewrote its park rules in 2026: a park shelter or stage can be reserved 14 days ahead, but 50 guests, amplified sound, staked tents or anything over four 10x10 pop-ups turns the booking into a Special Event Activity permit.",
@@ -8211,7 +8211,8 @@ export const locations: Location[] = [
       "basalt-co",
       "carbondale-co",
       "glenwood-springs-co",
-      "vail-co"
+      "vail-co",
+      "snowmass-village-co"
     ],
     "metaDescription": "Plan event rentals in Aspen, CO: City Park Use Permits (4 hours, 100 guests, max four 10x10 weighted pop-ups), Special Event rules, and Aspen Fire tent permits over 400 sq ft.",
     "heroSupportingCopy": "Compare event rental options for Aspen, from weighted canopies, banquet tables and folding chairs to commercial frame tents, lighting, staging and restroom trailers for park gatherings, mountain weddings and public festivals.",
@@ -8310,7 +8311,8 @@ export const locations: Location[] = [
       "avon-co",
       "frisco-co",
       "breckenridge-co",
-      "glenwood-springs-co"
+      "glenwood-springs-co",
+      "eagle-co"
     ],
     "metaDescription": "Plan event rentals in Vail, CO: 45-day Special Event Permits, Donovan Pavilion 200-guest rules, Vail Fire permits for tents over 400 sq ft, and amplified sound permits.",
     "heroSupportingCopy": "Compare event rental options for Vail, from commercial tents, banquet tables and dance floors to staging, AV, lighting and restroom trailers for mountain weddings, corporate retreats and village festivals.",
@@ -8408,7 +8410,9 @@ export const locations: Location[] = [
       "vail-co",
       "glenwood-springs-co",
       "frisco-co",
-      "breckenridge-co"
+      "breckenridge-co",
+      "eagle-co",
+      "gypsum-co"
     ],
     "metaDescription": "Plan event rentals in Avon, CO: Harry A. Nottingham Park & Avon Pavilion venues, 50-guest park permit threshold, Chapter 5.24 outdoor sound curfews, and Eagle River Fire rules.",
     "heroSupportingCopy": "Compare event rental options for Avon, from pop-up canopies, lakeside banquet seating and portable stages to lighting, AV and restroom trailers for Nottingham Park concerts, weddings and community gatherings.",
@@ -8505,7 +8509,9 @@ export const locations: Location[] = [
     "nearbyCities": [
       "frisco-co",
       "vail-co",
-      "avon-co"
+      "avon-co",
+      "dillon-co",
+      "silverthorne-co"
     ],
     "metaDescription": "Plan event rentals in Breckenridge, CO: 90-day SEPA permits (150-day pre-app for Tier 2/3), Carter Park Pavilion rules, and Red, White & Blue Fire's 40-lb tent weight policy.",
     "heroSupportingCopy": "Compare event rental options for Breckenridge, from wind-weighted frame tents, farm tables and cross-back chairs to staging, dance floors and restroom trailers for high-alpine weddings, Carter Park gatherings and town festivals.",
@@ -8602,7 +8608,9 @@ export const locations: Location[] = [
     "nearbyCities": [
       "breckenridge-co",
       "vail-co",
-      "avon-co"
+      "avon-co",
+      "dillon-co",
+      "silverthorne-co"
     ],
     "metaDescription": "Plan event rentals in Frisco, CO: Historic Park & Frisco Bay Marina reservations, weight-only turf rules (no stakes or vehicles on grass), and 45-day Special Event Permits.",
     "heroSupportingCopy": "Compare event rental options for Frisco, from weighted frame tents, banquet seating and ceremony chairs to portable staging, lighting and restrooms for Dillon Reservoir weddings, Historic Park gatherings and Main Street festivals.",
@@ -8686,6 +8694,548 @@ export const locations: Location[] = [
         {
           "question": "Can we reserve a Frisco park or Marina space on a summer holiday weekend?",
           "answer": "Usually not. The Town of Frisco notes that most Town-owned parks and facilities are not available for rental on major holidays including Memorial Day, the 4th of July and Labor Day."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Dillon",
+    "state": "Colorado",
+    "stateCode": "CO",
+    "slug": "dillon-co",
+    "county": "Summit County",
+    "nearbyCities": [
+      "frisco-co",
+      "silverthorne-co",
+      "breckenridge-co"
+    ],
+    "metaDescription": "Plan Dillon, CO event rentals: the Marina Park Pavilion's May-September season and 90-person cap, 60-day Special Event Permits and Summit Fire tent rules.",
+    "heroSupportingCopy": "Compare event rental options for Dillon, from weighted canopies, banquet tables and chairs to lighting, staging and portable restrooms for Marina Park Pavilion parties, reservoir-side ceremonies and Town events.",
+    "heroTagline": "Dillon's Marina Park Pavilion takes reservations only from May through September and holds 90 people. Any event open to the public on Town property needs a Special Event Permit filed 60 days ahead.",
+    "categoriesIntro": "Explore the rental categories Dillon hosts use for pavilion receptions, reservoir-side ceremonies, reunions and Town-permitted community events.",
+    "localIntro": [
+      "Dillon sits on the north shore of Dillon Reservoir in Summit County, where the Town runs Marina Park, the Marina Park Pavilion and the Dillon Amphitheater. Rental companies based elsewhere in Summit County or along I-70 may deliver to Dillon addresses, but service areas, mountain delivery fees and setup terms are set by each company, so confirm them before you book.",
+      "The Town's main private-event space is the Marina Park Pavilion. It can be reserved for full or half days from May 1 to September 30, holds a maximum of 90 people, and has four 4-plex electrical outlets, charcoal grills and ADA restrooms. Reservations for each season open in early May at 9 a.m. on a first-come, first-served basis (the Town lists May 3, 2027 for next season), are booked through the Amilia system and are non-refundable. The pavilion isn't rented on Memorial Day, July 4, Labor Day or any day with a concert at the Dillon Amphitheater, and from October through April it stays open to the public without reservations. The Town also notes that park water may be off before late May and after early September.",
+      "A wedding, reunion or birthday at the pavilion doesn't need a Special Event Permit unless alcohol will be sold or the event disrupts traffic or public rights-of-way. Anything open to the public on Town property does, as do paid-participation events, fundraisers and commercial filming. The application goes to the Events and Recreation Department at least 60 days before the event, and Police, Public Works and Administration review it. The Town asks applicants to think through amplified sound, activity after 10 p.m., alcohol and food service, temporary tents, portable restrooms, parking, road closures and access to power before applying.",
+      "Other agencies can be involved. The Town lists the Dillon Reservoir Recreation Committee, the U.S. Forest Service, CDOT, Colorado State Patrol, county environmental health for food and drink, Summit County government and the fire department for tents, open flames and fireworks. Summit Fire & EMS lists Dillon in its service area, and its 2026 Tent & Event Checklist asks for a site map showing tent sizes, exits, emergency access, generators and heaters, plus at least 40 pounds of weight on every tent and canopy leg."
+    ],
+    "useCases": {
+      "heading": "Dillon Event Setups and the Rules Behind Them",
+      "intro": "How Town rules shape common Dillon rental orders.",
+      "items": [
+        {
+          "title": "Marina Park Pavilion Receptions",
+          "description": "With a 90-person cap and outlets under the roof, the pavilion suits receptions and rehearsal dinners that need linens, centerpieces, string lighting and a few extra tables. Vehicles aren't allowed in the park, so rentals have to be carried or carted in from the lot. The Town recommends a full-day booking when setup is extensive.",
+          "categorySlug": "wedding-rentals"
+        },
+        {
+          "title": "Reunions and Birthday Cookouts",
+          "description": "Pavilion parties can use the built-in charcoal grills when fire restrictions allow, but personal grills aren't permitted under the pavilion and food trucks aren't allowed there. Extra folding tables, chairs and shade canopies fill out the picnic tables. The [park pavilion guide](/resources/colorado-park-pavilion-reservation-guide) covers common gap-filling rentals.",
+          "categorySlug": "table-chair-rentals"
+        },
+        {
+          "title": "Public Festivals and Fundraisers",
+          "description": "Events open to the public, ticketed or collecting donations run through the 60-day Special Event Permit. Orders often add a stage, vendor canopies, barricades and restrooms, and each piece feeds into the Town's review of sound, power, parking and road closures.",
+          "categorySlug": "stage-rentals"
+        },
+        {
+          "title": "Sound Near the Amphitheater",
+          "description": "Summer concerts at the Dillon Amphitheater bring traffic, paid parking and higher noise around Marina Park. If your event needs amplified sound or runs past 10 p.m., raise it in the permit application, and read the [noise and curfew guide](/resources/colorado-event-noise-curfew-guide) before booking speakers.",
+          "categorySlug": "av-lighting-rentals"
+        },
+        {
+          "title": "Restrooms at a Shared Site",
+          "description": "The pavilion's restrooms are shared with the park, marina and amphitheater, and the Town says the pavilion may not suit a private, intimate event. Portable restrooms are one of the items the Town asks public-event applicants to plan for.",
+          "categorySlug": "restroom-trailer-rentals"
+        },
+        {
+          "title": "Small Ceremonies at Sapphire Point",
+          "description": "Sapphire Point is run by the U.S. Forest Service, not the Town. Dillon's FAQ describes it as a non-exclusive day-use area for small events of up to 35 people and says weddings there need a Forest Service permit. See the [national forest wedding and event permit guide](/resources/colorado-national-forest-wedding-event-permit-guide) before ordering chairs or an arch."
+        }
+      ]
+    },
+    "considerations": {
+      "heading": "Dillon Rules to Check Before You Order",
+      "intro": "Confirm these Town of Dillon and Summit Fire & EMS details before signing a rental contract.",
+      "items": [
+        "Pavilion season: reservations run May 1 to September 30 only, open each May at 9 a.m., and are non-refundable. Holidays and Amphitheater concert days are blocked.",
+        "Capacity and power: the Marina Park Pavilion holds 90 people and has four 4-plex outlets. Ask your rental company about power draw before adding heaters, lighting or AV.",
+        "Park access: no vehicles in the park, no food trucks at the pavilion and no personal grills under it. Parks are day-use only, from sunrise to one hour after sunset.",
+        "Special Event Permit: due at least 60 days ahead for anything open to the public on Town property, fundraisers, paid events and commercial filming. A private pavilion event needs one only for alcohol sales or traffic impacts.",
+        "Summit Fire & EMS tent and event plans: a site map with every tent's square footage and use, exits, emergency access, generators, heaters and extinguishers; 40 pounds of weight per tent or canopy leg; and crowd managers once attendance reaches 500 (unfenced outdoor events under 1,000 are exempt).",
+        "Drones and off-limits sites: drone use needs a Town UAV permit, and the Town doesn't rent Point Dillon for events."
+      ],
+      "disclaimer": "Reservation dates, fees and agency requirements are set by the Town of Dillon and Summit Fire & EMS and can change by season. The Town's permit page still names Lake Dillon Fire Rescue for tent review; Summit Fire & EMS lists Dillon in its service area. Confirm current details with the Events and Recreation Department before you book.",
+      "closing": "For anchoring at altitude, see the [mountain high-altitude rental guide](/resources/colorado-mountain-high-altitude-event-rental-guide). For reservation seasons across Summit, Eagle and Pitkin County towns, see the [mountain town booking season guide](/resources/colorado-mountain-town-venue-booking-season-guide)."
+    },
+    "checklist": {
+      "heading": "Dillon Event Rental Checklist",
+      "intro": "Work through these before you confirm an order.",
+      "items": [
+        "Note the pavilion's opening day and time for your season, and set up an Amilia account before reservations open.",
+        "Check the Dillon Amphitheater calendar so your date doesn't land on a concert day, when the pavilion can't be reserved and nearby parking is paid.",
+        "Book a full day instead of a half day if tables, linens and décor need a long setup.",
+        "Ask the rental company how equipment will get from the parking lot to the pavilion, since vehicles can't enter the park.",
+        "If the event is public or sells alcohol, file the Special Event Permit 60 days out and add Summit Fire & EMS tent plans to the timeline.",
+        "For dates before late May or after early September, confirm whether park water is on before planning catering or handwashing."
+      ]
+    },
+    "faqs": {
+      "heading": "Dillon Event Rental FAQs",
+      "items": [
+        {
+          "question": "Can I reserve the Marina Park Pavilion in October?",
+          "answer": "No. Reservations are available only from May 1 to September 30. From October 1 to April 30 the pavilion stays free and open to the public on a first-come, first-served basis."
+        },
+        {
+          "question": "Does a private wedding at the pavilion need a Special Event Permit?",
+          "answer": "Usually not. The Town requires a Marina Park Pavilion reservation application, and a Special Event Permit only if you plan to sell alcohol or expect to disrupt traffic or public rights-of-way."
+        },
+        {
+          "question": "How many guests can the Marina Park Pavilion hold?",
+          "answer": "The Town lists a maximum capacity of 90 people."
+        },
+        {
+          "question": "Can a food truck cater at the pavilion?",
+          "answer": "No. The Town says food trucks aren't allowed at the Marina Park Pavilion, and personal grills aren't allowed under it. The built-in charcoal grills can be used when fire restrictions permit."
+        },
+        {
+          "question": "Can we hold a ceremony at Sapphire Point?",
+          "answer": "Sapphire Point is operated by the U.S. Forest Service, not the Town. Dillon says it's a non-exclusive day-use area for small events of up to 35 people and that weddings there need a valid Forest Service permit."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Silverthorne",
+    "state": "Colorado",
+    "stateCode": "CO",
+    "slug": "silverthorne-co",
+    "county": "Summit County",
+    "nearbyCities": [
+      "dillon-co",
+      "frisco-co",
+      "breckenridge-co"
+    ],
+    "metaDescription": "Plan Silverthorne, CO event rentals: Silverthorne Pavilion capacity and décor rules, 20-person park pavilions, 50-person Special Event Permits and Summit Fire tent checklists.",
+    "heroSupportingCopy": "Compare event rental options for Silverthorne, from outdoor ceremony chairs, arches and lighting to canopies, staging and restrooms for Pavilion weddings, Blue River park parties and Town-permitted events.",
+    "heroTagline": "The Town-run Silverthorne Pavilion supplies indoor tables and chairs but not outdoor ceremony seating, and the Town's park pavilions cap groups at 20. Outdoor events of 50 or more on Town property need a Special Event Permit.",
+    "categoriesIntro": "Explore the rental categories Silverthorne hosts use for Pavilion weddings, small park pavilion parties, riverside gatherings and permitted community events.",
+    "localIntro": [
+      "Silverthorne sits along the Blue River and I-70 at the north end of Summit County. Event rental companies serving Summit County may deliver here; delivery areas, mountain travel charges and setup policies vary by provider, so confirm them directly.",
+      "The Town operates the Silverthorne Pavilion at 400 Blue River Parkway, a wedding and event venue that holds one event per day. The venue lists a seated capacity of 275 guests and an outdoor ceremony site that seats about 175. Its package includes a 10-hour rental, use and setup of the indoor tables and chairs, a prep kitchen, basic indoor sound and an outdoor patio with a fireplace, but the venue says it doesn't provide outdoor ceremony seating and refers couples to rental companies. Glitter and rice aren't allowed, nothing can be tacked, nailed or taped to the walls, and there are no required vendors. Dogs are welcome at the outdoor ceremony site and on the patio but not inside.",
+      "Town parks offer smaller options. Pavilions and warming huts at Rainbow Park, Trent Park and Maryland Creek Park, plus North Pond Park on Fridays and Saturdays, can be reserved April through October, between one week and three months ahead, and each rental is capped at 20 people. Amenities differ by site: some have power and others have none, some let you bring your own grill with a catch pan, and beer or wine is allowed only with a signed alcohol policy for up to two hours. Glass is prohibited.",
+      "Larger outdoor events need a Special Event Permit when they're on Town property and expected to draw 50 or more people. The Town says amplified sound, activity after 10 p.m., alcohol and food, vendor sales, temporary tents and signage, portable restrooms and extra street parking can also trigger one. Summit Fire & EMS, which issues permits with Silverthorne's community development department, uses a 2026 Tent & Event Checklist that calls for a site map, 40 pounds of weight on each tent and canopy leg, and fire extinguishers mounted every 75 feet."
+    ],
+    "useCases": {
+      "heading": "Silverthorne Venues and What to Rent",
+      "intro": "What the Town supplies, and what usually comes from a rental company.",
+      "items": [
+        {
+          "title": "Outdoor Ceremonies at the Pavilion",
+          "description": "Because the Pavilion doesn't supply outdoor ceremony seating, couples using the outdoor site (about 175 seated) typically rent ceremony chairs, an arch or backdrop and aisle décor. Skip glitter and rice, which the venue prohibits.",
+          "categorySlug": "wedding-rentals"
+        },
+        {
+          "title": "Pavilion Receptions with Added Lighting",
+          "description": "Indoor tables, chairs and basic sound come with the venue, so outside rentals tend to be uplighting, specialty linens or DJ equipment. Ask the Pavilion about its own optional add-ons first so nothing gets double-booked, and plan freestanding décor, since walls can't take tacks, nails or tape.",
+          "categorySlug": "av-lighting-rentals"
+        },
+        {
+          "title": "Small Park Pavilion Parties",
+          "description": "Park pavilion bookings top out at 20 people, so a couple of folding tables, chairs and a canopy usually cover it. Find out if your pavilion has power before ordering anything that plugs in.",
+          "categorySlug": "table-chair-rentals"
+        },
+        {
+          "title": "Permitted Community Events",
+          "description": "Outdoor events of 50 or more on Town property need a Special Event Permit, and stages, vendor canopies, sound and portable restrooms are all part of the Town's review. Summit Fire & EMS wants every tent on the site map with its size and use.",
+          "categorySlug": "stage-rentals"
+        },
+        {
+          "title": "House Parties That Spill Into the Street",
+          "description": "When guests will park on Town right-of-way, the Silverthorne Police Department issues residential parking permits for short-term functions on weekdays between 8 a.m. and 5 p.m. Vehicles must park off-pavement, on the same side of the street and facing the same direction.",
+          "categorySlug": "party-rentals"
+        },
+        {
+          "title": "Catering Tents and Food Trucks",
+          "description": "Summit Fire & EMS requires cooking vendors to carry a 2A:10BC extinguisher, plus a Class K unit when cooking produces grease-laden vapors, and mobile food vendors must show a current report or QR code from the state's mobile vehicle system. The [food vendor guide](/resources/colorado-event-food-vendor-guide) covers health permits.",
+          "categorySlug": "tent-rentals"
+        }
+      ]
+    },
+    "considerations": {
+      "heading": "Silverthorne Rules to Confirm",
+      "intro": "Check these Town and fire district details before you sign with a rental company.",
+      "items": [
+        "One event per day at the Silverthorne Pavilion. A date hold needs no deposit, but if another party challenges it you have 48 hours to sign and pay or release the date.",
+        "Park pavilions: 20-person cap on every rental, April through October, booked one week to three months ahead, with a full refund only when you cancel at least a week out.",
+        "Park alcohol: beer or wine only, with a signed alcohol policy, for a maximum of two hours. Glass is strictly prohibited.",
+        "Special Event Permit for outdoor events of 50 or more people on Town property. Public forums at Town facilities, parks or rights-of-way may need one when more than 25 people are expected.",
+        "Summit Fire & EMS checklist: tent square footage and uses, entrances and exits, emergency vehicle access, generator and heater locations; 40 pounds per tent or canopy leg; crowd managers at 500 or more (unfenced outdoor events under 1,000 are exempt).",
+        "Signs and parking: event signage is approved through the Special Event Permit rather than a banner permit, and there's no overnight parking on Town property."
+      ],
+      "disclaimer": "Venue inclusions, park amenities and permit triggers come from the Town of Silverthorne and Summit Fire & EMS and can change. Confirm current details with the Town before you book.",
+      "closing": "For seating counts and layouts, see [how many tables and chairs you need](/resources/how-many-tables-and-chairs-do-i-need). For permit triggers across Colorado, see the [special event permit guide](/resources/colorado-special-event-permit-guide)."
+    },
+    "checklist": {
+      "heading": "Silverthorne Event Rental Checklist",
+      "intro": "Run through these with the venue and your rental providers.",
+      "items": [
+        "Decide whether the ceremony is indoors or at the outdoor site; only the outdoor site needs rented ceremony seating.",
+        "Ask the Pavilion team which add-ons it supplies before ordering lighting or a PA elsewhere.",
+        "Choose freestanding backdrops and signs, since nothing can be tacked, nailed or taped to the walls.",
+        "For a park party, pick a pavilion with power if you need it and keep the group to 20.",
+        "If 50 or more people will attend an outdoor event on Town property, start the Special Event Permit and Summit Fire & EMS tent plans early.",
+        "Give your tent provider Summit Fire's 40-pound-per-leg requirement when you ask for a quote."
+      ]
+    },
+    "faqs": {
+      "heading": "Silverthorne Event Rental FAQs",
+      "items": [
+        {
+          "question": "Does the Silverthorne Pavilion provide chairs for an outdoor ceremony?",
+          "answer": "No. The venue says it doesn't provide outdoor ceremony seating and refers couples to rental companies. Indoor tables and chairs, and their setup, are included."
+        },
+        {
+          "question": "How many guests fit at the Silverthorne Pavilion?",
+          "answer": "The venue lists 275 guests for a seated event and about 175 seated at the outdoor ceremony site."
+        },
+        {
+          "question": "Can I reserve a Silverthorne park pavilion for 40 people?",
+          "answer": "Not as a standard pavilion rental. The Town caps park pavilion reservations at 20 people."
+        },
+        {
+          "question": "Can we serve wine at a park pavilion?",
+          "answer": "Beer or wine is allowed only with a signed alcohol policy, for a maximum of two hours, and glass is strictly prohibited."
+        },
+        {
+          "question": "When does Silverthorne require a Special Event Permit?",
+          "answer": "For outdoor events on Town property with an estimated attendance of 50 or more. Amplified sound, events past 10 p.m., alcohol, vendor sales, temporary tents, portable restrooms and extra street parking can also require one."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Eagle",
+    "state": "Colorado",
+    "stateCode": "CO",
+    "slug": "eagle-co",
+    "county": "Eagle County",
+    "nearbyCities": [
+      "gypsum-co",
+      "avon-co",
+      "vail-co"
+    ],
+    "metaDescription": "Plan Eagle, CO event rentals: what the Brush Creek Pavilion includes, residency-based booking windows, insurance rules and when a Town Special Event Permit applies.",
+    "heroSupportingCopy": "Compare event rental options for Eagle, from extra tables, linens and lighting to tents, dance floors and restrooms for Brush Creek Pavilion receptions, barn-stage parties and Town events.",
+    "heroTagline": "Eagle's Brush Creek Pavilion comes with 160 chairs and 19 round tables, so many orders start with what's missing. Elsewhere on Town property, a Special Event Permit applies at 200 people or with alcohol, amplified sound, street closures or multiple vendors.",
+    "categoriesIntro": "Explore the rental categories Eagle hosts use for pavilion weddings, barn-stage parties, lawn gatherings and Town-permitted community events.",
+    "localIntro": [
+      "Eagle sits in the Eagle River valley west of Avon and Vail. Rental companies across Eagle County and the Roaring Fork Valley may deliver to Eagle; delivery zones, travel charges and setup terms vary by provider, so confirm them directly.",
+      "The Town built the Brush Creek Pavilion and Studio at 909 Capitol Street in 2000, and the adjacent barn and lawn give it an outdoor setting the Town says works nearly any time of year. The Town's equipment list for the Pavilion includes 160 folding chairs, 19 six-foot round tables, six rectangular tables, a catering kitchen with a warming oven, and an audio system with four speakers, three microphones and a projector screen. The Studio has 40 chairs and four tables. A Barn Stage is available with a Pavilion rental, and the lawn can be added to either space.",
+      "Booking starts with a request on the Town's online calendar. Once it's approved, you finish the application and pay the deposit, which the Town wants within 48 hours of the inquiry. Eagle residents can book a year ahead and non-residents six months ahead, the lessee must be at least 21, and the rental fee is due two weeks before the event. Check-in is 8 a.m. on the event day and check-out is 8 a.m. the next morning, when staff do a final inspection. Liability insurance of $1,000,000 naming the Town as an additional insured is required, liquor liability is added when alcohol is served, and the Town asks renters to confirm that caterers carry their own coverage.",
+      "Events elsewhere on Town property go through the special event process. A permit is required for any event with 200 or more people, alcohol, street closures, amplified sound, multiple vendors or a significant community impact, and the application is due 60 days ahead. Organizers must carry insurance naming the Town, contact the Town Clerk at least 45 days ahead about alcohol, and follow Eagle County's mobile vendor rules when vendors are involved."
+    ],
+    "useCases": {
+      "heading": "Eagle Event Setups and What to Add",
+      "intro": "Start from what the Town provides, then rent the difference.",
+      "items": [
+        {
+          "title": "Brush Creek Pavilion Weddings",
+          "description": "With 160 chairs and 19 rounds on site, a larger wedding needs extra seating and tables, and most couples add linens, centerpieces and lighting. The Town publishes a floor plan and a to-scale planning sheet, which helps when sizing an order alongside [how many tables and chairs you need](/resources/how-many-tables-and-chairs-do-i-need).",
+          "categorySlug": "wedding-rentals"
+        },
+        {
+          "title": "Barn Stage and Lawn Parties",
+          "description": "The Barn Stage comes with a Pavilion rental, so bands and toasts often move outside. Lawn events commonly add canopies, a dance floor and outdoor lighting.",
+          "categorySlug": "dance-floor-rentals"
+        },
+        {
+          "title": "Showers and Small Gatherings in the Studio",
+          "description": "The Studio's 40 chairs and four tables suit showers, meetings and small celebrations. Cocktail tables, linens and a drink station are the usual add-ons.",
+          "categorySlug": "table-chair-rentals"
+        },
+        {
+          "title": "Catered Dinners",
+          "description": "The Pavilion's catering kitchen has a warming oven with six pans, refrigeration, a dishwasher and a pass-through window, so caterers often bring their own chafers and service gear. Confirm your caterer's insurance; the Town says that otherwise the coverage falls to the renter.",
+          "categorySlug": "party-rentals"
+        },
+        {
+          "title": "Community Festivals on Town Property",
+          "description": "Events with 200 or more people, several vendors or street closures run through the 60-day special event permit, and vendor tents, restrooms, barricades and staging all belong in the plan. See the [special event permit guide](/resources/colorado-special-event-permit-guide).",
+          "categorySlug": "tent-rentals"
+        },
+        {
+          "title": "Grills and Heaters During Fire Restrictions",
+          "description": "Eagle posts Stage 1 and Stage 2 fire restrictions. Stage 2 prohibits open flames outdoors, including charcoal grills and BBQs, while Stage 1 still allows gas-fueled stoves and heating devices. Check the current stage before renting grills or patio heaters, and see the [fire restrictions guide](/resources/colorado-event-fire-restrictions-guide)."
+        }
+      ]
+    },
+    "considerations": {
+      "heading": "Eagle Rules to Confirm",
+      "intro": "Check these Town of Eagle details before you lock in rentals.",
+      "items": [
+        "Booking window: up to one year ahead for Eagle residents with proof of residency, six months for non-residents. Dates marked Busy on the calendar aren't available.",
+        "Payments: deposit within 48 hours of the inquiry, rental fee two weeks before the event, and a lessee who is 21 or older.",
+        "Insurance: $1,000,000 in liability coverage naming the Town of Eagle as an additional insured, plus liquor liability when alcohol is served. The Town offers coverage forms and rates, or you can use your own agent.",
+        "Access window: check-in at 8 a.m. on the event day and check-out at 8 a.m. the next day. Rental delivery and pickup need to fit inside it.",
+        "Special event triggers on Town property: 200 or more people, alcohol, street closures, amplified sound, multiple vendors or a significant community impact, with a 60-day application and 45 days' notice to the Town Clerk for alcohol.",
+        "Cancellation: the Town deducts $50 from the deposit when you cancel more than 30 days out, and keeps the deposit if you cancel within 30 days."
+      ],
+      "disclaimer": "Equipment lists, booking rules and insurance requirements come from the Town of Eagle and can change. Confirm current details with Town Hall before ordering rentals; delivery times and setup policies vary by rental company.",
+      "closing": "For insurance certificates, see the [event insurance guide](/resources/colorado-event-insurance-guide). For alcohol rules, see the [special event liquor permit guide](/resources/colorado-special-event-liquor-permit-guide)."
+    },
+    "checklist": {
+      "heading": "Eagle Event Rental Checklist",
+      "intro": "A short list to work through before you confirm.",
+      "items": [
+        "Download the Pavilion floor plan and planning sheet and lay out your guest count before ordering tables or chairs.",
+        "Count what's on site (160 chairs, 19 rounds, six rectangles) and rent only the difference.",
+        "Schedule delivery after the 8 a.m. check-in and pickup before the 8 a.m. check-out the next day.",
+        "Line up the insurance certificate, and liquor liability if alcohol is served, at least two weeks ahead.",
+        "If the event moves onto other Town property with amplified sound or 200 or more people, file the special event application 60 days out.",
+        "Check the fire restriction stage the week of the event before finalizing grills or heaters."
+      ]
+    },
+    "faqs": {
+      "heading": "Eagle Event Rental FAQs",
+      "items": [
+        {
+          "question": "What tables and chairs come with the Brush Creek Pavilion?",
+          "answer": "The Town lists 160 folding chairs, 19 six-foot round tables, four 3x8-foot and two 3x5-foot rectangular tables. The Studio has 40 chairs and four 3x8-foot tables."
+        },
+        {
+          "question": "How far ahead can I book the Brush Creek Pavilion?",
+          "answer": "Eagle residents can book a year in advance and non-residents six months in advance."
+        },
+        {
+          "question": "Do I need insurance to rent the Pavilion?",
+          "answer": "Yes. The Town requires $1,000,000 in liability insurance naming the Town of Eagle as an additional insured, plus liquor liability if alcohol is served."
+        },
+        {
+          "question": "When does an Eagle event need a Special Event Permit?",
+          "answer": "For events on Town property with 200 or more people, alcohol, street closures, amplified sound, multiple vendors or a significant community impact. The application is due 60 days before the event."
+        },
+        {
+          "question": "When can rentals be delivered to the Pavilion?",
+          "answer": "Check-in is 8 a.m. on the event day and check-out is 8 a.m. the following day, so deliveries and pickups generally need to fit that window. Confirm timing with your rental company."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Gypsum",
+    "state": "Colorado",
+    "stateCode": "CO",
+    "slug": "gypsum-co",
+    "county": "Eagle County",
+    "nearbyCities": [
+      "eagle-co",
+      "avon-co",
+      "glenwood-springs-co"
+    ],
+    "metaDescription": "Plan Gypsum, CO event rentals: Lundgren Amphitheater rentals without tables, chairs or sound, weight-only park rules, 60-day Special Event Permits and host-supplied sanitation.",
+    "heroSupportingCopy": "Compare event rental options for Gypsum, from stage sound, lighting, tables and chairs to weighted tents, portable toilets and handwashing stations for Lundgren Amphitheater events, park gatherings and community festivals.",
+    "heroTagline": "Gypsum's Lundgren Amphitheater comes with a stage but no sound, special lighting, tables or chairs, and event hosts arrange their own portable toilets. Park reservations run through a Special Event Permit filed 60 days ahead.",
+    "categoriesIntro": "Explore the rental categories Gypsum hosts use for amphitheater concerts, lawn receptions, park reunions and community festivals.",
+    "localIntro": [
+      "Gypsum is an Eagle County town on the Eagle River, just west of Eagle. Rental companies based in the Eagle River Valley or the Roaring Fork Valley may deliver here; delivery areas and fees are set by each company, so confirm them directly.",
+      "Gypsum's parks and park structures are first come, first served, but they can be reserved for an event through the Town's Special Events Permit, which is also required for any use of the Lundgren Amphitheater. Applications and attachments are due 60 days ahead, and the Town won't review them more than six months ahead. The Lundgren Amphitheater and Lawn, south of the Gypsum Recreation Center, rents as a whole facility with stage, backstage and kitchen, or as stage and lawn only. The Town says there's no sound or special lighting equipment, the stage has overhead fluorescent lights only, and tables and chairs must be supplied by the host. The Fox Den concessions kitchen can be added to serve a Lundgren Lawn event, and indoor areas are open for rentals only from May through mid-October because they're winterized.",
+      "Park rules are strict about turf. Parks are open 5 a.m. to 11 p.m., with no glass, dogs or smoking, no vehicles on the lawn even for loading and unloading, and no stakes, because of the irrigation system. Tents, bounce houses and other structures that would normally stake down must use weights or get prior Town approval, and anyone bringing tents or inflatables must meet a Public Works representative at least a week ahead for placement. Live music, amplified sound and announcements need a Town Noise Permit or Special Event Permit.",
+      "Hosts carry more of the logistics here than in many towns. The applicant arranges and pays for sanitation, including portable toilets and handwashing stations, and shows proof of the service agreement a week ahead. The Town provides trash cans, but events expecting 350 or more people must contract dumpster service and labor for trash removal, and recycling is always contracted by the applicant. A $1,000,000 certificate of insurance naming the Town is required for events over 100 attendees; smaller outdoor events with no alcohol don't need one, and the Town offers pass-through coverage for hosts without their own policy."
+    ],
+    "useCases": {
+      "heading": "Gypsum Events and the Rentals They Need",
+      "intro": "Because the Town supplies so little equipment, most Gypsum events rent the basics.",
+      "items": [
+        {
+          "title": "Concerts and Shows at Lundgren",
+          "description": "With no sound system or special lighting on site, a band night, movie or recital needs a rented PA, mixer, stage lighting and a power plan. Amplified sound has to be addressed in the permit application, and the [stage, sound and lighting guide](/resources/colorado-stage-av-lighting-rental-guide) covers what to ask for.",
+          "categorySlug": "av-lighting-rentals"
+        },
+        {
+          "title": "Lawn Receptions and Reunions",
+          "description": "The kitchen is modestly stocked with pots, pans and a coffee maker, but every table and chair is up to the host. Weighted canopies, banquet tables, chairs and linens make up most lawn orders.",
+          "categorySlug": "table-chair-rentals"
+        },
+        {
+          "title": "Portable Toilets and Handwashing",
+          "description": "The Town makes the applicant responsible for portable toilets and handwashing stations and wants proof of the service agreement a week before the event. The [event restroom guide](/resources/event-restroom-rental-guide) can help with unit counts.",
+          "categorySlug": "restroom-trailer-rentals"
+        },
+        {
+          "title": "Bounce Houses on Park Turf",
+          "description": "Inflatables can't be staked on Town turf, so ask for a weighted setup and book the Public Works placement meeting at least a week out. See the [inflatable rental guide](/resources/colorado-inflatable-and-party-rental-guide).",
+          "categorySlug": "inflatable-rentals"
+        },
+        {
+          "title": "Beer and Wine Gatherings",
+          "description": "Lundgren Amphitheater Lawn and Town Hall/Library Park are the only Gypsum parks where guests may bring beer or wine, and glass isn't allowed in any park. Selling alcohol, or serving it at a special event, requires permits from the Town Clerk, so plan shatterproof drinkware.",
+          "categorySlug": "party-rentals"
+        },
+        {
+          "title": "Larger Festivals",
+          "description": "At 350 expected attendees the host must add dumpster service and trash labor, and road closures need licensed traffic controllers. Vendor tents, fencing, lighting and restroom locations all go on the required site plan; the [site plan guide](/resources/colorado-event-site-plan-guide) walks through it.",
+          "categorySlug": "tent-rentals"
+        }
+      ]
+    },
+    "considerations": {
+      "heading": "Gypsum Rules to Confirm",
+      "intro": "Check these Town of Gypsum requirements before you order.",
+      "items": [
+        "Timing: a 60-day application with all attachments, no review more than six months ahead, and no guaranteed rental until the refundable security deposit is paid in full.",
+        "Turf protection: no stakes and no vehicles on the lawn. Tents, inflatables, signage and other equipment need a site plan and a Public Works walk-through at least one week ahead.",
+        "Lundgren Amphitheater: no sound or special lighting, fluorescent stage lights only, and no tables or chairs. Indoor areas are available May through mid-October.",
+        "Sanitation and waste: host-supplied portable toilets and handwashing stations with proof a week ahead, dumpster service and labor at 350 or more attendees, and contracted recycling for every event.",
+        "Insurance: a $1,000,000 certificate naming the Town for events over 100 attendees, any interior use or any alcohol, with pass-through coverage available from the Town.",
+        "Public notice: the Town posts the closure at the site two weeks before the event but warns that some park users may not see it, so plan for the public nearby."
+      ],
+      "disclaimer": "Facility rules, fees and insurance thresholds come from the Town of Gypsum's park use policy, facility rental page and January 2026 Special Event Permit application, and can change. Confirm with Public Works before ordering rentals.",
+      "closing": "For trash and recycling plans, see the [event trash and recycling guide](/resources/colorado-event-trash-recycling-guide). For weight-only setups and load-in rules, see the [setup and teardown rules guide](/resources/colorado-event-rental-setup-teardown-rules)."
+    },
+    "checklist": {
+      "heading": "Gypsum Event Rental Checklist",
+      "intro": "Work through these before booking equipment.",
+      "items": [
+        "Decide between the whole Lundgren facility and stage-and-lawn only before requesting rental quotes.",
+        "Order sound, lighting, tables and chairs together, since the amphitheater provides none of them.",
+        "Book portable toilets and handwashing stations early and keep the signed agreement for the Town.",
+        "Tell your tent and inflatable providers that stakes aren't allowed, and schedule the Public Works walk-through.",
+        "Plan carts or hand trucks, because delivery vehicles can't drive onto the lawn even to unload.",
+        "If you expect 350 or more people, add a dumpster and trash labor contract to the budget."
+      ]
+    },
+    "faqs": {
+      "heading": "Gypsum Event Rental FAQs",
+      "items": [
+        {
+          "question": "Does the Lundgren Amphitheater include sound or lighting?",
+          "answer": "No. The Town says there's no sound or special lighting equipment, and the stage has overhead fluorescent lighting only."
+        },
+        {
+          "question": "Are tables and chairs provided at the Lundgren Amphitheater?",
+          "answer": "No. The kitchen is modestly stocked with basics, but tables and chairs must be supplied by the host."
+        },
+        {
+          "question": "Can I stake a tent in a Gypsum park?",
+          "answer": "No. To protect the irrigation system, tents and other structures must be secured with weights or get prior Town approval, and a Public Works placement meeting is required at least a week before the event."
+        },
+        {
+          "question": "Who provides portable toilets for a Gypsum special event?",
+          "answer": "The applicant. The Town requires hosts to arrange and pay for portable toilets and handwashing stations and to show proof of the service agreement a week ahead."
+        },
+        {
+          "question": "Do small Gypsum events need insurance?",
+          "answer": "Not if the event has fewer than 100 attendees, doesn't use the inside of a Town facility and won't involve alcohol. Larger events need a $1,000,000 certificate naming the Town as an additional insured."
+        }
+      ]
+    }
+  },
+  {
+    "city": "Snowmass Village",
+    "state": "Colorado",
+    "stateCode": "CO",
+    "slug": "snowmass-village-co",
+    "county": "Pitkin County",
+    "nearbyCities": [
+      "aspen-co",
+      "basalt-co",
+      "carbondale-co"
+    ],
+    "metaDescription": "Plan Snowmass Village, CO event rentals: Town Park rules (no stakes, restrooms on pavement, planks for vehicles), the 75-person gazebo and 60-day special event pre-applications.",
+    "heroSupportingCopy": "Compare event rental options for Snowmass Village, from weighted tents, footed fencing and portable restrooms to tables, chairs, staging and lighting for Town Park festivals, gazebo parties and mountain weddings.",
+    "heroTagline": "Snowmass Village requires tents and fencing to be anchored without stakes, keeps portable restrooms off the grass, and asks organizers of larger events to file a pre-application at least 60 days ahead.",
+    "categoriesIntro": "Explore the rental categories Snowmass Village hosts use for Town Park festivals, gazebo parties, weddings and multi-day events.",
+    "localIntro": [
+      "Snowmass Village is a Pitkin County resort town west of Aspen. The Town's Parks, Recreation and Trails Department rents Town Park and other facilities from its offices at 2835 Brush Creek Road, and a Special Events Department guides event permits. Rental companies from the Roaring Fork Valley may deliver to Snowmass Village; delivery areas and terms vary by provider, so confirm them before booking.",
+      "Small events such as birthday parties can simply reserve a park or facility. The Town Park Gazebo, beside the playground and soccer field, lists a maximum occupancy of 75 and rents in three-hour blocks. Park rentals come with detailed rules: tents and fencing must be anchored without stakes (the Town suggests water barrels and footed fencing), structure locations need the Parks, Recreation and Trails Director's approval, and nothing can be set up before the rental days without permission. Portable restrooms can't go on grass and must sit on concrete or asphalt, with one ADA-accessible unit for every 10 toilets. They can arrive a day early and must be removed within 24 hours after the event, and multi-day events need daily cleaning.",
+      "Town Park has a single water and electricity access point near the soccer fields, and using it must be approved before the event. Setup and strike vehicles crossing athletic fields must use wooden planks, and no one may drive or park on turf. There's no on-street parking on Horse Ranch Drive or Brush Creek Road; overflow goes to the Rodeo Arena. Glass isn't permitted in Town parks, and selling or dispensing alcohol requires a special event liquor license.",
+      "Bigger events go through the special event process. The Town lists use of public parking lots, visual, noise or environmental impacts, multi-day schedules, heavy demand on transit and parking, and alcohol as factors that may require a permit, and its Special Events Department also weighs wildlife. A pre-application is due at least 60 days ahead and is reviewed in 5 to 10 business days. Depending on the event, staff can then ask for a parking, transportation and traffic control plan, an alcohol mitigation plan, a medical plan, and a food service and waste plan."
+    ],
+    "useCases": {
+      "heading": "Snowmass Village Setups and Site Rules",
+      "intro": "How Town Park rules shape common rental orders.",
+      "items": [
+        {
+          "title": "Town Park Festivals",
+          "description": "Large tents, vendor canopies and stages at Town Park need ballast instead of stakes, approved locations and a plan for the single water and power connection. Ask your provider about water barrels or other ballast sized for each tent.",
+          "categorySlug": "tent-rentals"
+        },
+        {
+          "title": "Gazebo Birthday and Family Parties",
+          "description": "The Town Park Gazebo fits up to 75 and rents in three-hour blocks, which suits birthday parties and picnics. Extra tables, chairs and a weighted canopy fill out the space; leave glass at home.",
+          "categorySlug": "party-rentals"
+        },
+        {
+          "title": "Restrooms on Pavement",
+          "description": "Portable restrooms must be placed on concrete or asphalt, with one ADA-accessible unit per 10 toilets. Multi-day events need daily service, and units have to be gone within 24 hours of the event.",
+          "categorySlug": "restroom-trailer-rentals"
+        },
+        {
+          "title": "Stages and Sound for Multi-Day Events",
+          "description": "Multi-day schedules and noise impacts are both on the Town's list of special event factors, so stage, PA and lighting orders belong in the pre-application. The [noise and curfew guide](/resources/colorado-event-noise-curfew-guide) covers sound planning.",
+          "categorySlug": "stage-rentals"
+        },
+        {
+          "title": "Weddings on Town Property",
+          "description": "A celebration on Town property often combines a weighted tent, dance floor, tables and lighting. Selling or dispensing alcohol needs a special event liquor license, and events permitted as special events must include an alcohol mitigation plan if alcohol is served.",
+          "categorySlug": "wedding-rentals"
+        },
+        {
+          "title": "Fencing for Beverage Areas",
+          "description": "The Town suggests footed fencing instead of staked posts, and an alcohol mitigation plan has to show how the perimeter is secured. See the [fencing and barricade guide](/resources/colorado-event-fencing-barricade-guide) for panel options."
+        }
+      ]
+    },
+    "considerations": {
+      "heading": "Snowmass Village Rules to Confirm",
+      "intro": "Check these Town of Snowmass Village rules before you sign rental contracts.",
+      "items": [
+        "No stakes for tents or fencing; water barrels and footed fencing are suggested, and structure locations need approval from the Parks, Recreation and Trails Director.",
+        "Portable restrooms on concrete or asphalt only, with one ADA unit per 10 toilets, placed no more than a day before and removed within 24 hours after the event.",
+        "Wooden planks for setup and strike vehicles on athletic fields, and no driving or parking on turf.",
+        "One water and electricity access point at Town Park, near the soccer fields, available only with prior approval.",
+        "Special event pre-application at least 60 days out, reviewed in 5 to 10 business days, followed by the full plans staff request.",
+        "Trash: renters may need extra dumpsters, cans or recycling containers, arranged through the Town's Solid Waste Division, and no food, ice or charcoal can be left on the grass."
+      ],
+      "disclaimer": "The Town's permit page and its application requirements describe final deadlines differently: one says complete plans are due 30 days before the event, the other scales the deadline from 30 days for events up to 500 attendees to 90 days for 1,501 or more. Confirm the deadline for your event with the Special Events Department. Rental company delivery terms vary.",
+      "closing": "For anchoring at altitude, see the [mountain high-altitude rental guide](/resources/colorado-mountain-high-altitude-event-rental-guide). For restroom counts, see the [event restroom guide](/resources/event-restroom-rental-guide)."
+    },
+    "checklist": {
+      "heading": "Snowmass Village Event Rental Checklist",
+      "intro": "Run through these with Town staff and your rental providers.",
+      "items": [
+        "Contact the Special Events Department early to pick the right permit type before starting the online application.",
+        "Ask tent and fencing providers to quote ballast and footed bases, since stakes aren't allowed.",
+        "Map restroom locations on pavement and count one ADA unit for every 10 toilets.",
+        "Request approval for the Town Park water and power connection if vendors or AV need it.",
+        "Confirm the delivery crew has planks for any vehicle crossing turf and knows the no-parking rules on Horse Ranch Drive and Brush Creek Road.",
+        "Arrange dumpsters or recycling containers with the Solid Waste Division for a large event."
+      ]
+    },
+    "faqs": {
+      "heading": "Snowmass Village Event Rental FAQs",
+      "items": [
+        {
+          "question": "Can tents be staked at Town Park in Snowmass Village?",
+          "answer": "No. The Town requires tents and fencing to be properly secured and anchored without stakes, and suggests water barrels and footed fencing."
+        },
+        {
+          "question": "Where can portable restrooms go?",
+          "answer": "Not on grass. They must be on a concrete or asphalt parking lot, with one ADA-accessible toilet for every 10 toilets at each location."
+        },
+        {
+          "question": "How many people fit at the Town Park Gazebo?",
+          "answer": "The Town lists a maximum occupancy of 75. The gazebo rents in three-hour blocks and is reserved through Snowmass Village Parks and Recreation."
+        },
+        {
+          "question": "How early should I apply for a Snowmass Village special event permit?",
+          "answer": "The Town asks for a pre-application at least 60 days ahead, which staff review in 5 to 10 business days. Final plan deadlines depend on the event, so confirm yours with the Special Events Department."
+        },
+        {
+          "question": "Can guests park along Brush Creek Road for a Town Park event?",
+          "answer": "No. The Town prohibits on-street parking on Horse Ranch Drive and Brush Creek Road and directs overflow parking to the Rodeo Arena."
         }
       ]
     }

@@ -1,6 +1,6 @@
 # ERF Published Page Inventory
 
-Last audited: 2026-12-16 (Weld Towns and Mountain Gateways: Fort Lupton, Eaton, Lyons, Nederland, Basalt; delivery and setup rules guide; fire restrictions guide)
+Last audited: 2026-12-30 (Mountain & Resort Corridor II: Dillon, Silverthorne, Eagle, Gypsum, Snowmass Village; national forest wedding and event permit guide; mountain town booking season guide)
 
 Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to www). Deploys: push to `main`, then Vercel auto-deploys.
 
@@ -437,7 +437,7 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 | Contact | https://www.eventrentalfinder.com/contact | Yes |
 | Providers | https://www.eventrentalfinder.com/providers | No (empty page) |
 
-## Location Pages (66)
+## Location Pages (76)
 
 | City | County | Format | URL | Added |
 |---|---|---|---|---|
@@ -508,6 +508,16 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 | Lyons | Boulder County | Rich | https://www.eventrentalfinder.com/locations/lyons-co | 2026-12-16 |
 | Nederland | Boulder County | Rich | https://www.eventrentalfinder.com/locations/nederland-co | 2026-12-16 |
 | Basalt | Eagle and Pitkin Counties | Rich | https://www.eventrentalfinder.com/locations/basalt-co | 2026-12-16 |
+| Aspen | Pitkin County | Rich | https://www.eventrentalfinder.com/locations/aspen-co | 2026-12-23 |
+| Vail | Eagle County | Rich | https://www.eventrentalfinder.com/locations/vail-co | 2026-12-23 |
+| Avon | Eagle County | Rich | https://www.eventrentalfinder.com/locations/avon-co | 2026-12-23 |
+| Breckenridge | Summit County | Rich | https://www.eventrentalfinder.com/locations/breckenridge-co | 2026-12-23 |
+| Frisco | Summit County | Rich | https://www.eventrentalfinder.com/locations/frisco-co | 2026-12-23 |
+| Dillon | Summit County | Rich | https://www.eventrentalfinder.com/locations/dillon-co | 2026-12-30 |
+| Silverthorne | Summit County | Rich | https://www.eventrentalfinder.com/locations/silverthorne-co | 2026-12-30 |
+| Eagle | Eagle County | Rich | https://www.eventrentalfinder.com/locations/eagle-co | 2026-12-30 |
+| Gypsum | Eagle County | Rich | https://www.eventrentalfinder.com/locations/gypsum-co | 2026-12-30 |
+| Snowmass Village | Pitkin County | Rich | https://www.eventrentalfinder.com/locations/snowmass-village-co | 2026-12-30 |
 
 ## Category Pages (10)
 
@@ -524,7 +534,7 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 | Stage Rentals | https://www.eventrentalfinder.com/categories/stage-rentals |
 | AV & Lighting Rentals | https://www.eventrentalfinder.com/categories/av-lighting-rentals |
 
-## Resource Pages (24)
+## Resource Pages (28)
 
 | Title | URL | Published |
 |---|---|---|
@@ -552,6 +562,10 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 | Renting a Colorado Community Center Room for an Event | https://www.eventrentalfinder.com/resources/colorado-community-center-rental-guide | 2026-12-10 |
 | Delivery, Setup and Pickup Rules for Event Rentals at Colorado Parks and Halls | https://www.eventrentalfinder.com/resources/colorado-event-rental-setup-teardown-rules | 2026-12-16 |
 | Fire Restrictions and Open Flames at Colorado Events: Grills, Candles, Fire Pits and Tents | https://www.eventrentalfinder.com/resources/colorado-event-fire-restrictions-guide | 2026-12-16 |
+| Colorado Event Noise Ordinances, Amplified Sound Permits & Curfews | https://www.eventrentalfinder.com/resources/colorado-event-noise-curfew-guide | 2026-12-23 |
+| Colorado Mountain & High-Altitude Event Rental Planning Guide | https://www.eventrentalfinder.com/resources/colorado-mountain-high-altitude-event-rental-guide | 2026-12-23 |
+| Weddings and Group Events on Colorado National Forest Land: Permits, Group Size and Rentals | https://www.eventrentalfinder.com/resources/colorado-national-forest-wedding-event-permit-guide | 2026-12-30 |
+| Booking Parks and Pavilions in Colorado Mountain Towns: Opening Days, Seasons and Blackout Dates | https://www.eventrentalfinder.com/resources/colorado-mountain-town-venue-booking-season-guide | 2026-12-30 |
 
 ### 2026-10-23: ERF QA expansion of thin hub pages
 - **Expanded (official sources only):** Denver, Fort Collins, Boulder, Greeley (about 1,600 words each, up from about 290).
@@ -565,7 +579,7 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 
 | File | URL |
 |---|---|
-| Sitemap (204 URLs) | https://www.eventrentalfinder.com/sitemap.xml |
+| Sitemap (385 URLs as built 2026-12-30, including provider pages) | https://www.eventrentalfinder.com/sitemap.xml |
 | Robots | https://www.eventrentalfinder.com/robots.txt |
 
 
@@ -581,3 +595,23 @@ Base URL: https://www.eventrentalfinder.com (the apex domain 308-redirects to ww
 **New resource guides (2, both with 1080x720 WebP heroes):**
 - /resources/colorado-event-noise-curfew-guide — Colorado Event Noise Ordinances, Amplified Sound Permits & Curfews (Sources: C.R.S. § 25-12-103, Avon Ch. 5.24, Aspen, Vail, Basalt, Lyons municipal rules)
 - /resources/colorado-mountain-high-altitude-event-rental-guide — Colorado Mountain & High-Altitude Event Rental Planning Guide (Sources: Red, White & Blue Fire Tent Weight Policy, Aspen Fire, Eagle County / Avon, Frisco, Vail, Breckenridge municipal rules)
+
+## Batch — 2026-12-30 (Mountain & Resort Corridor II: Summit County, Eagle Valley & Snowmass Village)
+
+- **Cluster choice:** continued the 2026-12-23 Mountain & Resort Corridor cluster (the newest Current Cluster). Dillon and Silverthorne extend Summit County beside Frisco and Breckenridge; Eagle and Gypsum extend the Eagle River valley downvalley from Avon and Vail; Snowmass Village extends the Roaring Fork row beside Aspen and Basalt. All five had current official Town event, park and pavilion rules. Checked and deferred: Minturn (only Town code and economic development pages reviewed), Steamboat Springs and Winter Park (official special event pages found; candidates for a later run). The older named candidates (Milliken, Gilcrest, Lochbuie, New Castle, Delta, Sheridan) weren't re-checked.
+- **Similarity gate** (rendered `<main>` editorial; 03_guardrail.py against the audit corpus plus a full-corpus check against all 71 live city pages; block at cosine 0.85 / 5-gram Jaccard 0.50, rework at 0.70): all PASS, nothing blocked, rewritten or swapped. Repeated 5-grams vs all older pages were 6.8-7.9% per page, from shared template chrome (provider sign-up event list, category card labels, "Serving <County> and nearby communities"), the hero opener "Compare event rental options for <City>, from" and short permit phrases. Max sibling cosine 0.18 (Dillon/Silverthorne).
+
+**New city pages (5; heroes pending, see hero-image-style.md):**
+- /locations/dillon-co — Dillon, CO (Summit County) | 1458 words | Gate: 03_guardrail cosine 0.404 (closest berthoud-co), 5-gram Jaccard 0.01; full-corpus cosine 0.146 (closest frisco-co), 2.4% 5-grams shared with closest, 6.8% with all older pages (PASS) | Sources: townofdillon.com/events/special-event-permitting, townofdillon.com/parks-rec/marina-park-pavilion, summitfire.org/files/9b26fbc0f/AKK+Edit-+2026+Tent+%26+Event+Checklist.pdf, summitfire.org/about-us
+- /locations/silverthorne-co — Silverthorne, CO (Summit County) | 1306 words | Gate: 03_guardrail cosine 0.388 (closest berthoud-co), 5-gram Jaccard 0.01; full-corpus cosine 0.119 (closest frisco-co), 2.9% 5-grams shared with closest, 6.8% with all older pages (PASS) | Sources: silverthorne.org/town-government/permits-and-licensing, silverthorne.org/venue-information/fees-contracts, silverthorne.org/venue-information/frequently-asked-questions, silverthorne.org/Home/Components/FacilityDirectory/FacilityDirectory/14/177 (park pavilions), summitfire.org/permits, Summit Fire 2026 Tent & Event Checklist
+- /locations/eagle-co — Eagle, CO (Eagle County) | 1286 words | Gate: 03_guardrail cosine 0.404 (closest superior-co), 5-gram Jaccard 0.011; full-corpus cosine 0.107 (closest superior-co), 2.2% 5-grams shared with closest, 7.3% with all older pages (PASS) | Sources: townofeagle.org/142/Brush-Creek-Pavilion, townofeagle.org/631/Facility-Information, townofeagle.org/316/Rates, townofeagle.org/FAQ.aspx?QID=59, townofeagle.org/DocumentCenter/View/5890 (Pavilion & Studio contract), eagleoutside.com/special-events/ (Town of Eagle special event permit page), townofeagle.org/1183/Fire-Restrictions
+- /locations/gypsum-co — Gypsum, CO (Eagle County) | 1297 words | Gate: 03_guardrail cosine 0.411 (closest montrose-co), 5-gram Jaccard 0.013; full-corpus cosine 0.135 (closest montrose-co), 2.6% 5-grams shared with closest, 7.1% with all older pages (PASS) | Sources: townofgypsum.com/public-parks-use-policy, townofgypsum.com/town-facility-rental, townofgypsum.com/files/8a69e323b/SPECIAL+EVENTS+PERMIT+rev+1-30-26+Fillable.pdf
+- /locations/snowmass-village-co — Snowmass Village, CO (Pitkin County) | 1251 words | Gate: 03_guardrail cosine 0.389 (closest palisade-co), 5-gram Jaccard 0.011; full-corpus cosine 0.118 (closest johnstown-co), 1.7% 5-grams shared with closest, 7.9% with all older pages (PASS) | Sources: snowmassrecreation.com/366/Permits-Rentals, snowmassrecreation.com/342/Rental-Policy-Procedures, snowmassrecreation.com/232/Rental-Policies, tosv.com/411, tosv.com/457/Special-Event-Application-Requirements, tosv.com/facilities/facility/details/Town-Park-Gazebo-1
+
+**New resource guides (2; heroes pending):**
+- /resources/colorado-national-forest-wedding-event-permit-guide — Weddings and Group Events on Colorado National Forest Land: Permits, Group Size and Rentals (Sources: ecfr.gov 36 CFR 251 Subpart B §251.51; fs.usda.gov/r02/arp/permits/events-weddings; fs.usda.gov/r02/arp/about-area/faqs; fs.usda.gov/r02/whiteriver/permits/events-and-commercial-permits; fs.usda.gov/r02/whiteriver/alerts/holy-cross-rd-group-size-limits; fs.usda.gov/r02/psicc/permits/special-use-and-event-permits; Town of Dillon special event FAQ for Sapphire Point)
+- /resources/colorado-mountain-town-venue-booking-season-guide — Booking Parks and Pavilions in Colorado Mountain Towns: Opening Days, Seasons and Blackout Dates (Sources: Dillon Marina Park Pavilion page; Silverthorne park pavilion and Pavilion FAQ pages; townofgypsum.com/town-facility-rental; townofeagle.org/316/Rates and /142; snowmassrecreation.com/366; townoffrisco.com/things-to-do/reserve-a-park-or-facility/; townofeagle.org/1183; White River and Arapaho-Roosevelt pages above)
+
+- **Links:** nearby lists updated reciprocally on Frisco and Breckenridge (+ Dillon, Silverthorne), Avon (+ Eagle, Gypsum), Vail (+ Eagle), Glenwood Springs (+ Gypsum), Aspen, Basalt and Carbondale (+ Snowmass Village). City pages link existing guides plus the two new guides; the guides link each other and the Dillon, Silverthorne and Frisco pages.
+- **Source conflicts (flagged on page disclaimers, not resolved):** Snowmass Village final plan deadline (permit page: pre-application 60 days, complete plans 30 days; application requirements page: 30/60/90 days by attendance). Dillon's permit page still names Lake Dillon Fire Rescue; Summit Fire & EMS lists Dillon in its service area (both noted). Eagle's 2017 permit application sound-hour rules were not used (outdated).
+- **Heroes:** not generated. No image generation tool was available to this unattended run, so the five city pages render without a photo (locationImages has no entry) and the two guides have no `heroImage`. Added to the Friday QA list.
